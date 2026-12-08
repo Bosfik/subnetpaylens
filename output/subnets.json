@@ -1,0 +1,7954 @@
+{
+ "block": 9677704,
+ "block_hash": "0x4a4f637e79f0c0b87b3abb5c62f589a21f0c2af6aa14688a4ec7f7de662c1958",
+ "timestamp": 1796736660.0,
+ "summary": {
+  "subnets": 135,
+  "miner_pay_tao_day": 3351.39,
+  "owner_keys_tao_day": 432.95,
+  "owner_capture_pct": 12.9,
+  "captured": 40,
+  "winner_takes_all": 61,
+  "open_door": 37,
+  "no_miner_pay": 2,
+  "median_eff_operators": 2.045
+ },
+ "checks": {
+  "subnets": 135,
+  "total_networks": 136,
+  "bad_len": [],
+  "bad_norm": [],
+  "max_norm_dev_pct": 1.12,
+  "count_ok": true,
+  "tao_in_emission_per_block_sum": 0.200357
+ },
+ "subnets": [
+  {
+   "netuid": 1,
+   "name": "Apex",
+   "age_days": 1136.1,
+   "tempo": 99,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.005133,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 24.0,
+   "miner_pay_tao_day": 15.0001,
+   "owner_capture_pct": 56.0,
+   "external_pay_tao_day": 6.5958,
+   "paid_uids_ext": 3,
+   "paid_coldkeys_ext": 3,
+   "eff_operators": 2.8,
+   "top1_ck_pct": 41.6,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HdV9Tma47RTjqDE7oVFFqXG85SnfzfWpV6s77u8iSjhPYgh",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 21.1,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 183,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 98.8,
+   "median_paid_uid_tao_day": 2.45974,
+   "new_uid_hit_rate_pct": 0.5,
+   "new_uid_mean_tao_day": 0.00759,
+   "breakeven_days": 0.07,
+   "validators_paid": 9,
+   "top1_validator_ck_pct": 76.7,
+   "top_earners": [
+    [
+     "5HdV9Tma47RTjqDE7oVFFqXG85SnfzfWpV6s77u8iSjhPYgh",
+     2.74684
+    ],
+    [
+     "5Ckmx1vX8BFTcTNtMPKZZNkvdWZ1A6nrETngLJTAr1jbCn8h",
+     2.45974
+    ],
+    [
+     "5E9ZVcxpzQPkYoz47nHzXLSYs5UJ8ueXURLuoWjsskMS94Jp",
+     1.38925
+    ]
+   ],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 2,
+   "name": "DaniLabs",
+   "age_days": 964.4,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002979,
+   "reg_burn_tao": 0.000539,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 8.7702,
+   "owner_capture_pct": 82.2,
+   "external_pay_tao_day": 1.5568,
+   "paid_uids_ext": 17,
+   "paid_coldkeys_ext": 3,
+   "eff_operators": 1.27,
+   "top1_ck_pct": 88.4,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 15,
+   "top1_ck": "5DXkAHAxDfmojSAFh7qbT3v6zYdTqvdLhJisUvJc8RWf7uua",
+   "newcomer_pay_pct": 88.4,
+   "new_uid_pay_pct": 88.4,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 248,
+   "new_uids_paid": 15,
+   "zero_pay_uid_pct": 93.2,
+   "median_paid_uid_tao_day": 0.09174,
+   "new_uid_hit_rate_pct": 6.0,
+   "new_uid_mean_tao_day": 0.00555,
+   "breakeven_days": 0.1,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 68.4,
+   "top_earners": [
+    [
+     "5DXkAHAxDfmojSAFh7qbT3v6zYdTqvdLhJisUvJc8RWf7uua",
+     1.37624
+    ],
+    [
+     "5DyMFH3rndNg71ichsEt7qWBMMcBzA33bKX2dapMmqMcqemx",
+     0.09041
+    ],
+    [
+     "5Gbts8nWj89fTbiAutKX9e7fQcWdXDVGJ6eyqkQzLHR3Lm8Q",
+     0.09017
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 3,
+   "name": "Teutonic",
+   "age_days": 765.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.017369,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 33.3,
+   "miner_pay_tao_day": 44.8966,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 44.8966,
+   "paid_uids_ext": 4,
+   "paid_coldkeys_ext": 2,
+   "eff_operators": 1.92,
+   "top1_ck_pct": 60.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 3,
+   "top1_ck": "5FUV4M16JQVvCDQJEoMUrxtxXUbACCJ7qqovHWeg8S8371ok",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 150,
+   "new_uids_paid": 4,
+   "zero_pay_uid_pct": 98.4,
+   "median_paid_uid_tao_day": 8.97937,
+   "new_uid_hit_rate_pct": 2.7,
+   "new_uid_mean_tao_day": 0.29931,
+   "breakeven_days": 3.34,
+   "validators_paid": 1,
+   "top1_validator_ck_pct": 100.0,
+   "top_earners": [
+    [
+     "5FUV4M16JQVvCDQJEoMUrxtxXUbACCJ7qqovHWeg8S8371ok",
+     26.9381
+    ],
+    [
+     "5Fxtier6LRRxRhVq7zQAV7zrS3iScQ6R1xsSdtoawMEnRPvy",
+     17.95846
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 4,
+   "name": "Targon",
+   "age_days": 1148.1,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.051124,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 25.1,
+   "miner_pay_tao_day": 150.4996,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 150.4996,
+   "paid_uids_ext": 2,
+   "paid_coldkeys_ext": 2,
+   "eff_operators": 1.61,
+   "top1_ck_pct": 74.7,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HdqToFx8M52oypRPG7rrbC7RF3ZUMZmGErtxAXgfR4sHVxw",
+   "newcomer_pay_pct": 25.3,
+   "new_uid_pay_pct": 25.3,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 16,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.2,
+   "median_paid_uid_tao_day": 75.24978,
+   "new_uid_hit_rate_pct": 6.2,
+   "new_uid_mean_tao_day": 2.37805,
+   "breakeven_days": 0.0,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 48.8,
+   "top_earners": [
+    [
+     "5HdqToFx8M52oypRPG7rrbC7RF3ZUMZmGErtxAXgfR4sHVxw",
+     112.45071
+    ],
+    [
+     "5CvZ4WvCHpxLL7unC1JGBnPZBuxNWKfwXrHCoBh5SxKh5HxV",
+     38.04885
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 5,
+   "name": "Hone",
+   "age_days": 998.1,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.011891,
+   "reg_burn_tao": 0.135444,
+   "immunity_hours": 36.0,
+   "miner_pay_tao_day": 35.0041,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 35.0041,
+   "paid_uids_ext": 242,
+   "paid_coldkeys_ext": 42,
+   "eff_operators": 12.46,
+   "top1_ck_pct": 15.2,
+   "top5_ck_pct": 56.3,
+   "uids_of_top_ck": 36,
+   "top1_ck": "5DLCj6AJPev5Q4M3XqBuWVRmNEjxHQ1SRaUxriBx1WwxA9xN",
+   "newcomer_pay_pct": 46.7,
+   "new_uid_pay_pct": 65.7,
+   "newcomer_coldkeys_paid": 29,
+   "new_uids_30d": 166,
+   "new_uids_paid": 163,
+   "zero_pay_uid_pct": 1.2,
+   "median_paid_uid_tao_day": 0.13638,
+   "new_uid_hit_rate_pct": 98.2,
+   "new_uid_mean_tao_day": 0.13854,
+   "breakeven_days": 0.98,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 74.5,
+   "top_earners": [
+    [
+     "5DLCj6AJPev5Q4M3XqBuWVRmNEjxHQ1SRaUxriBx1WwxA9xN",
+     5.30409
+    ],
+    [
+     "5CtVVNCgy39X4ecJmfsbtZdzBkDYESLdReTcLEuFAEiZzdTi",
+     3.93097
+    ],
+    [
+     "5Cg5QeHD74dFt11Pz16XvYE1rFZmfbcHdRf7dPp4bay3VPu9",
+     3.84941
+    ],
+    [
+     "5FqK9qLHx4fzPaPGCjKJU8nzmkx7EhxWFDUT8CFpFsXtcFeZ",
+     3.59214
+    ],
+    [
+     "5FeDsGzo7PgFpAMX1VepXx6hV7qdkkhjKjkn2uYTpF482kwN",
+     3.01628
+    ],
+    [
+     "5FpgXPj73oAKnT8y8zV1qjcc967DeVUUyxLKNbzibkjWSzgk",
+     2.71965
+    ],
+    [
+     "5Fjpuuk2TK42aauMqZqkwxYiERHwcLjf2bhY8SGW6ZsHujme",
+     1.60199
+    ],
+    [
+     "5DfFcBmBwGHxDzcbk1Td5F6U9AW2hC6RAWxSaFCh9s8edm22",
+     1.48368
+    ],
+    [
+     "5G3tccW6VETt4mwzsRPGxp67vw6pTTFoy9S4DC4H7PyKFk9a",
+     1.09288
+    ],
+    [
+     "5EsVTNcriUEgjmTJMkV13C77wAqEQZkDWqawYCrFcG3TcbU2",
+     1.04169
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 6,
+   "name": "Numinous",
+   "age_days": 896.9,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001895,
+   "reg_burn_tao": 0.2,
+   "immunity_hours": 218.4,
+   "miner_pay_tao_day": 5.5789,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 5.5789,
+   "paid_uids_ext": 157,
+   "paid_coldkeys_ext": 98,
+   "eff_operators": 13.71,
+   "top1_ck_pct": 13.9,
+   "top5_ck_pct": 48.0,
+   "uids_of_top_ck": 8,
+   "top1_ck": "5D7c2UWFiZ3ss8wNfhGEZjGRn86N7fftuPH9DiWKU6mmrhEV",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 3,
+   "new_uids_30d": 31,
+   "new_uids_paid": 6,
+   "zero_pay_uid_pct": 35.9,
+   "median_paid_uid_tao_day": 0.00025,
+   "new_uid_hit_rate_pct": 19.4,
+   "new_uid_mean_tao_day": 3e-05,
+   "breakeven_days": 6807.06,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 34.6,
+   "top_earners": [
+    [
+     "5D7c2UWFiZ3ss8wNfhGEZjGRn86N7fftuPH9DiWKU6mmrhEV",
+     0.7735
+    ],
+    [
+     "5E2fmSgEjW5yvSCeUurU2Bt8WC7Gr2xkRg8zxG9ptAGEdejQ",
+     0.53298
+    ],
+    [
+     "5EbyeGwcSXc8juiDNqnHvfN8cbFZKQ8woCQxpahDBtDiVVDM",
+     0.50253
+    ],
+    [
+     "5ECEEZgW8yNEevfzDKTVxptA8h2vQFZi91GtWFLLLQJJcrpT",
+     0.45155
+    ],
+    [
+     "5GZGCAGwJqA3yp7uKrmsY8HEcaYxWxbPFeSRxrLDYuM2HqTf",
+     0.41702
+    ],
+    [
+     "5CM5oMcd2orcd52G3H4v8LctGFD3kDUuM8Tzs5QDdL8Hg2X4",
+     0.38791
+    ],
+    [
+     "5EBxmbEkVddgAZTc2o7VZBQdaS3L6snphTEMD44gSsFfcEYh",
+     0.34555
+    ],
+    [
+     "5HiYVMLQZ5BXqCsrWf85Ta8Lq5sQWV2VgMsx9YPqUAM33MhP",
+     0.33256
+    ],
+    [
+     "5HW4CpDPNo4jhMXXQc9KcPgA6UhrhWp37cMPW4TuuEQnBKsD",
+     0.30747
+    ],
+    [
+     "5Fbp78xxRznWeTngcmdZzqApGVpxVR7KzE8DnDvQX7A1GZpz",
+     0.27264
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 7,
+   "name": "Tensorader",
+   "age_days": 15.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003617,
+   "reg_burn_tao": 0.215195,
+   "immunity_hours": 12.0,
+   "miner_pay_tao_day": 9.2183,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 9.2183,
+   "paid_uids_ext": 21,
+   "paid_coldkeys_ext": 21,
+   "eff_operators": 17.66,
+   "top1_ck_pct": 10.1,
+   "top5_ck_pct": 39.6,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5GP1pdq73vk854xcub9zBVEF8uVXTJKgqRYHXfJhx19N2tHC",
+   "newcomer_pay_pct": 53.3,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 13,
+   "new_uids_30d": 255,
+   "new_uids_paid": 21,
+   "zero_pay_uid_pct": 91.7,
+   "median_paid_uid_tao_day": 0.36797,
+   "new_uid_hit_rate_pct": 8.2,
+   "new_uid_mean_tao_day": 0.03658,
+   "breakeven_days": 5.88,
+   "validators_paid": 4,
+   "top1_validator_ck_pct": 61.5,
+   "top_earners": [
+    [
+     "5GP1pdq73vk854xcub9zBVEF8uVXTJKgqRYHXfJhx19N2tHC",
+     0.92818
+    ],
+    [
+     "5GjQrXYSYp1ituyqEHxouYKa9bgkgNnWcxCKBu34DFaANe1X",
+     0.79738
+    ],
+    [
+     "5F6a7sXJt4Ev6KPvsgmYWiVyvyXnVjQVzpkjZQxNfpBbbDjH",
+     0.68008
+    ],
+    [
+     "5E7b1EB5kF3f2tpubfXc5JcPUnQqZzLqei5qHKrMBynoWw6r",
+     0.63349
+    ],
+    [
+     "5E4aCRsjpWWpMuKvVksvqkTRTq8F4E4mp9MpP9ViCVwfzxgA",
+     0.61087
+    ],
+    [
+     "5CLd8tAAWA6bQ2ZsY7XSXYnMnZdvuwzMTzg6VRMg7Zt1yccd",
+     0.58083
+    ],
+    [
+     "5GpGtWp8jFEkaiR7tMoJgd2GURpPAH1usvtuHiuuwanZSEUu",
+     0.47493
+    ],
+    [
+     "5C8HepDd35dLnLNMxPP5GcQycDeqUWpMx8tHiR2Y9kLGbZXY",
+     0.47059
+    ],
+    [
+     "5CiQ7SPHnDSzXjoZQW7HZAFZCNV7Upd9aZTakPea4hs4BX3z",
+     0.4257
+    ],
+    [
+     "5DoG7pRr4ZP2nE2Uid342aw7RDBfarzcgDVLbcm8TV6ngWUs",
+     0.36879
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 8,
+   "name": "Vanta",
+   "age_days": 1139.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.037127,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 4.0,
+   "miner_pay_tao_day": 133.1696,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 133.1696,
+   "paid_uids_ext": 21,
+   "paid_coldkeys_ext": 17,
+   "eff_operators": 1.81,
+   "top1_ck_pct": 71.8,
+   "top5_ck_pct": 99.9,
+   "uids_of_top_ck": 2,
+   "top1_ck": "5EBzTWPQxHR1f4fYMTvz1ohtworfFJvYgd5YXZofiQrEmuYn",
+   "newcomer_pay_pct": 0.3,
+   "new_uid_pay_pct": 14.6,
+   "newcomer_coldkeys_paid": 2,
+   "new_uids_30d": 159,
+   "new_uids_paid": 4,
+   "zero_pay_uid_pct": 91.3,
+   "median_paid_uid_tao_day": 0.00582,
+   "new_uid_hit_rate_pct": 2.5,
+   "new_uid_mean_tao_day": 0.12301,
+   "breakeven_days": 0.0,
+   "validators_paid": 13,
+   "top1_validator_ck_pct": 47.5,
+   "top_earners": [
+    [
+     "5EBzTWPQxHR1f4fYMTvz1ohtworfFJvYgd5YXZofiQrEmuYn",
+     95.56024
+    ],
+    [
+     "5GNpUKAcQoFcUmMpZdQCxxiiSGZ9aVNPLQGcctTpBmJMwcsp",
+     19.0008
+    ],
+    [
+     "5GKkRyYqkMRMzNSoCufTtQVWBSx1oj7rxNzMq8pdL9Bs3PCk",
+     18.09433
+    ],
+    [
+     "5F73TC6PDNiLVMY5uBFwk4Sp52twB4RrrjsB1DrNUucuKTXY",
+     0.42559
+    ],
+    [
+     "5HnHa1gDNEpdC3FsVZBtCZWh5SPHf5vL26oHN4HY9PBmHJHY",
+     0.01597
+    ],
+    [
+     "5ES1rhE9QZqHRDCgwMyzKF6h5tc8EdAmNi8ysBCxA2zEHGBF",
+     0.00728
+    ],
+    [
+     "5FCn8xHoksshHanqJU1gSVU7kKFVc3Dx1hgsjV3pJR96VRSj",
+     0.00728
+    ],
+    [
+     "5CFXYQFx63rQcszfQiQckE2xXQyiEZ7zujxUYWQ9Mi7z1ZMJ",
+     0.00728
+    ],
+    [
+     "5FvRFKxvL3JZVUEyJKKcnrb1PeiEXQwLHbSwupGD9FWcEbXL",
+     0.00726
+    ],
+    [
+     "5FvrdVj4YiVoCRkyfWQkbtLySTZ14cmxo6673rB5cW7aEAX2",
+     0.00582
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 9,
+   "name": "iota",
+   "age_days": 1137.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.023933,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 70.4552,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 70.4552,
+   "paid_uids_ext": 2,
+   "paid_coldkeys_ext": 2,
+   "eff_operators": 2.0,
+   "top1_ck_pct": 50.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5EXZ27tmmfGuHxPqmmWJsqnj51XAQ13hqmsAFra8GrfEERyP",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 70,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.2,
+   "median_paid_uid_tao_day": 35.22762,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 40.1,
+   "top_earners": [
+    [
+     "5EXZ27tmmfGuHxPqmmWJsqnj51XAQ13hqmsAFra8GrfEERyP",
+     35.22762
+    ],
+    [
+     "5EPGiYRPuPcoMDPV3wGo9SbbwziFtTvnKtp7s2XuVqquMrLr",
+     35.22762
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 10,
+   "name": "Pareton",
+   "age_days": 945.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003349,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 42.0,
+   "miner_pay_tao_day": 9.86,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 31,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 12,
+   "top1_validator_ck_pct": 67.4,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 11,
+   "name": "TrajectoryRL",
+   "age_days": 938.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.009186,
+   "reg_burn_tao": 0.02,
+   "immunity_hours": 36.0,
+   "miner_pay_tao_day": 27.0432,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 27.0432,
+   "paid_uids_ext": 10,
+   "paid_coldkeys_ext": 10,
+   "eff_operators": 5.93,
+   "top1_ck_pct": 27.9,
+   "top5_ck_pct": 82.4,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5EyK8fsbqZgQ1QVxSRxheZgYH4af9nSkmJX1tdWHLtHUR534",
+   "newcomer_pay_pct": 32.4,
+   "new_uid_pay_pct": 72.1,
+   "newcomer_coldkeys_paid": 3,
+   "new_uids_30d": 26,
+   "new_uids_paid": 9,
+   "zero_pay_uid_pct": 96.0,
+   "median_paid_uid_tao_day": 1.89162,
+   "new_uid_hit_rate_pct": 34.6,
+   "new_uid_mean_tao_day": 0.81265,
+   "breakeven_days": 0.02,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 85.3,
+   "top_earners": [
+    [
+     "5EyK8fsbqZgQ1QVxSRxheZgYH4af9nSkmJX1tdWHLtHUR534",
+     7.53966
+    ],
+    [
+     "5G3Yd4t9RDrQRzoiwCMD8wo3xUqsz7u2cSuMegw93XwbiYdU",
+     5.02644
+    ],
+    [
+     "5E9TCYJuBRNQZm3vTHYxbtckw2j2VoicsqpkporVhgnMXAiy",
+     4.96648
+    ],
+    [
+     "5HnJwpM3oexARqdJK7fiqhRkh2THJY1VDaqYoZG1tSfwhvDd",
+     2.51322
+    ],
+    [
+     "5EnM6guSgLvSSTNfVZ2npWaHafpiVwbHCR5rq2iuxZYJbVEM",
+     2.24895
+    ],
+    [
+     "5FHby4z5kjWckae4o6HkmQGFbCiNoEDbAkqryGbqN5AuLVeT",
+     1.53428
+    ],
+    [
+     "5DqEWf4WN71Z5Aad8aKL8v8ZUmTikLWvMMvjhobyBHe3A9zm",
+     1.24355
+    ],
+    [
+     "5GbiKZuktSM8dD9uthPgyDe8RL1tH3eKYE1NhMiMpS8EoPR3",
+     0.75391
+    ],
+    [
+     "5FhJ3mbDkjQ5G5y3rUrBFAJ68vdJjMr24JyPuE8pg6X1Q6YE",
+     0.60837
+    ],
+    [
+     "5HR9SfBSjwtveDeymPB6wV2QkxcS3o4jPXnoRGHRCr8GqW7s",
+     0.60837
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 12,
+   "name": "Horde",
+   "age_days": 1030.7,
+   "tempo": 360,
+   "uids": 64,
+   "max_uids": 64,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004629,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 4.9,
+   "miner_pay_tao_day": 13.6272,
+   "owner_capture_pct": 99.4,
+   "external_pay_tao_day": 0.0789,
+   "paid_uids_ext": 3,
+   "paid_coldkeys_ext": 2,
+   "eff_operators": 1.56,
+   "top1_ck_pct": 76.7,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 2,
+   "top1_ck": "5DRgdM9CWox94rm6fVRJGmTU9wNKfdZ9rcQuRz4XSaWQD8rd",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 16.8,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 48,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 94.0,
+   "median_paid_uid_tao_day": 0.01838,
+   "new_uid_hit_rate_pct": 2.1,
+   "new_uid_mean_tao_day": 0.00028,
+   "breakeven_days": 1.81,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 62.6,
+   "top_earners": [
+    [
+     "5DRgdM9CWox94rm6fVRJGmTU9wNKfdZ9rcQuRz4XSaWQD8rd",
+     0.06049
+    ],
+    [
+     "5DPkFaFceNsRJ7nrLGMdnGtXkkvMuF2GESXCN2gPx2ScKouE",
+     0.01838
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 13,
+   "name": "Data Universe",
+   "age_days": 1079.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003504,
+   "reg_burn_tao": 0.001565,
+   "immunity_hours": 40.0,
+   "miner_pay_tao_day": 10.3152,
+   "owner_capture_pct": 72.0,
+   "external_pay_tao_day": 2.8923,
+   "paid_uids_ext": 237,
+   "paid_coldkeys_ext": 145,
+   "eff_operators": 73.42,
+   "top1_ck_pct": 4.5,
+   "top5_ck_pct": 16.6,
+   "uids_of_top_ck": 10,
+   "top1_ck": "5CykFXoJoJozvkPKUaAJujmcVext85a9MZyLzhjnry9XVGYS",
+   "newcomer_pay_pct": 89.8,
+   "new_uid_pay_pct": 98.6,
+   "newcomer_coldkeys_paid": 127,
+   "new_uids_30d": 244,
+   "new_uids_paid": 234,
+   "zero_pay_uid_pct": 4.0,
+   "median_paid_uid_tao_day": 0.00885,
+   "new_uid_hit_rate_pct": 95.9,
+   "new_uid_mean_tao_day": 0.01168,
+   "breakeven_days": 0.13,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 54.4,
+   "top_earners": [
+    [
+     "5CykFXoJoJozvkPKUaAJujmcVext85a9MZyLzhjnry9XVGYS",
+     0.13084
+    ],
+    [
+     "5G44ng1oocEDy7pru51U9rRP9ncBa61nhS37a5Xy1KkdMha8",
+     0.09948
+    ],
+    [
+     "5Ek8bGPoH9ZYmbG58fnfXSTxSWAeitxkKZ9w2RGePt6ZLh2N",
+     0.09144
+    ],
+    [
+     "5Dyk5LjcoWQZtYUq5PGpA3Ad7BWTu31z66vat3Yb7i8DRzNX",
+     0.07941
+    ],
+    [
+     "5CJd6YVchz12aB4bYzL8VSbM8yfmYSZiQsJWbF1Zkv9NqQF9",
+     0.07775
+    ],
+    [
+     "5EAMnzwgtxXPDrJU5yKf5P5zfNV12zr8854xwfG78B8Ntn5y",
+     0.07448
+    ],
+    [
+     "5CJDdXoAyApM8CbQotopTbs7i9Mq2tqYLy4v2JQz6yFGTREd",
+     0.06295
+    ],
+    [
+     "5FucEAg7uSXoWPTzvs64STnsTYPc2PHSMH8v6E6H9XqmA7kP",
+     0.05776
+    ],
+    [
+     "5GW2NTWKXseSBs8Fm9WrFhGrhpBxZroMraKPsxA4V8WQgjnH",
+     0.05743
+    ],
+    [
+     "5HKibaFDEYYz55MA3cuJMDKvNM22wWHwEeSqonodemehiXR5",
+     0.05494
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 14,
+   "name": "Cacheon",
+   "age_days": 670.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.008372,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 24.6466,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 24.6466,
+   "paid_uids_ext": 5,
+   "paid_coldkeys_ext": 5,
+   "eff_operators": 4.61,
+   "top1_ck_pct": 27.7,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HQdh3efEbrA1dsCrYvp4LC6BardFg5AHd9vhtVmPP5b1Ro8",
+   "newcomer_pay_pct": 86.6,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 4,
+   "new_uids_30d": 102,
+   "new_uids_paid": 5,
+   "zero_pay_uid_pct": 98.0,
+   "median_paid_uid_tao_day": 4.88226,
+   "new_uid_hit_rate_pct": 4.9,
+   "new_uid_mean_tao_day": 0.24403,
+   "breakeven_days": 0.0,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 78.3,
+   "top_earners": [
+    [
+     "5HQdh3efEbrA1dsCrYvp4LC6BardFg5AHd9vhtVmPP5b1Ro8",
+     6.83848
+    ],
+    [
+     "5Co2pVt8hJ92WoUAE7tyfed3W1LtWeiwEA1Xo59Jy8g6pyzW",
+     6.23691
+    ],
+    [
+     "5F4vwe4DnVxY6BhCcr5W8H4cSN31w558SSU1gWqjuRnZmmMs",
+     4.88226
+    ],
+    [
+     "5EvNS1dw9g9JoUip8Rvyof8GUNtuYJKQm714R6EGAqTZ2F48",
+     3.37901
+    ],
+    [
+     "5Hj7AtXWP6fJdRaD9ir1s3mXRDbYs86K7RS7sbanBcUmgj6o",
+     3.30993
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 15,
+   "name": "ORO",
+   "age_days": 320.9,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.013531,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 39.8323,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 39.8323,
+   "paid_uids_ext": 54,
+   "paid_coldkeys_ext": 40,
+   "eff_operators": 1.05,
+   "top1_ck_pct": 97.4,
+   "top5_ck_pct": 98.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5Dq3MofTYH4255VzH8qRSuWG3QwRPsiwLyroVaCEdfkH36ci",
+   "newcomer_pay_pct": 99.2,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 31,
+   "new_uids_30d": 245,
+   "new_uids_paid": 54,
+   "zero_pay_uid_pct": 77.9,
+   "median_paid_uid_tao_day": 0.01984,
+   "new_uid_hit_rate_pct": 22.0,
+   "new_uid_mean_tao_day": 0.16325,
+   "breakeven_days": 0.61,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 47.1,
+   "top_earners": [
+    [
+     "5Dq3MofTYH4255VzH8qRSuWG3QwRPsiwLyroVaCEdfkH36ci",
+     38.81533
+    ],
+    [
+     "5F9fLpdufnTDDuVf8JeqUp7Xf7QsqfGZo8BMUS3u4UbtA777",
+     0.09477
+    ],
+    [
+     "5DHuiM3AF4a25Gu763wa9gA15REpozfr6br1DaMy13owNxWC",
+     0.04442
+    ],
+    [
+     "5EvuKK83W5FdMxEK9FsovZYSa7PxEaXM5ByzgDLjmVm5d2qw",
+     0.04087
+    ],
+    [
+     "5DvkrXoJv4iW2S2ZdUVuSibhJqZCktwsfw6mKUBiY42BJP6n",
+     0.04028
+    ],
+    [
+     "5EcZ7p6BieiUiR3xDLzHgUJAn4DmiqcA9MQfcNnHsDRg8hWM",
+     0.03791
+    ],
+    [
+     "5DFLhMqNqCLw6ArEWL4DamGGsMNubEq9uwxWaacKWGU1gEqE",
+     0.03731
+    ],
+    [
+     "5EqZRQRuDmzohhV4MWWubqmiXMkfa4meBxYa1U1HS9SZvSw8",
+     0.03672
+    ],
+    [
+     "5CSHVaSYfuxLh1jY1kr1NT8z4rPPaQ7RKQ8dANBa4GGT5iWx",
+     0.03554
+    ],
+    [
+     "5EtZHQ6g4UUVf6MBr78r8F2PxmrSEfGyMBx4dkYaRPQpaJXG",
+     0.03554
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL",
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 16,
+   "name": "SN16",
+   "age_days": 39.6,
+   "tempo": 360,
+   "uids": 84,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.000824,
+   "reg_burn_tao": 0.999999,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 2.4251,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 2.4251,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5ELQ9TkVWBkYKn7SFCg4SAKfayZnTY8RNv6x3EqrRfRo3qwL",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 1,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 98.8,
+   "median_paid_uid_tao_day": 2.42512,
+   "new_uid_hit_rate_pct": 100.0,
+   "new_uid_mean_tao_day": 2.42512,
+   "breakeven_days": 0.41,
+   "validators_paid": 2,
+   "top1_validator_ck_pct": 74.4,
+   "top_earners": [
+    [
+     "5ELQ9TkVWBkYKn7SFCg4SAKfayZnTY8RNv6x3EqrRfRo3qwL",
+     2.42512
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 17,
+   "name": "404\u2014GEN",
+   "age_days": 949.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.005589,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 16.4524,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 16.4524,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HKVUoKsd4VbG9S3tUWuybnbqeQNKTW8yzyTzdPbk7aLYBAK",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 54,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 16.45244,
+   "new_uid_hit_rate_pct": 1.9,
+   "new_uid_mean_tao_day": 0.30467,
+   "breakeven_days": 0.0,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 33.2,
+   "top_earners": [
+    [
+     "5HKVUoKsd4VbG9S3tUWuybnbqeQNKTW8yzyTzdPbk7aLYBAK",
+     16.45244
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 18,
+   "name": "Zeus",
+   "age_days": 1121.3,
+   "tempo": 1800,
+   "uids": 257,
+   "max_uids": 257,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002627,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 218.4,
+   "miner_pay_tao_day": 7.752,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 7.752,
+   "paid_uids_ext": 31,
+   "paid_coldkeys_ext": 24,
+   "eff_operators": 2.86,
+   "top1_ck_pct": 56.0,
+   "top5_ck_pct": 92.8,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5GriqRJ26ejLUbiYwFCuRSHts1wSSvh6bZC4FxQxVCsL8WGf",
+   "newcomer_pay_pct": 58.5,
+   "new_uid_pay_pct": 58.6,
+   "newcomer_coldkeys_paid": 4,
+   "new_uids_30d": 7,
+   "new_uids_paid": 6,
+   "zero_pay_uid_pct": 87.5,
+   "median_paid_uid_tao_day": 0.00689,
+   "new_uid_hit_rate_pct": 85.7,
+   "new_uid_mean_tao_day": 0.64904,
+   "breakeven_days": 1.54,
+   "validators_paid": 9,
+   "top1_validator_ck_pct": 78.3,
+   "top_earners": [
+    [
+     "5GriqRJ26ejLUbiYwFCuRSHts1wSSvh6bZC4FxQxVCsL8WGf",
+     4.33812
+    ],
+    [
+     "5CUew15JH3gnfHYHbUFeikos3NDMx1iSm2GBkAXN15zQvvQx",
+     0.80341
+    ],
+    [
+     "5CtRAooxMAbZm1fzwBUGxBw3GcbvVU5BRQ8jj3T2Z9dgPLBT",
+     0.78847
+    ],
+    [
+     "5Epk7VxpijtVUoW8m5vU4CmUpH1hMaqBmWmL5HJ1zD9tHY39",
+     0.73466
+    ],
+    [
+     "5Ew4vMqUWEVBovU8Gb1AiPEFo6LDkJaEgmshJTctNkvvnkEF",
+     0.53083
+    ],
+    [
+     "5CvemdyYR1m5rRM2sxffpjHKMY7r6pUCnYk4mdfN5wDFS34z",
+     0.1887
+    ],
+    [
+     "5EbiVhNo4wY3awKnziLiHnmLpxbvkim4cURnwMQBpBbVXRPh",
+     0.14004
+    ],
+    [
+     "5Gsy8EyyLZjJoxTo98LbjqSL9dsX5NcNQC3XyiqX429V5EEN",
+     0.1315
+    ],
+    [
+     "5EHWLxmb8P9HZKsXLawQ4Y9nUmqAjwy2bZWJtnWGEJBfyYmf",
+     0.00745
+    ],
+    [
+     "5DFdCXPeM2MXHDqYMijNbwCMzD3ZXXSneJWURAC2G56G954j",
+     0.00733
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL",
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 19,
+   "name": "blockmachine",
+   "age_days": 1072.4,
+   "tempo": 7200,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.007519,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 72.0,
+   "miner_pay_tao_day": 22.1939,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 22.1939,
+   "paid_uids_ext": 32,
+   "paid_coldkeys_ext": 31,
+   "eff_operators": 9.83,
+   "top1_ck_pct": 21.4,
+   "top5_ck_pct": 60.7,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5F1jjRqXdUM5dvHLwKb9bFBTGXPvsDs8KwxdFMYnbYA9izFS",
+   "newcomer_pay_pct": 18.8,
+   "new_uid_pay_pct": 32.4,
+   "newcomer_coldkeys_paid": 11,
+   "new_uids_30d": 23,
+   "new_uids_paid": 14,
+   "zero_pay_uid_pct": 87.0,
+   "median_paid_uid_tao_day": 0.1687,
+   "new_uid_hit_rate_pct": 60.9,
+   "new_uid_mean_tao_day": 0.31235,
+   "breakeven_days": 3.2,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 46.3,
+   "top_earners": [
+    [
+     "5F1jjRqXdUM5dvHLwKb9bFBTGXPvsDs8KwxdFMYnbYA9izFS",
+     4.7398
+    ],
+    [
+     "5EZNqbKNMozwkj23sKNrAxvz2XqdJdKSty1kwndpPqhdh1B4",
+     2.96936
+    ],
+    [
+     "5EeoiyiATJggMYc88wgpkcP1C4664WQDRx7Ewe8tL3evYtkL",
+     2.31569
+    ],
+    [
+     "5FNqcHv5CmjnpuYxGoz2WzXb7PsWWTuaFJhRp2mXX7dH1o5h",
+     1.77036
+    ],
+    [
+     "5DgEgLda1Uc8V9BfHzSSDTpZeGVHpbzpAWggVv6ukpGEKn26",
+     1.68205
+    ],
+    [
+     "5GR5CRALc6yuuqq5V3GTD9MVmLzv4Cv84fFcM4sENYVLBkYD",
+     1.5766
+    ],
+    [
+     "5CdKxGzFQ7eiuAGq7m2mX4ft34bpLAptGNfTYeeQpUo874Xv",
+     1.21462
+    ],
+    [
+     "5E1arpwnNWe5tqbTm1P3o8BRQnYDxD3LmV4kG8vebKTWer9e",
+     1.15011
+    ],
+    [
+     "5Cz6zVdMCqfbWdDVSmvTMFLYYxZShh4N1ZUULy8nMar8wG2H",
+     0.93617
+    ],
+    [
+     "5GENm6gYbgzcMAAufZbYvnGq8co8hjRRbotmSHD3kLkLrhyN",
+     0.70321
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 20,
+   "name": "Witness",
+   "age_days": 1070.4,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001577,
+   "reg_burn_tao": 0.2,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 3.7925,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 3.7925,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5EU2F1eeTmq1HNzY9yZbnSo4QHfS7hdyMEDYQ5r59GKxkFpa",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 0,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 3.79249,
+   "new_uid_hit_rate_pct": null,
+   "new_uid_mean_tao_day": null,
+   "breakeven_days": null,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 61.1,
+   "top_earners": [
+    [
+     "5EU2F1eeTmq1HNzY9yZbnSo4QHfS7hdyMEDYQ5r59GKxkFpa",
+     3.79249
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 21,
+   "name": "AdTAO",
+   "age_days": 905.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002222,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 36.0,
+   "miner_pay_tao_day": 6.5411,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 6.5411,
+   "paid_uids_ext": 20,
+   "paid_coldkeys_ext": 20,
+   "eff_operators": 4.5,
+   "top1_ck_pct": 40.4,
+   "top5_ck_pct": 80.3,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5EJTT2mCizsgkWNEDC2WBQH6MEeuPeG39LiJgye2zNCWe24G",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 56,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 91.9,
+   "median_paid_uid_tao_day": 0.09977,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 55.7,
+   "top_earners": [
+    [
+     "5EJTT2mCizsgkWNEDC2WBQH6MEeuPeG39LiJgye2zNCWe24G",
+     2.64276
+    ],
+    [
+     "5DWsz9n5erN6iHBbfeTcR7MoY2e9LpNZKEkwJgJpvj4CjBRB",
+     1.3214
+    ],
+    [
+     "5EqA8oYuh5ZddqCGxLueDJMRTrkgbsJmkCmcD2aqjmk43DYz",
+     0.52855
+    ],
+    [
+     "5HnGLm2R4mXCFpCaDqgAq7ow4ZVUhR3hrM3aEpBWDNSWRV5G",
+     0.42286
+    ],
+    [
+     "5EjxjwrNp31cwZRtbGtiCBeSjRx6WVrwdGhcXhufL5UipGot",
+     0.3342
+    ],
+    [
+     "5DJkjjQhj84Lw3dcrpfNBR7FAvBWR1GgH9bnzVQK8XHdEKMV",
+     0.27063
+    ],
+    [
+     "5GxggCEk13jJ1oyTDm34WCeFBZPjpuNnLwhggHmcaQiLX4gd",
+     0.20885
+    ],
+    [
+     "5GKovRLww5pu9rFbvvGfmfKyyBMB7Yb2NtXVcWk7JRUjQAUc",
+     0.1732
+    ],
+    [
+     "5Dnv7C7xpzy7AYQoT3eSmUsLsuNCFatUbTEsAXbHU13qEPob",
+     0.13856
+    ],
+    [
+     "5Chfjjiza6Zdk1KawE6ihzA5dZFqdtcu7oKcCAGHLgASP63Y",
+     0.11086
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 22,
+   "name": "Desearch",
+   "age_days": 1065.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002623,
+   "reg_burn_tao": 0.001153,
+   "immunity_hours": 24.0,
+   "miner_pay_tao_day": 7.6486,
+   "owner_capture_pct": 30.3,
+   "external_pay_tao_day": 5.3308,
+   "paid_uids_ext": 241,
+   "paid_coldkeys_ext": 14,
+   "eff_operators": 8.14,
+   "top1_ck_pct": 18.2,
+   "top5_ck_pct": 70.2,
+   "uids_of_top_ck": 43,
+   "top1_ck": "5EsoW9GiNLdWw55XE3TpXx1zxE8w9r5BpA5f1tjYfDYFbbum",
+   "newcomer_pay_pct": 75.8,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 11,
+   "new_uids_30d": 249,
+   "new_uids_paid": 241,
+   "zero_pay_uid_pct": 3.2,
+   "median_paid_uid_tao_day": 0.02239,
+   "new_uid_hit_rate_pct": 96.8,
+   "new_uid_mean_tao_day": 0.02141,
+   "breakeven_days": 0.05,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 63.9,
+   "top_earners": [
+    [
+     "5EsoW9GiNLdWw55XE3TpXx1zxE8w9r5BpA5f1tjYfDYFbbum",
+     0.97252
+    ],
+    [
+     "5DP6Tae2kpUsdYxszFHVENzKcZaqRLne9HXPoJMPYppkVFcQ",
+     0.94128
+    ],
+    [
+     "5DyGqAGnSxSKng783dKX5hdN3oy7rSEARyyQKckxm94RPV4p",
+     0.9121
+    ],
+    [
+     "5EfFFeomvSg5CxjRH8tnQ8u5z89Jhdg8y56XhMEJNtFbXqhZ",
+     0.49131
+    ],
+    [
+     "5EP2k4V64J4TJx5jqnxuRcThpXqqAVLCyNUsAZLi3aNDMLap",
+     0.42468
+    ],
+    [
+     "5HVbMkSCa4PFEPXpbSRDyXMZ6qYHVG1FRo2j8LSqMMmyRpLF",
+     0.29378
+    ],
+    [
+     "5Fenjs8YXkk31fyzZyMn2MYxeLtgwN6DNng6L6bfhLcYpu9f",
+     0.28936
+    ],
+    [
+     "5Gs8zS6SDS4qxwBGtLEQEHuQc4hPkFEZi33Nx6gRThxQmDoy",
+     0.27644
+    ],
+    [
+     "5FRytV3uc2W2e2vKkKk9o3ibR4gaLa3V59tWsfGGMF59sJvf",
+     0.27347
+    ],
+    [
+     "5EqdnN92SJb4CcKGww2nUDGYnsCWtqCg2hifBRRzJLqUGjSr",
+     0.26316
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 23,
+   "name": "Trishool",
+   "age_days": 1057.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004824,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 50.0,
+   "miner_pay_tao_day": 11.4301,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 1,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": null,
+   "breakeven_days": null,
+   "validators_paid": 14,
+   "top1_validator_ck_pct": 40.8,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 24,
+   "name": "ms.computer",
+   "age_days": 991.6,
+   "tempo": 360,
+   "uids": 1024,
+   "max_uids": 1024,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.010666,
+   "reg_burn_tao": 0.10698,
+   "immunity_hours": 18.0,
+   "miner_pay_tao_day": 25.3597,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 25.3597,
+   "paid_uids_ext": 777,
+   "paid_coldkeys_ext": 93,
+   "eff_operators": 29.42,
+   "top1_ck_pct": 9.4,
+   "top5_ck_pct": 27.6,
+   "uids_of_top_ck": 77,
+   "top1_ck": "5DPkFaFceNsRJ7nrLGMdnGtXkkvMuF2GESXCN2gPx2ScKouE",
+   "newcomer_pay_pct": 34.4,
+   "new_uid_pay_pct": 99.8,
+   "newcomer_coldkeys_paid": 56,
+   "new_uids_30d": 1010,
+   "new_uids_paid": 774,
+   "zero_pay_uid_pct": 23.0,
+   "median_paid_uid_tao_day": 0.0268,
+   "new_uid_hit_rate_pct": 76.6,
+   "new_uid_mean_tao_day": 0.02524,
+   "breakeven_days": 4.24,
+   "validators_paid": 26,
+   "top1_validator_ck_pct": 59.8,
+   "top_earners": [
+    [
+     "5DPkFaFceNsRJ7nrLGMdnGtXkkvMuF2GESXCN2gPx2ScKouE",
+     2.39103
+    ],
+    [
+     "5GbiKZuktSM8dD9uthPgyDe8RL1tH3eKYE1NhMiMpS8EoPR3",
+     1.40312
+    ],
+    [
+     "5Dsk5x6k4mtDm6UpEwSZLganV4oFUhywSqFL65wdTQRjGmFk",
+     1.22456
+    ],
+    [
+     "5CknxoDyxrzkHaco16xo4MRLTkrMLPXpu8SgE4frj4nAX7Js",
+     1.07062
+    ],
+    [
+     "5Fk6vh4vKn3kzL1aFVYxYTo9e9QiYxQooyxeunKDX4ap6oj2",
+     0.90262
+    ],
+    [
+     "5ELLbGTVkBYHxf1C7u1rYo9Nf4MSHnEZXuizwaYLmM5NATZQ",
+     0.83335
+    ],
+    [
+     "5E7b1EB5kF3f2tpubfXc5JcPUnQqZzLqei5qHKrMBynoWw6r",
+     0.82727
+    ],
+    [
+     "5FWqc9yDc7TK7Yrq2MbrwCgwopazDNyP9YJwTgSBowbVaXMj",
+     0.82656
+    ],
+    [
+     "5DPWj6XvXoAMAscSGhitc2zSmMod2MvXYBJzgkr9qiuaNwJx",
+     0.81983
+    ],
+    [
+     "5CzJSupCfzUCrQmo3cKzXCV6Tuw6ABJbWNSXCZfW5RnTq9UY",
+     0.78266
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 25,
+   "name": "UR",
+   "age_days": 927.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003603,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 72.0,
+   "miner_pay_tao_day": 10.6081,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 10.6081,
+   "paid_uids_ext": 23,
+   "paid_coldkeys_ext": 21,
+   "eff_operators": 1.23,
+   "top1_ck_pct": 90.0,
+   "top5_ck_pct": 98.5,
+   "uids_of_top_ck": 2,
+   "top1_ck": "5CcHGEqKK3RXeEA2sVycHQAQGrqsyhWaYu9FjGtDVN6nwMwR",
+   "newcomer_pay_pct": 0.9,
+   "new_uid_pay_pct": 1.2,
+   "newcomer_coldkeys_paid": 9,
+   "new_uids_30d": 30,
+   "new_uids_paid": 13,
+   "zero_pay_uid_pct": 90.6,
+   "median_paid_uid_tao_day": 0.00881,
+   "new_uid_hit_rate_pct": 43.3,
+   "new_uid_mean_tao_day": 0.00418,
+   "breakeven_days": 0.12,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 52.7,
+   "top_earners": [
+    [
+     "5CcHGEqKK3RXeEA2sVycHQAQGrqsyhWaYu9FjGtDVN6nwMwR",
+     9.54827
+    ],
+    [
+     "5EMfux1tRHAL2TSRss8W5cD1tUMqT23F2oeUsRfshErhHUPq",
+     0.74262
+    ],
+    [
+     "5HgWk2NCr9ggvWDjfs38J9h7JX82oo6XT4KJoBdqeyYgKrPL",
+     0.06109
+    ],
+    [
+     "5Ggy38EZBTSXK1jQBoWSuhPByVChSvTDHcpTesi6yknAmHF4",
+     0.05242
+    ],
+    [
+     "5Cwi214ovcVAaCPH2JqoFiAGhy99EvC2R5WuNimm4QFBSfB6",
+     0.04401
+    ],
+    [
+     "5GsEyGRJ7NYA3dGpFNUANK9j69zjru7ZqGunkYStaJQ3cHjv",
+     0.0241
+    ],
+    [
+     "5Gp46RymQMogKY3SQbEKDjDbYbynkREXb23hAFpAZTvNZsJw",
+     0.02253
+    ],
+    [
+     "5Dt5WaRkC8vNFUf2kjGiQzdK7ehJhSGdWYZ6LZjEVTiqGcmN",
+     0.01405
+    ],
+    [
+     "5FRM9Zv6UM4rw5DKRWBJ635h8j5FMsFK9k91B78XdYxFoYsM",
+     0.00881
+    ],
+    [
+     "5DSGPbjhdyM4uxjr2gdcZTmpcwnetELpSWSTL2seHdt33VPG",
+     0.00881
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 26,
+   "name": "Pocket",
+   "age_days": 22.7,
+   "tempo": 360,
+   "uids": 225,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.011526,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 33.9319,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 33.9319,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5EEggdBGiBu1G1LQWmbD3w4qCFAZY8PzaM2D3WbN9evAaX3v",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 224,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.5,
+   "median_paid_uid_tao_day": 33.93194,
+   "new_uid_hit_rate_pct": 0.4,
+   "new_uid_mean_tao_day": 0.15285,
+   "breakeven_days": 6.54,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 71.7,
+   "top_earners": [
+    [
+     "5EEggdBGiBu1G1LQWmbD3w4qCFAZY8PzaM2D3WbN9evAaX3v",
+     33.93194
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 27,
+   "name": "Komms",
+   "age_days": 1104.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001697,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 168.0,
+   "miner_pay_tao_day": 4.997,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 245,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 44.1,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 28,
+   "name": "SayGM",
+   "age_days": 666.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.022134,
+   "reg_burn_tao": 0.1973,
+   "immunity_hours": 12.0,
+   "miner_pay_tao_day": 65.1475,
+   "owner_capture_pct": 0.1,
+   "external_pay_tao_day": 65.0946,
+   "paid_uids_ext": 124,
+   "paid_coldkeys_ext": 104,
+   "eff_operators": 13.13,
+   "top1_ck_pct": 24.1,
+   "top5_ck_pct": 44.5,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5GJqZYDskw7DGFxNmwfVNq3j27H5WJZbwwJJo4F4VcBXfGtF",
+   "newcomer_pay_pct": 54.4,
+   "new_uid_pay_pct": 69.7,
+   "newcomer_coldkeys_paid": 49,
+   "new_uids_30d": 138,
+   "new_uids_paid": 67,
+   "zero_pay_uid_pct": 49.6,
+   "median_paid_uid_tao_day": 0.26151,
+   "new_uid_hit_rate_pct": 48.6,
+   "new_uid_mean_tao_day": 0.32898,
+   "breakeven_days": 0.6,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 59.2,
+   "top_earners": [
+    [
+     "5GJqZYDskw7DGFxNmwfVNq3j27H5WJZbwwJJo4F4VcBXfGtF",
+     15.70016
+    ],
+    [
+     "5HBXSHKZvj6MLFF98bw4y7AN3eCXCrU447XYpRNKimpArGJK",
+     5.19259
+    ],
+    [
+     "5Fha4pxKmpP55oM8ar3p8eZgiJJQREcxyF4CDB2QeqxKba3M",
+     2.88465
+    ],
+    [
+     "5F6eBJCf1BvSMjd3UzsYXV6u1aznHE4vBM6grzwK76DnB6ts",
+     2.6764
+    ],
+    [
+     "5HBmLcrSUBfyUwCmnhrYMxcHDu1m1afPRPSz5pKZxMTAKqWi",
+     2.51978
+    ],
+    [
+     "5EkVEnuj99ieuhckR5DYssiT5Q8uAbeCD5aqgVBnSyQme23N",
+     2.22005
+    ],
+    [
+     "5D5guu4uwkAk1LKQkcX6odrd36DjeKw3aLuPM488ztpFuuUo",
+     1.84995
+    ],
+    [
+     "5Gy1GD4K8gVmm5c6vrgzanwFZJf7uiDm5mKJbo2X9sBkMc43",
+     1.35121
+    ],
+    [
+     "5HMo56u5ZtmyccZpu6oyCramL4CuhbGdGvK22jkRcnC8hnSj",
+     1.07377
+    ],
+    [
+     "5Fvci7wQKqS6c11QVvpmeJ8xPtpQaHNfq62jCw9mN4HN2M5T",
+     1.05984
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 29,
+   "name": "ho\u03c4floa\u03c4",
+   "age_days": 874.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002015,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 5.9322,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 5.9322,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HEEEExeJZ4Y8T2Go2GTxd6JyERJiu6KMvbDbZEjF99UmsZ3",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 11,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 5.93223,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 82.9,
+   "top_earners": [
+    [
+     "5HEEEExeJZ4Y8T2Go2GTxd6JyERJiu6KMvbDbZEjF99UmsZ3",
+     5.93223
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 30,
+   "name": "Endure Network",
+   "age_days": 892.7,
+   "tempo": 360,
+   "uids": 66,
+   "max_uids": 96,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002978,
+   "reg_burn_tao": 0.25,
+   "immunity_hours": 218.4,
+   "miner_pay_tao_day": 8.7679,
+   "owner_capture_pct": 98.0,
+   "external_pay_tao_day": 0.1727,
+   "paid_uids_ext": 41,
+   "paid_coldkeys_ext": 16,
+   "eff_operators": 5.03,
+   "top1_ck_pct": 40.2,
+   "top5_ck_pct": 74.4,
+   "uids_of_top_ck": 13,
+   "top1_ck": "5GekXoBfig3G9yqnYmD2N7VGruNQwqU2UpeksXDytzHEGduw",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 2,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 25.5,
+   "median_paid_uid_tao_day": 0.00519,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 40.7,
+   "top_earners": [
+    [
+     "5GekXoBfig3G9yqnYmD2N7VGruNQwqU2UpeksXDytzHEGduw",
+     0.06934
+    ],
+    [
+     "5CjDTeaXuyRqRC4MYDeCKpSMoSWtrfRYg45BY4wkMNWHXwPs",
+     0.01883
+    ],
+    [
+     "5CooLJr4p1xVXGxCP7ZH24gxctWQsbk1iwARdk3wYibKA4v4",
+     0.01714
+    ],
+    [
+     "5ELbUwwvtgcnQX5uu8EAHkDYWUqzvq4cP6pH6QdkKCnM16fU",
+     0.01169
+    ],
+    [
+     "5FHUyXbqNjT4tCG28yzBNT5frjKTxPKKFr2vVg57futv6Scz",
+     0.01153
+    ],
+    [
+     "5Do3jmVv6eiDsxJc9ECbo1TudqUnYJJpkwGMWsMDZgQYPFC9",
+     0.00584
+    ],
+    [
+     "5ENTJhfMJZaS6DDEsQaWBRg2oz3MtYNdyRPdh6YEpee5DFRF",
+     0.00571
+    ],
+    [
+     "5CSJYQNZkHke4oeKDX3W43t46FNeiedjgVZbUefMa31dk5ey",
+     0.00571
+    ],
+    [
+     "5CRgoZVbj38qszVRYPGTfAqLJzGwoibqa3UZ8Rk5HxfHHqU7",
+     0.00558
+    ],
+    [
+     "5EeccSyrxPYtYW5We2QheYnNaZWoqVKnXqdPE8kxfoNoQk7N",
+     0.00479
+    ]
+   ],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 31,
+   "name": "rec4ll",
+   "age_days": 347.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004094,
+   "reg_burn_tao": 0.99,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 12.0509,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 12.0509,
+   "paid_uids_ext": 250,
+   "paid_coldkeys_ext": 250,
+   "eff_operators": 250.0,
+   "top1_ck_pct": 0.4,
+   "top5_ck_pct": 2.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5E4e9SrXDFrTjangfhG3dNYbxpZwUhWev2qWykSntShxBfPE",
+   "newcomer_pay_pct": 93.6,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 234,
+   "new_uids_30d": 250,
+   "new_uids_paid": 250,
+   "zero_pay_uid_pct": 0.0,
+   "median_paid_uid_tao_day": 0.04821,
+   "new_uid_hit_rate_pct": 100.0,
+   "new_uid_mean_tao_day": 0.0482,
+   "breakeven_days": 20.54,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 63.1,
+   "top_earners": [
+    [
+     "5E4e9SrXDFrTjangfhG3dNYbxpZwUhWev2qWykSntShxBfPE",
+     0.04821
+    ],
+    [
+     "5D5F5CTkPSE9BkdA2Uyx9j9Fp8zZMs8wzro7XmAwqGDNmfDn",
+     0.04821
+    ],
+    [
+     "5HVQ8B3egLHJ57NKNe26Y3881Njh3Qge5gvjgdKT67hTj9w5",
+     0.04821
+    ],
+    [
+     "5EL2bk4UVn35Z1n8vREea4PKD9FVKonYMcrtEAj4rKaTcNKC",
+     0.04821
+    ],
+    [
+     "5E6pkymWPifyDy1A2qu6kBEo6evvkfbmqVHhqPJ3AQ1YCz5M",
+     0.04821
+    ],
+    [
+     "5FbxQiMkUWZGsgGQE2FquRjX41xhw14cpwRjWDiyszhFSis4",
+     0.04821
+    ],
+    [
+     "5GdZv4WjBZQSERm9NXix4NakvwX9A9wjtxYfo2ehDBwZLhFd",
+     0.04821
+    ],
+    [
+     "5EsnnQsZ81AX7Lp1U7Rq7msn332XAKbGwhPdeE7N8K17Sg67",
+     0.04821
+    ],
+    [
+     "5FEjHutoqV7YNAZAniXdPoykKfhChi27uKQHeYDRwKcMXCLd",
+     0.04821
+    ],
+    [
+     "5CPZoxfZKWaJdsNokcvHBV9k1YMVsCZrt5krGLSUYre5MfgC",
+     0.04821
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 32,
+   "name": "ItsAI",
+   "age_days": 994.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002209,
+   "reg_burn_tao": 0.036122,
+   "immunity_hours": 24.0,
+   "miner_pay_tao_day": 6.4867,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 6.4867,
+   "paid_uids_ext": 244,
+   "paid_coldkeys_ext": 79,
+   "eff_operators": 3.65,
+   "top1_ck_pct": 50.3,
+   "top5_ck_pct": 77.0,
+   "uids_of_top_ck": 66,
+   "top1_ck": "5CfgeXy4m9Yyt7ep6Ux7pvihL12RAQeHZ9rK79YzpS6SF6TX",
+   "newcomer_pay_pct": 41.7,
+   "new_uid_pay_pct": 99.1,
+   "newcomer_coldkeys_paid": 75,
+   "new_uids_30d": 249,
+   "new_uids_paid": 241,
+   "zero_pay_uid_pct": 2.8,
+   "median_paid_uid_tao_day": 0.01828,
+   "new_uid_hit_rate_pct": 96.8,
+   "new_uid_mean_tao_day": 0.02593,
+   "breakeven_days": 1.39,
+   "validators_paid": 4,
+   "top1_validator_ck_pct": 52.8,
+   "top_earners": [
+    [
+     "5CfgeXy4m9Yyt7ep6Ux7pvihL12RAQeHZ9rK79YzpS6SF6TX",
+     3.26275
+    ],
+    [
+     "5EnfrdAvh4jNvih4aQjmBPHiDh5bVzscKBUxjYXSLyb9ZKv5",
+     0.57377
+    ],
+    [
+     "5FW9u2TGizr8G7dzJjJvZ6HPYSLKiijnXk84SMTdrRxepFhs",
+     0.47912
+    ],
+    [
+     "5Ft2g6BMmY5pjjiNWGvoQxg98UhdcXAbbm3mw2wkKTgNrDw7",
+     0.47089
+    ],
+    [
+     "5CacXsURSStcDpLf7oea7EH9ndHU7NRUjhoXQhrWobpTVQuv",
+     0.20616
+    ],
+    [
+     "5GNsoLLU2ZuoN6AFcq49QiSmJt2K9kjcFhiVJV67PqVQic3g",
+     0.16333
+    ],
+    [
+     "5HjH5CUvrLMk25LZsTaTSMqPLikzRK4m2bjnZqnsfc7ugLv3",
+     0.01943
+    ],
+    [
+     "5D2pdLiZHds72CyHRrHMsteKJmgWXpgZJwPuwpmyLnS2KJAr",
+     0.01925
+    ],
+    [
+     "5HVUruBCZXT4ZfwjQdbHkRkqErHXSeZJKxtgJJE844th4XrP",
+     0.01925
+    ],
+    [
+     "5CXhkemgiGTEJGV62bB6Ky2Gc79DJEFs5zQnHUnd1F3Uco9r",
+     0.01925
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL",
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 33,
+   "name": "SN33",
+   "age_days": 935.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003608,
+   "reg_burn_tao": 0.09554,
+   "immunity_hours": 24.0,
+   "miner_pay_tao_day": 10.5922,
+   "owner_capture_pct": 25.3,
+   "external_pay_tao_day": 7.9076,
+   "paid_uids_ext": 247,
+   "paid_coldkeys_ext": 20,
+   "eff_operators": 14.62,
+   "top1_ck_pct": 14.3,
+   "top5_ck_pct": 44.0,
+   "uids_of_top_ck": 35,
+   "top1_ck": "5F9A6oAVZ4QpewHKdtuSmyyUrB9euiY4RHccC1njpFKg54c9",
+   "newcomer_pay_pct": 95.0,
+   "new_uid_pay_pct": 99.6,
+   "newcomer_coldkeys_paid": 19,
+   "new_uids_30d": 248,
+   "new_uids_paid": 246,
+   "zero_pay_uid_pct": 0.8,
+   "median_paid_uid_tao_day": 0.03264,
+   "new_uid_hit_rate_pct": 99.2,
+   "new_uid_mean_tao_day": 0.03175,
+   "breakeven_days": 3.01,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 44.0,
+   "top_earners": [
+    [
+     "5F9A6oAVZ4QpewHKdtuSmyyUrB9euiY4RHccC1njpFKg54c9",
+     1.13014
+    ],
+    [
+     "5GKEPdiD86Lzd6JWNX9a2KhNmatf8TfW2ZXZhvmbEWPHWzec",
+     0.64868
+    ],
+    [
+     "5H189eN4yxD7BAZ2SvvVAFCXauWttCrYQBBEzoSe9uuk5YFZ",
+     0.58794
+    ],
+    [
+     "5CXwQP4rXnSbWczKi99a2YpLCFWw9bYMyFYEx5Emk71e4Fkp",
+     0.57137
+    ],
+    [
+     "5DCokedemtFoPK73AS8HnoYNt7mHJMRQ4WtpPsusFmuKEgcB",
+     0.5426
+    ],
+    [
+     "5GVmR8KZaB61pUuaGk7iQWz491cSVCcsth7vHondpjF87Suo",
+     0.485
+    ],
+    [
+     "5GzrYo2FHqkH7e4n9h3dnH2XCW6DzWAeHdhUq5zH7sd1T7aN",
+     0.46137
+    ],
+    [
+     "5CDJuaHS7WuYUZQGRhUtgyMeNmS2KzUjqGc7qRx6JYXsmt4S",
+     0.42785
+    ],
+    [
+     "5EUdWUb81LXUWAiKWnf62BrNWFLvvbRhJ4hgpDefANQ5j1xZ",
+     0.39239
+    ],
+    [
+     "5GVs7eqqV2KEaYaZCpTvgoKjNa6ZZBs8UhUcj6UAtSRzQw1i",
+     0.39089
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 34,
+   "name": "Yugos",
+   "age_days": 858.9,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.010833,
+   "reg_burn_tao": 0.5,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 31.8912,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 31.8912,
+   "paid_uids_ext": 3,
+   "paid_coldkeys_ext": 3,
+   "eff_operators": 1.36,
+   "top1_ck_pct": 85.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5CkibZT2bHYxE2kjLKTRQq2NNfbeMPSY3L59aHn62nYqqM3m",
+   "newcomer_pay_pct": 5.0,
+   "new_uid_pay_pct": 5.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 26,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 98.8,
+   "median_paid_uid_tao_day": 3.18912,
+   "new_uid_hit_rate_pct": 3.8,
+   "new_uid_mean_tao_day": 0.06378,
+   "breakeven_days": 7.84,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 91.4,
+   "top_earners": [
+    [
+     "5CkibZT2bHYxE2kjLKTRQq2NNfbeMPSY3L59aHn62nYqqM3m",
+     27.10751
+    ],
+    [
+     "5DkoJqEF3V3WfZEKwRU582QERAhEErivyaxDyH1WxezCNMai",
+     3.18912
+    ],
+    [
+     "5GnYYSwLveT3kGY5QDbxZaQNNk4ngAWBbRpsAyxJjgJmqfQz",
+     1.59456
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 35,
+   "name": "TTedu",
+   "age_days": 26.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.030598,
+   "reg_burn_tao": 0.171973,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 90.0743,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 90.0743,
+   "paid_uids_ext": 5,
+   "paid_coldkeys_ext": 5,
+   "eff_operators": 3.27,
+   "top1_ck_pct": 36.2,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HbNKCzFviYnNeUW1CdFW1aWrhwHTpf8N4xphntF1qc1hU3V",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 5,
+   "new_uids_30d": 255,
+   "new_uids_paid": 5,
+   "zero_pay_uid_pct": 98.0,
+   "median_paid_uid_tao_day": 19.95866,
+   "new_uid_hit_rate_pct": 2.0,
+   "new_uid_mean_tao_day": 0.35603,
+   "breakeven_days": 0.48,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 42.8,
+   "top_earners": [
+    [
+     "5HbNKCzFviYnNeUW1CdFW1aWrhwHTpf8N4xphntF1qc1hU3V",
+     32.62798
+    ],
+    [
+     "5CAfxaf56emafbKJhHCHigHmVXNHxh7ifofLJiDj8LPBnEx2",
+     31.41318
+    ],
+    [
+     "5GuhVBtNAZTq6JHYEGDYMqCwHAP1nEuBGZRGcDWNuREK6Dqs",
+     19.95866
+    ],
+    [
+     "5HbPuo5w2WcY4JnDCDEoesPj36ZD2mYEUsxvjLak6KGR4yR4",
+     5.20674
+    ],
+    [
+     "5EHg1qQt262qMaUpwsrJ8cApyDE8aHTCeo7GQHpiZdDhq6zY",
+     0.86779
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 36,
+   "name": "Weir",
+   "age_days": 35.7,
+   "tempo": 360,
+   "uids": 87,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.007727,
+   "reg_burn_tao": 0.3,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 22.7459,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 22.7459,
+   "paid_uids_ext": 6,
+   "paid_coldkeys_ext": 6,
+   "eff_operators": 4.44,
+   "top1_ck_pct": 37.0,
+   "top5_ck_pct": 91.4,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5G9W8ieGKUrt6Z5B4Uvpoos5xEeWyoMhsKbsjJZMHPZfMc7e",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 1,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 92.8,
+   "median_paid_uid_tao_day": 2.83042,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": null,
+   "breakeven_days": null,
+   "validators_paid": 4,
+   "top1_validator_ck_pct": 56.6,
+   "top_earners": [
+    [
+     "5G9W8ieGKUrt6Z5B4Uvpoos5xEeWyoMhsKbsjJZMHPZfMc7e",
+     8.42054
+    ],
+    [
+     "5C8HZNRrKfREwzcftu2wt269U3FTvvdhWQsyNtc1FPpGTfJC",
+     4.62137
+    ],
+    [
+     "5GKHDVUxUXHbcMYwu9XNgsjw3jZpESRYEx6ubrdHUUZazB2q",
+     2.88805
+    ],
+    [
+     "5EHi2GfvZS6SogN3BUdYyaCoxpPY4vJKexzmXGm9sQgX5sZ5",
+     2.7728
+    ],
+    [
+     "5D73ihSMsTPfUasEWSef9SXarn6tdXS3DgMn6h3pE8vykviA",
+     2.07934
+    ],
+    [
+     "5EhgwH6yraXeDEaYwgScQYRoUMSzV51q8Zt6Sp4XEaT72YBh",
+     1.96383
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 37,
+   "name": "Aurelius",
+   "age_days": 898.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002382,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 7.012,
+   "owner_capture_pct": 85.7,
+   "external_pay_tao_day": 0.9995,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5FBmoc2S8EYx4YfRd9or67qYLqGn9oHn4eXDeEU7R3Ctazxd",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 23,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 0.99952,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 19,
+   "top1_validator_ck_pct": 69.2,
+   "top_earners": [
+    [
+     "5FBmoc2S8EYx4YfRd9or67qYLqGn9oHn4eXDeEU7R3Ctazxd",
+     0.99952
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 38,
+   "name": "ChronoLLM",
+   "age_days": 332.4,
+   "tempo": 1440,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003829,
+   "reg_burn_tao": 0.74,
+   "immunity_hours": 168.0,
+   "miner_pay_tao_day": 11.2963,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 11.2963,
+   "paid_uids_ext": 7,
+   "paid_coldkeys_ext": 5,
+   "eff_operators": 1.67,
+   "top1_ck_pct": 76.1,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 2,
+   "top1_ck": "5EHUVJmXF4zBMh4N8MMHZ6wL8v9DNxZvMt7CUbLpm88nfUMV",
+   "newcomer_pay_pct": 0.9,
+   "new_uid_pay_pct": 2.7,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 6,
+   "new_uids_paid": 2,
+   "zero_pay_uid_pct": 97.2,
+   "median_paid_uid_tao_day": 0.69104,
+   "new_uid_hit_rate_pct": 33.3,
+   "new_uid_mean_tao_day": 0.05071,
+   "breakeven_days": 14.59,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 86.3,
+   "top_earners": [
+    [
+     "5EHUVJmXF4zBMh4N8MMHZ6wL8v9DNxZvMt7CUbLpm88nfUMV",
+     8.60127
+    ],
+    [
+     "5C4z46FAT2gbY7wAbzi5k3xVJhYztBozZPv3dBU3arDs9Pu5",
+     1.33372
+    ],
+    [
+     "5EsdhkpA1zKqMzodTbu2VbmUWgV6LZwgsQkpeZ9Nd3VE4rZu",
+     0.69104
+    ],
+    [
+     "5Ef9913WEZRvHU5Hb5BESFTZmwEsYEhSe8m4ttVLLoKo53kX",
+     0.56299
+    ],
+    [
+     "5HBKyME7wWXYSG64hWVSZfS6Lcuc6VJsLakT8ScGDdKxM9EM",
+     0.10731
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 39,
+   "name": "Kokoah",
+   "age_days": 888.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.008092,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 50.0,
+   "miner_pay_tao_day": 23.8227,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 23.8227,
+   "paid_uids_ext": 13,
+   "paid_coldkeys_ext": 13,
+   "eff_operators": 5.51,
+   "top1_ck_pct": 28.2,
+   "top5_ck_pct": 87.4,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5F9LK2PMPoSjoatXGeXdpRdgjcY9QMjPpRTQ34ggDbwGzxSE",
+   "newcomer_pay_pct": 85.1,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 11,
+   "new_uids_30d": 94,
+   "new_uids_paid": 13,
+   "zero_pay_uid_pct": 94.7,
+   "median_paid_uid_tao_day": 0.85752,
+   "new_uid_hit_rate_pct": 13.8,
+   "new_uid_mean_tao_day": 0.25616,
+   "breakeven_days": 0.0,
+   "validators_paid": 12,
+   "top1_validator_ck_pct": 65.1,
+   "top_earners": [
+    [
+     "5F9LK2PMPoSjoatXGeXdpRdgjcY9QMjPpRTQ34ggDbwGzxSE",
+     6.72059
+    ],
+    [
+     "5FxvCi54CEL7VWX8QJiTryeL6WzbtCtqdvx12s2z7rNjB43a",
+     5.40395
+    ],
+    [
+     "5ECL8A7CskXFn6m4dKRmgxP5FaonXVGk6e6xN1HpCnZp3r6P",
+     3.40506
+    ],
+    [
+     "5EWy5j5HsyY2b4UDxYRcvE5otZSdbx8GU1d3ZBufchxCZMiJ",
+     2.68557
+    ],
+    [
+     "5FUGJgsjxR8uraPkwW2QLqq8pLmFovSJBoS4gDdcNWouL7PT",
+     2.60271
+    ],
+    [
+     "5HVkj1FEtwXUgKbCUMLquc2iXnd9vrNeKrffoTLJyMavytFo",
+     1.36678
+    ],
+    [
+     "5CQGdtWG9w4Nx8XbhQEVBxCXWLmcBWPMdA4BHbUrKyT2cfdx",
+     0.85752
+    ],
+    [
+     "5CcQCTxKbVYZqbbu5Mkj1Ri7oBGX9F8eE17VrUPcwBidK4eV",
+     0.63581
+    ],
+    [
+     "5GgtFzmgXgMpFCZiiu8k2QwDPBVP9Q98hWSE2N1wHXxDNPv2",
+     0.04912
+    ],
+    [
+     "5G9yHqRm6mhNReHsFbgNEp8wfCTuHNp9jTbjyWm61XZA4gzm",
+     0.04543
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 40,
+   "name": "Ralph",
+   "age_days": 176.1,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001406,
+   "reg_burn_tao": 0.99,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 4.1387,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 4.1387,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5GC9V7pLdpnurDCTLXiYwcTQVYrjQaFUUAfLNc3QfmqNa5NU",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 0,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 4.13872,
+   "new_uid_hit_rate_pct": null,
+   "new_uid_mean_tao_day": null,
+   "breakeven_days": null,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 64.6,
+   "top_earners": [
+    [
+     "5GC9V7pLdpnurDCTLXiYwcTQVYrjQaFUUAfLNc3QfmqNa5NU",
+     4.13872
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 41,
+   "name": "Almanac",
+   "age_days": 872.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.007362,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 48.0,
+   "miner_pay_tao_day": 23.7864,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 23.7864,
+   "paid_uids_ext": 153,
+   "paid_coldkeys_ext": 117,
+   "eff_operators": 13.57,
+   "top1_ck_pct": 18.1,
+   "top5_ck_pct": 48.9,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5EyNX631F6uVCyQJF9dfWkniCuHz5fb96bDcDcF4rM6geQs2",
+   "newcomer_pay_pct": 46.7,
+   "new_uid_pay_pct": 47.1,
+   "newcomer_coldkeys_paid": 9,
+   "new_uids_30d": 28,
+   "new_uids_paid": 16,
+   "zero_pay_uid_pct": 38.1,
+   "median_paid_uid_tao_day": 0.00334,
+   "new_uid_hit_rate_pct": 57.1,
+   "new_uid_mean_tao_day": 0.40044,
+   "breakeven_days": 0.25,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 73.6,
+   "top_earners": [
+    [
+     "5EyNX631F6uVCyQJF9dfWkniCuHz5fb96bDcDcF4rM6geQs2",
+     4.29896
+    ],
+    [
+     "5G1abWzDB3PaQhh9L3N8u4oh44U2j2GMdExTBsuPDcYKmbgX",
+     2.20966
+    ],
+    [
+     "5DqoT9fY7NRm6LtHnXaZgUTui284WPNoUHt2D53MsziKMA9p",
+     1.92959
+    ],
+    [
+     "5EnbxmHrjLoSmsX6rCNZyGBtHeL2VWBRNEr3bVjRLDq5BPKJ",
+     1.78042
+    ],
+    [
+     "5EACvYneifCcAdemyVvPAyTEFwwxBgJDfoTdqy1KuENLNqSy",
+     1.40455
+    ],
+    [
+     "5G1An7Ffm5BJCzcwoCBYTTc1785D22h85vuDEESPVgyDeuW8",
+     1.3272
+    ],
+    [
+     "5DyM7PbtvMNxru1u2r2CrzSzXnNvzFELusJVxYMsfCXRTngJ",
+     1.28633
+    ],
+    [
+     "5Gh3c5ePBsJBeKSDw9GVEBzCC3VPeSL817yZx941b3b811Li",
+     1.13676
+    ],
+    [
+     "5EaAMcMK7bvnr7E32E5FiVNqrETSpa5Zyt3gczg8RUCpU1aS",
+     0.95152
+    ],
+    [
+     "5CVDezVdisVnpEmnTN7peZdCpgV7Uq9XGSnwYAgZtZxNbUb1",
+     0.88542
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 42,
+   "name": "CADmind",
+   "age_days": 842.2,
+   "tempo": 360,
+   "uids": 418,
+   "max_uids": 2500,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002206,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 5.2274,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 5.2274,
+   "paid_uids_ext": 8,
+   "paid_coldkeys_ext": 8,
+   "eff_operators": 7.27,
+   "top1_ck_pct": 17.8,
+   "top5_ck_pct": 72.5,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5FhJ3mbDkjQ5G5y3rUrBFAJ68vdJjMr24JyPuE8pg6X1Q6YE",
+   "newcomer_pay_pct": 52.1,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 4,
+   "new_uids_30d": 238,
+   "new_uids_paid": 8,
+   "zero_pay_uid_pct": 98.0,
+   "median_paid_uid_tao_day": 0.67603,
+   "new_uid_hit_rate_pct": 3.4,
+   "new_uid_mean_tao_day": 0.02196,
+   "breakeven_days": 0.02,
+   "validators_paid": 18,
+   "top1_validator_ck_pct": 42.0,
+   "top_earners": [
+    [
+     "5FhJ3mbDkjQ5G5y3rUrBFAJ68vdJjMr24JyPuE8pg6X1Q6YE",
+     0.92886
+    ],
+    [
+     "5GZdD7oYhhCM3zzbRizPLA7TNSzYy3Kx48xktwYUHxe1xhJh",
+     0.76367
+    ],
+    [
+     "5E6pZ5KxSNnXkWDLcUU3Gs8TRwq7UwBWYq8Rtrk92oRSXRNh",
+     0.74305
+    ],
+    [
+     "5FLcWBRJDaQ8EtcAt8YU4kEoPAzowuzA6oSkHA43kkvNPhRY",
+     0.68117
+    ],
+    [
+     "5EWcvnEo8WLoDnajaM4Cy9nyBwNnfF9DP2W6iHmgmp9S36JH",
+     0.67089
+    ],
+    [
+     "5GbtPMD3DkMU3ubFmcaVXo9fcjvEyRauwpAHYkSQeFaXV4Qc",
+     0.65014
+    ],
+    [
+     "5EuwaWYRV2HaqNuqLb84juVb8uAoMoxFbTMCPr3GV6WpusR5",
+     0.6296
+    ],
+    [
+     "5EsdhkpA1zKqMzodTbu2VbmUWgV6LZwgsQkpeZ9Nd3VE4rZu",
+     0.16002
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 43,
+   "name": "Graphite",
+   "age_days": 870.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003823,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 11.2534,
+   "owner_capture_pct": 79.9,
+   "external_pay_tao_day": 2.2577,
+   "paid_uids_ext": 5,
+   "paid_coldkeys_ext": 4,
+   "eff_operators": 2.83,
+   "top1_ck_pct": 45.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HQQH3pFBf6vceKaScJGffcDbhyTBdruuVY6pcRNfh3somRB",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 1,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 98.0,
+   "median_paid_uid_tao_day": 0.29461,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 97.9,
+   "top_earners": [
+    [
+     "5HQQH3pFBf6vceKaScJGffcDbhyTBdruuVY6pcRNfh3somRB",
+     1.01641
+    ],
+    [
+     "5FpePtzL85wCfo5k49RnNLoQck3PLT8PdJT72nhRytHiZMzP",
+     0.66734
+    ],
+    [
+     "5Cfe4xtdCRBPR34QYeQgqsrKX1GviBVLs4FMSuqfnZDKEky8",
+     0.56966
+    ],
+    [
+     "5FmzciAQuNLrQ2YzqcCcjg29TUF2oqjprQ8TwtPK4NcM85bK",
+     0.00427
+    ]
+   ],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 44,
+   "name": "Score",
+   "age_days": 851.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.026237,
+   "reg_burn_tao": 0.053082,
+   "immunity_hours": 25.0,
+   "miner_pay_tao_day": 82.8897,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 82.8897,
+   "paid_uids_ext": 13,
+   "paid_coldkeys_ext": 10,
+   "eff_operators": 3.93,
+   "top1_ck_pct": 45.3,
+   "top5_ck_pct": 81.6,
+   "uids_of_top_ck": 3,
+   "top1_ck": "5FcULr32LV7WmaYGATNVoc7aukFbZFZk9Bx6KBXSg1vj9uAq",
+   "newcomer_pay_pct": 95.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 9,
+   "new_uids_30d": 246,
+   "new_uids_paid": 13,
+   "zero_pay_uid_pct": 94.7,
+   "median_paid_uid_tao_day": 4.17576,
+   "new_uid_hit_rate_pct": 5.3,
+   "new_uid_mean_tao_day": 0.33695,
+   "breakeven_days": 0.16,
+   "validators_paid": 9,
+   "top1_validator_ck_pct": 26.8,
+   "top_earners": [
+    [
+     "5FcULr32LV7WmaYGATNVoc7aukFbZFZk9Bx6KBXSg1vj9uAq",
+     37.58258
+    ],
+    [
+     "5FpcgL3eotgYjgXPLT6GT9979WdT288kqu3tsjGX3WsiAKuY",
+     13.36282
+    ],
+    [
+     "5GRVrwU19tx1fv7tdNLHHcZdMcDAZvd3DJeoJXyRXVbu8b7R",
+     8.35153
+    ],
+    [
+     "5F6pe7ybeRbyq3K7hnTVKfjQUJJEw2pNdaF9vBfsdBYu71Kf",
+     4.17579
+    ],
+    [
+     "5CDXid47cEA8FbX4TD755FWJuMnRYXfUCZjPAeSFzkZBLbKd",
+     4.17579
+    ],
+    [
+     "5FvRk2ge3Kyk4GJ9zc7qPiMkMnNqTXDsM9Hv4U9doj8254qd",
+     4.17576
+    ],
+    [
+     "5GNfXDUZhTLngU2pe6ayiKYtZe76w1msV5U2cebV9zS9P2Bo",
+     4.13114
+    ],
+    [
+     "5FcS16WrbVnwV7nj4nuLzawWnJBNcSz2kzPSVtUAFWYqBYmF",
+     3.59393
+    ],
+    [
+     "5Fsa4Yi3TZTGiRDzs31VrcUX4bQJkxRrb63koBLx77XJWCuz",
+     2.50535
+    ],
+    [
+     "5FhiWSnXusenazfxbTERZWrbP3UKExr2YexC6fLoVVhmdWZK",
+     0.83496
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 45,
+   "name": "AlphaRidge.ai",
+   "age_days": 839.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.0017,
+   "reg_burn_tao": 0.000582,
+   "immunity_hours": 24.0,
+   "miner_pay_tao_day": 5.0036,
+   "owner_capture_pct": 32.8,
+   "external_pay_tao_day": 3.3637,
+   "paid_uids_ext": 224,
+   "paid_coldkeys_ext": 99,
+   "eff_operators": 15.7,
+   "top1_ck_pct": 15.8,
+   "top5_ck_pct": 47.5,
+   "uids_of_top_ck": 55,
+   "top1_ck": "5FHR7k6ecXAMxrZEbBjKSxJvPvKZz1j8g4nHX7X17YnpJDay",
+   "newcomer_pay_pct": 59.9,
+   "new_uid_pay_pct": 91.3,
+   "newcomer_coldkeys_paid": 89,
+   "new_uids_30d": 225,
+   "new_uids_paid": 203,
+   "zero_pay_uid_pct": 8.9,
+   "median_paid_uid_tao_day": 0.00384,
+   "new_uid_hit_rate_pct": 90.2,
+   "new_uid_mean_tao_day": 0.01365,
+   "breakeven_days": 0.04,
+   "validators_paid": 9,
+   "top1_validator_ck_pct": 57.0,
+   "top_earners": [
+    [
+     "5FHR7k6ecXAMxrZEbBjKSxJvPvKZz1j8g4nHX7X17YnpJDay",
+     0.53058
+    ],
+    [
+     "5Cafx6Xcsg1UWeoWxrDPZ7zPeqPCCW733s5oQv7x4nR4uodV",
+     0.3097
+    ],
+    [
+     "5DFChtYNKQZEKfSdBYm7v96cUdSi3pqKNPMUbyCwYaSzKAoX",
+     0.28273
+    ],
+    [
+     "5GTNZp1otLTJMwP9KRJNA6jJ8Pqjau3V83PCeJNLJgq9kNxt",
+     0.24589
+    ],
+    [
+     "5HBzfUVP6m8GprjoWKsdZbpj4atjPx6tW7WdQPNreHjMhBrk",
+     0.22947
+    ],
+    [
+     "5DPCBFsiZf9qYetVXFHb81Jwz5r5xkkBEHrQ5Qkej61bTKan",
+     0.17343
+    ],
+    [
+     "5GpRWtKUkLrVUQ89Wg23SnUUkUB4RWv3YhcW8Gx1ioTt1AU1",
+     0.15387
+    ],
+    [
+     "5DCMe5MqLY5EjZQXjfhLWzKLZTVcS71h8r2hJphgTxRDXfRU",
+     0.1442
+    ],
+    [
+     "5CJ7fuHzYrvWKZoptjP1PxqqKr3DGbS8Nx8fPKs5rUknqhJ7",
+     0.11134
+    ],
+    [
+     "5DhrP1NebQtZzbKLUnB4JbP71VSUC4RHwH93TrpTvroGEWPn",
+     0.1065
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 46,
+   "name": "Instant",
+   "age_days": 799.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.00207,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 36.0,
+   "miner_pay_tao_day": 6.0946,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 6.0946,
+   "paid_uids_ext": 5,
+   "paid_coldkeys_ext": 5,
+   "eff_operators": 3.9,
+   "top1_ck_pct": 31.1,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5GNSi54Y7S75b5WaiMnjsM8QXuUJz7GM5Sca8dJX9Lk16Jk1",
+   "newcomer_pay_pct": 20.9,
+   "new_uid_pay_pct": 80.4,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 15,
+   "new_uids_paid": 3,
+   "zero_pay_uid_pct": 97.9,
+   "median_paid_uid_tao_day": 1.27656,
+   "new_uid_hit_rate_pct": 20.0,
+   "new_uid_mean_tao_day": 0.37714,
+   "breakeven_days": 0.27,
+   "validators_paid": 21,
+   "top1_validator_ck_pct": 57.5,
+   "top_earners": [
+    [
+     "5GNSi54Y7S75b5WaiMnjsM8QXuUJz7GM5Sca8dJX9Lk16Jk1",
+     1.8935
+    ],
+    [
+     "5G6YdS9d8Lp9LvCxetURmrp3uqoJEs7RUs1kzu7nqFTCS8He",
+     1.73275
+    ],
+    [
+     "5EuwaWYRV2HaqNuqLb84juVb8uAoMoxFbTMCPr3GV6WpusR5",
+     1.27656
+    ],
+    [
+     "5HpmpcGHEQHgGR6UpCQJay5oXrSfnMxg4M6CXyYKKa7NWKCV",
+     1.14479
+    ],
+    [
+     "5Gug9SXw8CrrjDEpxdmqERrh54UdReYnmxdPjmBXAEQH1uKH",
+     0.04697
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 47,
+   "name": "Optia",
+   "age_days": 24.7,
+   "tempo": 360,
+   "uids": 219,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.005551,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 16.3412,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 218,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 2,
+   "top1_validator_ck_pct": 76.6,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 48,
+   "name": "Quantum Compute",
+   "age_days": 808.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.008285,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 6.7,
+   "miner_pay_tao_day": 24.3883,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 24.3883,
+   "paid_uids_ext": 7,
+   "paid_coldkeys_ext": 4,
+   "eff_operators": 1.55,
+   "top1_ck_pct": 79.4,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 4,
+   "top1_ck": "5EjZ5iu2gdX5ruTLk85kTj7dqULHoiDYBVPwCKXM4A44aJbh",
+   "newcomer_pay_pct": 20.6,
+   "new_uid_pay_pct": 20.6,
+   "newcomer_coldkeys_paid": 3,
+   "new_uids_30d": 14,
+   "new_uids_paid": 3,
+   "zero_pay_uid_pct": 97.1,
+   "median_paid_uid_tao_day": 2.53644,
+   "new_uid_hit_rate_pct": 21.4,
+   "new_uid_mean_tao_day": 0.35924,
+   "breakeven_days": 0.0,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 90.3,
+   "top_earners": [
+    [
+     "5EjZ5iu2gdX5ruTLk85kTj7dqULHoiDYBVPwCKXM4A44aJbh",
+     19.35891
+    ],
+    [
+     "5HDymXLbRsFouvFhddaSGNyKShHqcRazx146ce1kCsmRXfuJ",
+     2.5172
+    ],
+    [
+     "5DhaB2aNkPDYGQLqq683baNzUYmvd26snUHeJSnQkofQSTSk",
+     1.67803
+    ],
+    [
+     "5GsxjF7dVa7djuyUqQThUmKnSQWSc3D4SCp2zWaRLBEsXBMa",
+     0.83411
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 49,
+   "name": "Nepher Robotics",
+   "age_days": 402.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001125,
+   "reg_burn_tao": 0.05,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 3.3101,
+   "owner_capture_pct": 98.0,
+   "external_pay_tao_day": 0.0662,
+   "paid_uids_ext": 2,
+   "paid_coldkeys_ext": 2,
+   "eff_operators": 2.0,
+   "top1_ck_pct": 50.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HHTK4LrUqSEVPTQykQ2KVbeWXBLJhgwZSZdrbFzY2XFyK2n",
+   "newcomer_pay_pct": 50.0,
+   "new_uid_pay_pct": 50.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 17,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.2,
+   "median_paid_uid_tao_day": 0.03312,
+   "new_uid_hit_rate_pct": 5.9,
+   "new_uid_mean_tao_day": 0.00195,
+   "breakeven_days": 25.66,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 74.1,
+   "top_earners": [
+    [
+     "5HHTK4LrUqSEVPTQykQ2KVbeWXBLJhgwZSZdrbFzY2XFyK2n",
+     0.03312
+    ],
+    [
+     "5FS29VkRRiEVoWxdfyn9ahi85Zo5NmEGNaJK7XtDFyJyW6sr",
+     0.03312
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 50,
+   "name": "Synth",
+   "age_days": 682.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.00595,
+   "reg_burn_tao": 0.117571,
+   "immunity_hours": 218.4,
+   "miner_pay_tao_day": 21.3614,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 21.3614,
+   "paid_uids_ext": 128,
+   "paid_coldkeys_ext": 73,
+   "eff_operators": 10.53,
+   "top1_ck_pct": 20.2,
+   "top5_ck_pct": 60.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5G6ihvAGTYxHXD9hwWWqrB1VrcqLNYxouBHMxVRbABTtGSg8",
+   "newcomer_pay_pct": 34.5,
+   "new_uid_pay_pct": 44.3,
+   "newcomer_coldkeys_paid": 37,
+   "new_uids_30d": 161,
+   "new_uids_paid": 83,
+   "zero_pay_uid_pct": 48.6,
+   "median_paid_uid_tao_day": 0.01194,
+   "new_uid_hit_rate_pct": 51.6,
+   "new_uid_mean_tao_day": 0.05884,
+   "breakeven_days": 2.0,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 65.7,
+   "top_earners": [
+    [
+     "5G6ihvAGTYxHXD9hwWWqrB1VrcqLNYxouBHMxVRbABTtGSg8",
+     4.32176
+    ],
+    [
+     "5CPVv2F1pYMLMe7sR299jHiGTt3u5VW41678vFq4ywn1qvzQ",
+     3.33527
+    ],
+    [
+     "5F6yfCnDw8PUSg5Nz1jhhjtamcbVip5Cf9MaAcA4GVpMY16F",
+     2.25317
+    ],
+    [
+     "5FvpDQs6ofS5niLsMGcMpiw5EhY9GGU6FnZehD8ZrG4AwovW",
+     1.98767
+    ],
+    [
+     "5GyCMf7LirF5DznHmKF1h3Dj6mdYpvy5EfEMo32JryEwKvHA",
+     0.9121
+    ],
+    [
+     "5H3drwkrnkYmJt3w8jubRx3rHwfWaE73AQMz6TvsqpJywFwt",
+     0.74163
+    ],
+    [
+     "5D9ibZCHHxsixuHB2kg2cMFLi1ZWyTAj5mMu1dCZ2Gvv4g9S",
+     0.73167
+    ],
+    [
+     "5CaB12BNjVWmtYGfLZumeANx9UtyMNcjLijHbw9gQPCnjGN7",
+     0.66229
+    ],
+    [
+     "5DS9gq27Wx7x2XKmfjKdnNhZNCCz3E4omTijJUzxjad3sc9i",
+     0.55902
+    ],
+    [
+     "5EcA2Fgxu2GX49H9uWzxwfSFb8g16tjhHiugNmgvaKBrasty",
+     0.49492
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 51,
+   "name": "lium.io",
+   "age_days": 793.3,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.107182,
+   "reg_burn_tao": 0.5,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 346.2157,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 346.2157,
+   "paid_uids_ext": 68,
+   "paid_coldkeys_ext": 67,
+   "eff_operators": 1.43,
+   "top1_ck_pct": 83.6,
+   "top5_ck_pct": 91.5,
+   "uids_of_top_ck": 2,
+   "top1_ck": "5G694c15wAu1LKi9rpSQqJjpBfg4K1oiBxEm5QSVdVZAfp9f",
+   "newcomer_pay_pct": 2.0,
+   "new_uid_pay_pct": 2.0,
+   "newcomer_coldkeys_paid": 11,
+   "new_uids_30d": 26,
+   "new_uids_paid": 12,
+   "zero_pay_uid_pct": 72.4,
+   "median_paid_uid_tao_day": 0.25539,
+   "new_uid_hit_rate_pct": 46.2,
+   "new_uid_mean_tao_day": 0.27112,
+   "breakeven_days": 1.84,
+   "validators_paid": 9,
+   "top1_validator_ck_pct": 67.4,
+   "top_earners": [
+    [
+     "5G694c15wAu1LKi9rpSQqJjpBfg4K1oiBxEm5QSVdVZAfp9f",
+     289.39718
+    ],
+    [
+     "5GjJXJDPEy4Z9VR7HWJ5rAcpS6sQPvy3xFXU5C29uCt7TirE",
+     9.44635
+    ],
+    [
+     "5EWWvEcLRwmFjDcwkcPi7AbYWj3kmcE3tK3aqy7r2Ny6uejc",
+     7.21722
+    ],
+    [
+     "5EhbQSGpGX7FKn78pAZ1aE7UM2jwEjibjFhtXd8kuCQ5TMHS",
+     6.12345
+    ],
+    [
+     "5CLHQHhN4TK7V4L64SxF5SdGVcMDZ4stGSLrT8PoK8enJp8k",
+     4.67906
+    ],
+    [
+     "5FbjMwHt97xUVaQnvCtGqLmsNK7wvNQPiSnAJaVyzVNqcorW",
+     2.95764
+    ],
+    [
+     "5G146BCaquJj7BnouWraJD3GedY7Jy3KpW37xkXJubSQYrD3",
+     2.63276
+    ],
+    [
+     "5FeDz6XkHyVDPAcxTfGhdMH5dZgDkXDNy8YUSGbXkkzEns5z",
+     2.3163
+    ],
+    [
+     "5FHvCxp5T23FQrU37bJLZ9FxhDBQRtrMtsyz9k9m7DFhnAo8",
+     1.97897
+    ],
+    [
+     "5Ew3JUmFJX6yErS56y4rryPGdnmE4q5AVpqKX8H8LKxATMAa",
+     1.81424
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 52,
+   "name": "Dojo",
+   "age_days": 790.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.005657,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 36.0,
+   "miner_pay_tao_day": 16.6533,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 0,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": null,
+   "new_uid_mean_tao_day": null,
+   "breakeven_days": null,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 76.6,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 53,
+   "name": "engy",
+   "age_days": 760.3,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.032155,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 0.0,
+   "miner_pay_tao_day": 94.6596,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 94.6596,
+   "paid_uids_ext": 8,
+   "paid_coldkeys_ext": 7,
+   "eff_operators": 4.03,
+   "top1_ck_pct": 39.1,
+   "top5_ck_pct": 93.7,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5CiWLLimc97q4ZZ9dSwPYdRisUhpWBcw3gELtzjjAAKRArEy",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 17,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 96.7,
+   "median_paid_uid_tao_day": 6.52641,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 14,
+   "top1_validator_ck_pct": 41.8,
+   "top_earners": [
+    [
+     "5CiWLLimc97q4ZZ9dSwPYdRisUhpWBcw3gELtzjjAAKRArEy",
+     36.97681
+    ],
+    [
+     "5Ecn38vup7ApJXMhSiY4FNqMkeFFBPLcFQgpFC9rjfZrU5BA",
+     23.16559
+    ],
+    [
+     "5DqEWf4WN71Z5Aad8aKL8v8ZUmTikLWvMMvjhobyBHe3A9zm",
+     11.4527
+    ],
+    [
+     "5CJZ5bmXkmHP2NXDuts6x3RquxKjJHjNpxZdc9iNtypTpidj",
+     10.01
+    ],
+    [
+     "5ExvhAQukPMeCD8eAHnH39C97x5tMG6Df1sgFbMbZXWk4wRr",
+     7.08049
+    ],
+    [
+     "5DS5wLSHX1HJz1avvZreotMgPHRLqvK75b6fg2iM1Eu4EV3F",
+     5.97234
+    ],
+    [
+     "5FvfKfbYcdtfm6bhD5FmCbAzhskrxR8vB35SdMndv6E8mqbv",
+     0.00169
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 54,
+   "name": "Yanez",
+   "age_days": 685.4,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004014,
+   "reg_burn_tao": 0.000598,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 11.815,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 11.815,
+   "paid_uids_ext": 84,
+   "paid_coldkeys_ext": 28,
+   "eff_operators": 1.1,
+   "top1_ck_pct": 95.1,
+   "top5_ck_pct": 99.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5CZckr6KvZgKdG6zNwS7UJo8FHBFNmBgwL8RWcVBA97qsxUy",
+   "newcomer_pay_pct": 2.8,
+   "new_uid_pay_pct": 3.1,
+   "newcomer_coldkeys_paid": 18,
+   "new_uids_30d": 217,
+   "new_uids_paid": 57,
+   "zero_pay_uid_pct": 66.3,
+   "median_paid_uid_tao_day": 0.00735,
+   "new_uid_hit_rate_pct": 26.3,
+   "new_uid_mean_tao_day": 0.00166,
+   "breakeven_days": 0.36,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 86.3,
+   "top_earners": [
+    [
+     "5CZckr6KvZgKdG6zNwS7UJo8FHBFNmBgwL8RWcVBA97qsxUy",
+     11.23884
+    ],
+    [
+     "5EqkvTKpaLs6nMHz6YHNQ7txHQWH9aUgqqWxTY4Q7qzmCnNq",
+     0.19854
+    ],
+    [
+     "5GvPuYBL8DfpDcKAfW1sfprC3tm9o9gFZjnSN664mbN91FtZ",
+     0.10112
+    ],
+    [
+     "5CJXzmqCgNdrjqfYyMihxSkAXrrnaeRaze9kj1g5K9DRp5X7",
+     0.0973
+    ],
+    [
+     "5DJFp4Rd8cwRVbr4nBcBR2J6rMhAGbu1RZo7mT1i6x3Cfkup",
+     0.06038
+    ],
+    [
+     "5DAhuUJbtepCacEfjDtmaFxFz1LLhPETFVs6cKxz9h4ZcyyK",
+     0.02371
+    ],
+    [
+     "5G8zCChHZRSkLv9316oiuDQDbTJNXcDxeubyBLzvkDVv6vk9",
+     0.01146
+    ],
+    [
+     "5G9xViQTirkaFPdrBvsGcyHXBCnqpjc8Doa91jcgnAjCRWGA",
+     0.00882
+    ],
+    [
+     "5FBsuEd4wbCD569sjTW6Dj732j7VcYvfdohPCmMhdbDdELpr",
+     0.00834
+    ],
+    [
+     "5EwDS5deQFsr2tk3cMKS3hMQVcARU6XDhPRSkcWAWJ3u1pL8",
+     0.00682
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 55,
+   "name": "NIOME",
+   "age_days": 690.9,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001471,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 36.0,
+   "miner_pay_tao_day": 4.3292,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 4.3292,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5FRM9Zv6UM4rw5DKRWBJ635h8j5FMsFK9k91B78XdYxFoYsM",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 251,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 4.32917,
+   "new_uid_hit_rate_pct": 0.4,
+   "new_uid_mean_tao_day": 0.01725,
+   "breakeven_days": 0.03,
+   "validators_paid": 5,
+   "top1_validator_ck_pct": 49.7,
+   "top_earners": [
+    [
+     "5FRM9Zv6UM4rw5DKRWBJ635h8j5FMsFK9k91B78XdYxFoYsM",
+     4.32917
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 56,
+   "name": "Gradients",
+   "age_days": 745.1,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.013596,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 40.0242,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 40.0242,
+   "paid_uids_ext": 8,
+   "paid_coldkeys_ext": 8,
+   "eff_operators": 4.51,
+   "top1_ck_pct": 36.8,
+   "top5_ck_pct": 87.7,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5DnnpfYX4BncbVuj4KJukS8SzCQYwPkRKceAz1AhZ4vVTf1Q",
+   "newcomer_pay_pct": 8.3,
+   "new_uid_pay_pct": 14.1,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 80,
+   "new_uids_paid": 2,
+   "zero_pay_uid_pct": 96.7,
+   "median_paid_uid_tao_day": 3.07566,
+   "new_uid_hit_rate_pct": 2.5,
+   "new_uid_mean_tao_day": 0.07034,
+   "breakeven_days": 0.01,
+   "validators_paid": 13,
+   "top1_validator_ck_pct": 37.2,
+   "top_earners": [
+    [
+     "5DnnpfYX4BncbVuj4KJukS8SzCQYwPkRKceAz1AhZ4vVTf1Q",
+     14.71375
+    ],
+    [
+     "5C8Ya7E2oQXbPqbZPYZt842uDCmiJkLX97iBNXXLkPpokqdP",
+     9.27684
+    ],
+    [
+     "5GnSJzwfXAJh3YKzV7khnkKXWWqmMaDPhE8y5UEU2eK8JHGP",
+     4.95532
+    ],
+    [
+     "5CDCtRPmhpR6CZWpV8xFSGHk8ijJF3BozhmWT5APgPMQvarQ",
+     3.30355
+    ],
+    [
+     "5DDLE4HzoEbE3DRfEeo587hpsPDtECRscjk5azasZn26dynz",
+     2.84777
+    ],
+    [
+     "5ETxggD4PQjUB91Ak99CKgeej8yXUjPaRPKs1isRWzQN9UV9",
+     2.32331
+    ],
+    [
+     "5FJA5yT8YH7ZCM4XVAquXzVrpHPibVhSdaCMRzAEpt325AJj",
+     1.42388
+    ],
+    [
+     "5Exa1Vs9nvYdV5Ja2eUZioM39r8dSF5Qij2HcmA2qSKq1Uxu",
+     1.17983
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 57,
+   "name": "Roa",
+   "age_days": 16.7,
+   "tempo": 360,
+   "uids": 10,
+   "max_uids": 2500,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.005356,
+   "reg_burn_tao": 0.99,
+   "immunity_hours": 168.0,
+   "miner_pay_tao_day": 15.767,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 3,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 79.9,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 58,
+   "name": "Attune",
+   "age_days": 162.0,
+   "tempo": 360,
+   "uids": 558,
+   "max_uids": 1024,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.007996,
+   "reg_burn_tao": 0.05,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 23.5499,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 23.5499,
+   "paid_uids_ext": 66,
+   "paid_coldkeys_ext": 65,
+   "eff_operators": 42.62,
+   "top1_ck_pct": 8.0,
+   "top5_ck_pct": 20.3,
+   "uids_of_top_ck": 2,
+   "top1_ck": "5DPnpcG8pfeuKQ7Bg2kS7bQfo6MUqCBMvYEvUPDzJpM3xbXg",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 65,
+   "new_uids_30d": 367,
+   "new_uids_paid": 66,
+   "zero_pay_uid_pct": 88.0,
+   "median_paid_uid_tao_day": 0.37109,
+   "new_uid_hit_rate_pct": 18.0,
+   "new_uid_mean_tao_day": 0.06488,
+   "breakeven_days": 0.77,
+   "validators_paid": 74,
+   "top1_validator_ck_pct": 58.8,
+   "top_earners": [
+    [
+     "5DPnpcG8pfeuKQ7Bg2kS7bQfo6MUqCBMvYEvUPDzJpM3xbXg",
+     1.88356
+    ],
+    [
+     "5FHJQqofaWSSFTisWWtctnsDHyRPWMgAitxaEXCkYc18Sf6S",
+     0.78468
+    ],
+    [
+     "5FZY5whrobC7ACs6FA7mJrPoWsdfcZ1nesP1Je8Pif8ntGxK",
+     0.72377
+    ],
+    [
+     "5GYmGHyaujtRwSDMKnPgxCtjPt9Ba2rqSXhCrHfPA7SKvTzW",
+     0.71853
+    ],
+    [
+     "5G125gHrbm83kdbXvEzTzBVt32zxo8gGLpYSukbBz6uARjcb",
+     0.66292
+    ],
+    [
+     "5Dtc5VoXw5LCFhohNjeMbxf5Jk7h8W9ELnxjGPc63xWWKJYx",
+     0.58399
+    ],
+    [
+     "5DLE9ukWCEJLddUH7dbSTXpV3bKrQ6cM5y1MsJ1PYMKHJ1oR",
+     0.54922
+    ],
+    [
+     "5E7p78U6PGTeT1VdwkUSQYRVvm1gBg15dME4egtW2nCoZZVF",
+     0.5443
+    ],
+    [
+     "5DV9Teysb5Qanmb16F27mFandCqMaMkEEz29VXRpFNwubqbM",
+     0.53206
+    ],
+    [
+     "5EFJ35FjaVpVgEczKBF97Db8YGzbLFHFRuYudyr4CakfhMUN",
+     0.51996
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 59,
+   "name": "SN59",
+   "age_days": 102.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003715,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 8.9352,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 8.9352,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5DRVinYjsMNmoEeNhejy1GnkMk8yN8H9hwLDJqKYUzoqv9HL",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 239,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 8.93524,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 5,
+   "top1_validator_ck_pct": 60.9,
+   "top_earners": [
+    [
+     "5DRVinYjsMNmoEeNhejy1GnkMk8yN8H9hwLDJqKYUzoqv9HL",
+     8.93524
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 60,
+   "name": "Bitsec.ai",
+   "age_days": 677.9,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002033,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 5.9849,
+   "owner_capture_pct": 50.0,
+   "external_pay_tao_day": 2.9925,
+   "paid_uids_ext": 2,
+   "paid_coldkeys_ext": 2,
+   "eff_operators": 1.55,
+   "top1_ck_pct": 77.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5FHQAAA5kvM5ta9eNYfrgyU1YyJRiExfTqB1xAsTUpMLHXEg",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 47,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.2,
+   "median_paid_uid_tao_day": 1.49623,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 48.8,
+   "top_earners": [
+    [
+     "5FHQAAA5kvM5ta9eNYfrgyU1YyJRiExfTqB1xAsTUpMLHXEg",
+     2.3042
+    ],
+    [
+     "5CtCfvPLN6j5LsfRUgjaXh2F4AjGNHN2ynr94SnavtBhmajH",
+     0.68827
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 61,
+   "name": "RedTeam",
+   "age_days": 725.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.00432,
+   "reg_burn_tao": 0.162202,
+   "immunity_hours": 48.0,
+   "miner_pay_tao_day": 12.7164,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 12.7164,
+   "paid_uids_ext": 93,
+   "paid_coldkeys_ext": 93,
+   "eff_operators": 88.71,
+   "top1_ck_pct": 1.3,
+   "top5_ck_pct": 6.6,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5Esyu2gbFaarFqUEn1Yzrj49f43ehmQnttpavbVs1Y9n4ADb",
+   "newcomer_pay_pct": 80.7,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 73,
+   "new_uids_30d": 245,
+   "new_uids_paid": 93,
+   "zero_pay_uid_pct": 62.0,
+   "median_paid_uid_tao_day": 0.14169,
+   "new_uid_hit_rate_pct": 38.0,
+   "new_uid_mean_tao_day": 0.0519,
+   "breakeven_days": 3.13,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 28.9,
+   "top_earners": [
+    [
+     "5Esyu2gbFaarFqUEn1Yzrj49f43ehmQnttpavbVs1Y9n4ADb",
+     0.16882
+    ],
+    [
+     "5DG5kqR2i3GRiU4uf8VicXZLmfxzjrrX3weLKnYcbLJQhaoq",
+     0.16786
+    ],
+    [
+     "5CD6gvn6cbh6oBRRVHjAekvtjsuo7yXdoApFZcMpqt6Hys7k",
+     0.16714
+    ],
+    [
+     "5EFKmY8XQb5uN1xEUWAxyLTkUy2ttPRD5C8RcXAjzstzaBYU",
+     0.16629
+    ],
+    [
+     "5H8ipWDHJ7e2Zt7zRZE1PorPe556BHN78bieNKXRqgjbbuCz",
+     0.16604
+    ],
+    [
+     "5HmCniUmFmp55SzsQF6VsZApq5aUnyKKuLaTU8MxX7QY9so5",
+     0.16549
+    ],
+    [
+     "5CPjuG5bKeWX1eSwXJ5HG1uQrhgpXWwVxbErrXnN3wySa7FM",
+     0.16467
+    ],
+    [
+     "5FLSzduRA6So3WT31mK7xdmxeJMXmURknKZR7njvPrky5X38",
+     0.16342
+    ],
+    [
+     "5GRYrwQdi87dpUbmahDoCJLet4uCs4ERpyNqqkUeuhWwyApc",
+     0.1632
+    ],
+    [
+     "5DEzzVm8eVNm1Wsn5mzmYeQEivutxWbRTFv4Swb7kY2Zs13X",
+     0.16218
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 62,
+   "name": "Ridges",
+   "age_days": 722.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.006448,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 24.7,
+   "miner_pay_tao_day": 18.983,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 18.983,
+   "paid_uids_ext": 52,
+   "paid_coldkeys_ext": 44,
+   "eff_operators": 24.29,
+   "top1_ck_pct": 7.6,
+   "top5_ck_pct": 31.2,
+   "uids_of_top_ck": 2,
+   "top1_ck": "5CdFKTicUZxiVSrYJ4SuY6meyhxC8u7f9F4gwQJmjspo1Jdj",
+   "newcomer_pay_pct": 40.3,
+   "new_uid_pay_pct": 51.2,
+   "newcomer_coldkeys_paid": 10,
+   "new_uids_30d": 203,
+   "new_uids_paid": 12,
+   "zero_pay_uid_pct": 78.5,
+   "median_paid_uid_tao_day": 0.17506,
+   "new_uid_hit_rate_pct": 5.9,
+   "new_uid_mean_tao_day": 0.04807,
+   "breakeven_days": 0.01,
+   "validators_paid": 13,
+   "top1_validator_ck_pct": 62.4,
+   "top_earners": [
+    [
+     "5CdFKTicUZxiVSrYJ4SuY6meyhxC8u7f9F4gwQJmjspo1Jdj",
+     1.4433
+    ],
+    [
+     "5DSAsMjz7KJ64dRGBwEA1o795UXEdPt6VTfMM4JCedQaXc4f",
+     1.19727
+    ],
+    [
+     "5DyoRYLE6oreDUV74yUpWhGVAmHCyH93RuiAieqUGT6PUvbh",
+     1.13378
+    ],
+    [
+     "5GC3RZZ6Nv78YRDTPxhc72fTiWivheYvq6U2Rca2b1SK1eoh",
+     1.13074
+    ],
+    [
+     "5Fejkhm55yzSbUsXSZTy6BmU9daSLxTtgsASxXcfqPFRwhZd",
+     1.01749
+    ],
+    [
+     "5ECCwsix8iP2mbnFCRPHY2sxL9D7BLdcFftAF185oAbtn5zc",
+     1.01631
+    ],
+    [
+     "5DD4wMPTM8BEVy3RUZAGGP1Z6MYqnmugdyFtRNxHx1TguBa5",
+     1.00976
+    ],
+    [
+     "5Ejvt8KFQrBsoavTiDEFhmwFRXWcZRgV1D9TJffyv9XpJDGM",
+     0.88097
+    ],
+    [
+     "5HbbUgFaBedwtMER9GoxueCE6ZycERbDGgGMp2orHM7jTZ1M",
+     0.82382
+    ],
+    [
+     "5Ccdg77j7ziKGQHAnEUh4fj1sZ61JLUq63ujF3FQKryGSdMm",
+     0.72243
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 63,
+   "name": "Enigma",
+   "age_days": 665.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003274,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 13.7,
+   "miner_pay_tao_day": 9.6369,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 9.6366,
+   "paid_uids_ext": 10,
+   "paid_coldkeys_ext": 4,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 5,
+   "top1_ck": "5EgP27pkachXDvWpYGfFjatQkWkGXfaoGkP35jdXC4xwPmtZ",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 11,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 96.0,
+   "median_paid_uid_tao_day": 0.00031,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 94.7,
+   "top_earners": [
+    [
+     "5EgP27pkachXDvWpYGfFjatQkWkGXfaoGkP35jdXC4xwPmtZ",
+     9.63501
+    ],
+    [
+     "5CkoKSpPmeTFbkb6s492CUnTAvur4ewiAPgndcrcSCMxfuLa",
+     0.00062
+    ],
+    [
+     "5HBXSHKZvj6MLFF98bw4y7AN3eCXCrU447XYpRNKimpArGJK",
+     0.00062
+    ],
+    [
+     "5GQni5zYEG8QLxQnrb2PBmCdJnEnyph1iZ6rL4rPe1G5LQtH",
+     0.00031
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 64,
+   "name": "Chutes",
+   "age_days": 714.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.058073,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 170.9565,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 170.9565,
+   "paid_uids_ext": 15,
+   "paid_coldkeys_ext": 15,
+   "eff_operators": 10.15,
+   "top1_ck_pct": 15.9,
+   "top5_ck_pct": 60.4,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5DRWsfiAvpyNrxDmZDU5ZiUCcZky3VA4WqqYN7qyAjpPJhma",
+   "newcomer_pay_pct": 0.6,
+   "new_uid_pay_pct": 0.6,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 31,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 93.8,
+   "median_paid_uid_tao_day": 12.74842,
+   "new_uid_hit_rate_pct": 3.2,
+   "new_uid_mean_tao_day": 0.03549,
+   "breakeven_days": 0.01,
+   "validators_paid": 14,
+   "top1_validator_ck_pct": 28.3,
+   "top_earners": [
+    [
+     "5DRWsfiAvpyNrxDmZDU5ZiUCcZky3VA4WqqYN7qyAjpPJhma",
+     27.20622
+    ],
+    [
+     "5FyBy1yBnm1ZLoLGEskzXWLbsCuC9961fkLG1ZTs9DbcnpMB",
+     21.59623
+    ],
+    [
+     "5FEjCm9dy1k9DKSq2Ui3jW12cQEYihYYDr4M2y8NT3f13p9S",
+     19.10166
+    ],
+    [
+     "5DqEWf4WN71Z5Aad8aKL8v8ZUmTikLWvMMvjhobyBHe3A9zm",
+     17.8219
+    ],
+    [
+     "5FgnL18mnLceSELhjDhRbRRJGJBBhGFT7DKoexopNGqBwdhg",
+     17.55215
+    ],
+    [
+     "5DUM51MHQs6fAHRfTKBpzrHiReJq9RwNZxrk3HVkS8ebJTHK",
+     14.98504
+    ],
+    [
+     "5C8WW14SqWCoc468Pdu8tffzSm2bE9encRxT9uSHbVg4adej",
+     12.96461
+    ],
+    [
+     "5GVui6ZpofmN8QAfT7oEijHLQoz28ZKWmPDtdEVNEu2k6qNe",
+     12.74842
+    ],
+    [
+     "5CK1u3qe6ZCHgpcCvGYf2H4acrZBAPam7extoxE6ntk7mymi",
+     6.80833
+    ],
+    [
+     "5CFYQLfrhm4PQzfdmXGU2YysMVt4p5EARv5bmbuqMsh7L9Mk",
+     5.29137
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 65,
+   "name": "True Performance Network",
+   "age_days": 656.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001558,
+   "reg_burn_tao": 0.2,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 4.5863,
+   "owner_capture_pct": 65.0,
+   "external_pay_tao_day": 1.6054,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5Ck3SERvhucpmZNx24mmQUcscKEUesfNiSBcEtc9b9d4V7CQ",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 13,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 1.60537,
+   "new_uid_hit_rate_pct": 7.7,
+   "new_uid_mean_tao_day": 0.13378,
+   "breakeven_days": 1.49,
+   "validators_paid": 17,
+   "top1_validator_ck_pct": 47.7,
+   "top_earners": [
+    [
+     "5Ck3SERvhucpmZNx24mmQUcscKEUesfNiSBcEtc9b9d4V7CQ",
+     1.60537
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 66,
+   "name": "conjectures",
+   "age_days": 655.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001815,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 20.3,
+   "miner_pay_tao_day": 5.3425,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 5.3425,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HMqFHmvUpzuAjEnse3hzMKS5LsFL428hffCfenF2smuGNhs",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 245,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 5.34254,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 47.5,
+   "top_earners": [
+    [
+     "5HMqFHmvUpzuAjEnse3hzMKS5LsFL428hffCfenF2smuGNhs",
+     5.34254
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 67,
+   "name": "Harnyx",
+   "age_days": 339.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002102,
+   "reg_burn_tao": 0.000566,
+   "immunity_hours": 48.0,
+   "miner_pay_tao_day": 6.1856,
+   "owner_capture_pct": 0.2,
+   "external_pay_tao_day": 6.1723,
+   "paid_uids_ext": 142,
+   "paid_coldkeys_ext": 24,
+   "eff_operators": 4.88,
+   "top1_ck_pct": 35.0,
+   "top5_ck_pct": 84.4,
+   "uids_of_top_ck": 5,
+   "top1_ck": "5DczNJAfTkyVR81NHKWjNcDUvZiQ3jQgua5APuKoDwgT4j7j",
+   "newcomer_pay_pct": 80.6,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 17,
+   "new_uids_30d": 248,
+   "new_uids_paid": 142,
+   "zero_pay_uid_pct": 42.7,
+   "median_paid_uid_tao_day": 0.01434,
+   "new_uid_hit_rate_pct": 57.3,
+   "new_uid_mean_tao_day": 0.02489,
+   "breakeven_days": 0.02,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 75.2,
+   "top_earners": [
+    [
+     "5DczNJAfTkyVR81NHKWjNcDUvZiQ3jQgua5APuKoDwgT4j7j",
+     2.15889
+    ],
+    [
+     "5HVh8GfSbSJu6ZrGvhiGPPcqiY8b3wSFhjjpqZT5h5HMfu4C",
+     1.41431
+    ],
+    [
+     "5Dq3MofTYH4255VzH8qRSuWG3QwRPsiwLyroVaCEdfkH36ci",
+     0.79777
+    ],
+    [
+     "5D7c2UWFiZ3ss8wNfhGEZjGRn86N7fftuPH9DiWKU6mmrhEV",
+     0.60207
+    ],
+    [
+     "5Ge5LoLNZRZQjy8x7sSexsyLAATWLbDdNgT59Vj7RrCzs1tf",
+     0.23413
+    ],
+    [
+     "5HBzfUVP6m8GprjoWKsdZbpj4atjPx6tW7WdQPNreHjMhBrk",
+     0.17202
+    ],
+    [
+     "5GhFhY5VKQqdgkv5N7vrSZyPbs98iRSw8kFPAjwK11tS421M",
+     0.15769
+    ],
+    [
+     "5D9uAvieh4FZoN8k191v8hPxYjnQP5HKp16mzSwwbKY8VCqx",
+     0.11468
+    ],
+    [
+     "5HiwqcnbehxWQGKqHz9f9qHtPAVxiwLNH7J1gqR3mBp4ThFT",
+     0.10035
+    ],
+    [
+     "5CoJSres2Y3Nn64QqHG7D3XHABeGGWxYc9UFeoivW6xhDGUM",
+     0.07168
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 68,
+   "name": "NOVA",
+   "age_days": 653.5,
+   "tempo": 360,
+   "uids": 64,
+   "max_uids": 64,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.015115,
+   "reg_burn_tao": 0.056977,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 23.7661,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 23.7661,
+   "paid_uids_ext": 2,
+   "paid_coldkeys_ext": 2,
+   "eff_operators": 1.31,
+   "top1_ck_pct": 86.2,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HaoapEjjW5j4TsUJmXToWS2Xx75cPqXKU3DAF5nRrdNCTNP",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 55,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 96.5,
+   "median_paid_uid_tao_day": 11.88307,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 65.7,
+   "top_earners": [
+    [
+     "5HaoapEjjW5j4TsUJmXToWS2Xx75cPqXKU3DAF5nRrdNCTNP",
+     20.48859
+    ],
+    [
+     "5F4UvYmYRWsx4K4a12Jbpz1QRhkwZz2McBGx1ZrzMwUGJfEV",
+     3.27754
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 69,
+   "name": "Herald",
+   "age_days": 213.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.00405,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 11.9221,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 40,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 9,
+   "top1_validator_ck_pct": 53.9,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 70,
+   "name": "Fugal",
+   "age_days": 43.5,
+   "tempo": 360,
+   "uids": 128,
+   "max_uids": 128,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002178,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 3.2058,
+   "owner_capture_pct": 78.7,
+   "external_pay_tao_day": 0.6813,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5GLUvMWm1yEkVzHvB9KDePZSssXK7WaijMQooxZyFkA5AMkC",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 125,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.2,
+   "median_paid_uid_tao_day": 0.68127,
+   "new_uid_hit_rate_pct": 0.8,
+   "new_uid_mean_tao_day": 0.00549,
+   "breakeven_days": 0.09,
+   "validators_paid": 4,
+   "top1_validator_ck_pct": 47.0,
+   "top_earners": [
+    [
+     "5GLUvMWm1yEkVzHvB9KDePZSssXK7WaijMQooxZyFkA5AMkC",
+     0.68127
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 71,
+   "name": "Leadpoet",
+   "age_days": 643.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002153,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 33.3,
+   "miner_pay_tao_day": 6.3381,
+   "owner_capture_pct": 31.9,
+   "external_pay_tao_day": 4.3185,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5EqYXQMXpGUsCbiRWahNbwc7NzUGTet2D1t8G9UTj8ewhia5",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 51,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 4.3185,
+   "new_uid_hit_rate_pct": 2.0,
+   "new_uid_mean_tao_day": 0.08468,
+   "breakeven_days": 0.01,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 58.0,
+   "top_earners": [
+    [
+     "5EqYXQMXpGUsCbiRWahNbwc7NzUGTet2D1t8G9UTj8ewhia5",
+     4.3185
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 72,
+   "name": "coldev",
+   "age_days": 640.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001553,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 72.0,
+   "miner_pay_tao_day": 4.4596,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 182,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 33.9,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 73,
+   "name": "Elenost",
+   "age_days": 627.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.00184,
+   "reg_burn_tao": 0.5,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 4.4267,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 4.4267,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5CoD6nG4NxFN8SVs7d1m7Cqbx6CtPb2GTTskXeCN3QfvwX7Q",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 0,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 4.42667,
+   "new_uid_hit_rate_pct": null,
+   "new_uid_mean_tao_day": null,
+   "breakeven_days": null,
+   "validators_paid": 5,
+   "top1_validator_ck_pct": 87.8,
+   "top_earners": [
+    [
+     "5CoD6nG4NxFN8SVs7d1m7Cqbx6CtPb2GTTskXeCN3QfvwX7Q",
+     4.42667
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 74,
+   "name": "Gittensor",
+   "age_days": 637.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.006105,
+   "reg_burn_tao": 0.15,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 21.9174,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 0,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": null,
+   "new_uid_mean_tao_day": null,
+   "breakeven_days": null,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 80.4,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 75,
+   "name": "Hippius",
+   "age_days": 635.4,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.016898,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 49.694,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 49.694,
+   "paid_uids_ext": 64,
+   "paid_coldkeys_ext": 16,
+   "eff_operators": 1.01,
+   "top1_ck_pct": 99.7,
+   "top5_ck_pct": 99.9,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5CLkUqWqDygmZucQCojG5J4Tm9UiHw6VrXUZ7Avj9JUwnbKS",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 1,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 73.8,
+   "median_paid_uid_tao_day": 0.00226,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 12,
+   "top1_validator_ck_pct": 46.6,
+   "top_earners": [
+    [
+     "5CLkUqWqDygmZucQCojG5J4Tm9UiHw6VrXUZ7Avj9JUwnbKS",
+     49.55559
+    ],
+    [
+     "5Cwi9PnPojxnJ6UbHpoGyWAaYtaHV5wZwummujTuLV7VJmVg",
+     0.02782
+    ],
+    [
+     "5C61PT45rniJ9VSRCGqCZ3CqrNhH3LTxdha9GkmMGrGViHEA",
+     0.02338
+    ],
+    [
+     "5GENm6gYbgzcMAAufZbYvnGq8co8hjRRbotmSHD3kLkLrhyN",
+     0.0226
+    ],
+    [
+     "5CyEAQC5eZNmwdzHtxdLxoxJEMf1CwPK8NnWDJGcyypg8QKU",
+     0.01886
+    ],
+    [
+     "5DU5jRYQpeT3BLsu4WzfkmPWEKkeDi4f1pDzfNxGqdkzJCow",
+     0.01576
+    ],
+    [
+     "5FWwjChKamfEtLdCbaj63VAY6pc3d53rLsAuR4Yx7DJMQiSp",
+     0.00748
+    ],
+    [
+     "5GZFcj5JRNAoi3dkmCeZThuiyuwEeddMkJWMehffWPLz8sFo",
+     0.00525
+    ],
+    [
+     "5FqSC3cFHcWT9vegsbTVJuLfqQdEA8kvhCDvLpckyvT3x48E",
+     0.00449
+    ],
+    [
+     "5CovLFf5gso4AVAurdzaNAMDUpSQeAU9D8knaBAZF7BKFkAX",
+     0.00226
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 76,
+   "name": "Ormas",
+   "age_days": 93.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002561,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 6.8043,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 44,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 45.6,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 77,
+   "name": "Liquidity",
+   "age_days": 631.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004194,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 12.3464,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 12.3464,
+   "paid_uids_ext": 11,
+   "paid_coldkeys_ext": 11,
+   "eff_operators": 6.45,
+   "top1_ck_pct": 26.4,
+   "top5_ck_pct": 78.7,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5DCn4z7qcKLo62rWsyHNRYUPvGd22gWhP7jAtdqYKeJnCUA6",
+   "newcomer_pay_pct": 12.0,
+   "new_uid_pay_pct": 43.9,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 16,
+   "new_uids_paid": 4,
+   "zero_pay_uid_pct": 95.5,
+   "median_paid_uid_tao_day": 1.35531,
+   "new_uid_hit_rate_pct": 25.0,
+   "new_uid_mean_tao_day": 0.36162,
+   "breakeven_days": 0.0,
+   "validators_paid": 13,
+   "top1_validator_ck_pct": 67.3,
+   "top_earners": [
+    [
+     "5DCn4z7qcKLo62rWsyHNRYUPvGd22gWhP7jAtdqYKeJnCUA6",
+     3.25781
+    ],
+    [
+     "5Cu6gq42Jw8Vi9S9QTtFr5ibr64UNgmRnp3m5CJhBAqnBFMJ",
+     2.05764
+    ],
+    [
+     "5EZYh6qme71RQDJJ2Ps3GsnPwLpCHAseGiQbqcPP2rLJDkUK",
+     1.53014
+    ],
+    [
+     "5FgvEBZfL5EE7HtTheas2Xtjskjn1uiY7vQaqPUf5McD62fh",
+     1.48625
+    ],
+    [
+     "5CMGSFvP5A2UAunRzjaZHx5BDBYmYBm8nQNdW25uZNqX5sEi",
+     1.38848
+    ],
+    [
+     "5EgwHxxnhun7LCDMqqAymkLyjah2E6kauTMWebtV3aVAFAea",
+     1.35531
+    ],
+    [
+     "5DfQTcdSUwQMawddL3aHRbpR3Z87v4L2UDD8fj4a41ZzWT5c",
+     0.49569
+    ],
+    [
+     "5FnDuQchHBmzNCTvGjNK36A7UCCCi1fhM1dzp66t6484JTHp",
+     0.35031
+    ],
+    [
+     "5CXjW8qmxd1UR1nDQ6dx8WtZRkMc4tKGqjHD1VZgJ8b8zvmJ",
+     0.31537
+    ],
+    [
+     "5FA7wEkpJi61s3hDewC66srEUgCNJhMk5XTu4gviaJMrqr3R",
+     0.10809
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 78,
+   "name": "Sentinel",
+   "age_days": 28.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.005462,
+   "reg_burn_tao": 0.5,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 14.3155,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 255,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 45.5,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 79,
+   "name": "MVTRX",
+   "age_days": 625.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002772,
+   "reg_burn_tao": 0.092779,
+   "immunity_hours": 24.0,
+   "miner_pay_tao_day": 8.1476,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 8.1476,
+   "paid_uids_ext": 247,
+   "paid_coldkeys_ext": 51,
+   "eff_operators": 13.47,
+   "top1_ck_pct": 21.6,
+   "top5_ck_pct": 45.7,
+   "uids_of_top_ck": 43,
+   "top1_ck": "5F1F2JMuFTPbpEF6XE5TA3e7BBJAB8fkzgyUqE6KWUox7Aio",
+   "newcomer_pay_pct": 63.7,
+   "new_uid_pay_pct": 99.5,
+   "newcomer_coldkeys_paid": 41,
+   "new_uids_30d": 254,
+   "new_uids_paid": 246,
+   "zero_pay_uid_pct": 3.1,
+   "median_paid_uid_tao_day": 0.03056,
+   "new_uid_hit_rate_pct": 96.9,
+   "new_uid_mean_tao_day": 0.03191,
+   "breakeven_days": 2.91,
+   "validators_paid": 1,
+   "top1_validator_ck_pct": 100.0,
+   "top_earners": [
+    [
+     "5F1F2JMuFTPbpEF6XE5TA3e7BBJAB8fkzgyUqE6KWUox7Aio",
+     1.76124
+    ],
+    [
+     "5FLbhrTCNXNo6idQSZdnFKW4gwYberxdmu7jnBt1VvxdyNqk",
+     0.66329
+    ],
+    [
+     "5GVu1hrRTiaG9vnKXsWMcER249N4wp1yZAWhaWx8JvbqB1HU",
+     0.48194
+    ],
+    [
+     "5GECEU4fNzhwJj8yh3pQFqHrjyFKYtwvwicgDfRNyeaWM1Wa",
+     0.46811
+    ],
+    [
+     "5G3oVFjLJXCz9me5vRCq6QMMuyVL23JrGKkbz3fHGfK6HpDm",
+     0.35049
+    ],
+    [
+     "5EA8KgehxqtmfCmgfyu7xM6q5AEy1PiRvv84gmnj1pRFGKbn",
+     0.33839
+    ],
+    [
+     "5FW8Gst3FYW2VYj38MWqkQGNAkfU1vGtNxGZRJBR9LSNkaKD",
+     0.31175
+    ],
+    [
+     "5DLhJSNfqrYqfeibyywvjTTUb8mSzDgnsus4zSwpeBkFxSMn",
+     0.29282
+    ],
+    [
+     "5GFDSNXRzHY1yF3g6yNuVb1aoJ91nDHR6BdKG7b2T6GjJi1T",
+     0.2884
+    ],
+    [
+     "5H6ciygAk4xzemscB1sQYTfRJKBSsmUHHRGhmDe5jX1hp5hD",
+     0.25924
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 80,
+   "name": "OpenRoboto",
+   "age_days": 350.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.014394,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 42.3727,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 42.3727,
+   "paid_uids_ext": 25,
+   "paid_coldkeys_ext": 24,
+   "eff_operators": 10.77,
+   "top1_ck_pct": 12.7,
+   "top5_ck_pct": 55.2,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5GmjvXkUdD6Rfdb6VLSbXgS14Gb6XKsoUpRoCvxs49bgV7PB",
+   "newcomer_pay_pct": 3.2,
+   "new_uid_pay_pct": 8.7,
+   "newcomer_coldkeys_paid": 5,
+   "new_uids_30d": 52,
+   "new_uids_paid": 12,
+   "zero_pay_uid_pct": 89.8,
+   "median_paid_uid_tao_day": 0.42125,
+   "new_uid_hit_rate_pct": 23.1,
+   "new_uid_mean_tao_day": 0.07068,
+   "breakeven_days": 0.01,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 37.6,
+   "top_earners": [
+    [
+     "5GmjvXkUdD6Rfdb6VLSbXgS14Gb6XKsoUpRoCvxs49bgV7PB",
+     5.38142
+    ],
+    [
+     "5F97ELWannAUbo6TdU1wgia7HbzN3AQa9PyUp7qC5RTwNiRn",
+     4.94202
+    ],
+    [
+     "5CoEyqR6c2VbD6GFa2tEGFBSwaX9K8ZBYQmnF6vPFxrt9nPb",
+     4.75628
+    ],
+    [
+     "5F4YohNBRnTfidHr8c9svBESfW2gaNwSyuywhdXQpweMWWZi",
+     4.1694
+    ],
+    [
+     "5CywnzpBbR3z9FErEfP1SCQpRZXnJtgjz2BgKJg3i51fn422",
+     4.12859
+    ],
+    [
+     "5DLm2WknG4qG56gA25c1d9grreReh1zSTFzttCFFwbGKXgkL",
+     3.94284
+    ],
+    [
+     "5C8UKz1bFeMBT6ti2xLU9JBJN5XHJBBwZssZky5Unbpenr7u",
+     3.73772
+    ],
+    [
+     "5DEwM6PPzi1Rf8JfQAUVjHPDM8uLXbKY7nsQTdE2etUT9Sh3",
+     3.67236
+    ],
+    [
+     "5DAaG2hUVSFfABP2r7m3DoLGnhB1VAk9tiW7MVJSgMfnof6y",
+     3.43357
+    ],
+    [
+     "5GRaQXwuf9nrUtbi7iws8qDzbS81VsRtWLTw3VicyxA8aa78",
+     0.48337
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 81,
+   "name": "Reliquary",
+   "age_days": 621.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004438,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 36.0,
+   "miner_pay_tao_day": 11.791,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 11.7906,
+   "paid_uids_ext": 73,
+   "paid_coldkeys_ext": 27,
+   "eff_operators": 1.22,
+   "top1_ck_pct": 90.3,
+   "top5_ck_pct": 97.4,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5GnNQsWNuFJZuDwwTKA22a178M3ibeiBCVmNHEMq8NooUBbF",
+   "newcomer_pay_pct": 92.6,
+   "new_uid_pay_pct": 95.2,
+   "newcomer_coldkeys_paid": 6,
+   "new_uids_30d": 84,
+   "new_uids_paid": 31,
+   "zero_pay_uid_pct": 70.8,
+   "median_paid_uid_tao_day": 0.01172,
+   "new_uid_hit_rate_pct": 36.9,
+   "new_uid_mean_tao_day": 0.13359,
+   "breakeven_days": 0.0,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 71.5,
+   "top_earners": [
+    [
+     "5GnNQsWNuFJZuDwwTKA22a178M3ibeiBCVmNHEMq8NooUBbF",
+     10.64333
+    ],
+    [
+     "5FRM9Zv6UM4rw5DKRWBJ635h8j5FMsFK9k91B78XdYxFoYsM",
+     0.42756
+    ],
+    [
+     "5HNWgyqjd3UYwemSdW2PCHcBzQxFXxnAooXqY3tYXfFD5QhK",
+     0.2252
+    ],
+    [
+     "5CQ6yxsB29VFkBpgyzw3r7Ynr6eZgSTnt8LrcdM7m8iaWHNu",
+     0.09636
+    ],
+    [
+     "5GNdTCwFN8pJWzAXv7yEkUVm3yftixhs3D9tUfWReang5nSE",
+     0.09352
+    ],
+    [
+     "5GNpUKAcQoFcUmMpZdQCxxiiSGZ9aVNPLQGcctTpBmJMwcsp",
+     0.06334
+    ],
+    [
+     "5EcS1mJFP6Vo9YoPq1SV62Z65d72pXgM2ZGasjC39rxbdJN2",
+     0.04834
+    ],
+    [
+     "5HEANx936f7PHEHTx1bMtB1cgeHD8JVY6k4CfYGqEAKVzTjj",
+     0.02942
+    ],
+    [
+     "5Chfjjiza6Zdk1KawE6ihzA5dZFqdtcu7oKcCAGHLgASP63Y",
+     0.02479
+    ],
+    [
+     "5GKovRLww5pu9rFbvvGfmfKyyBMB7Yb2NtXVcWk7JRUjQAUc",
+     0.01684
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL",
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 82,
+   "name": "Noah",
+   "age_days": 72.6,
+   "tempo": 360,
+   "uids": 82,
+   "max_uids": 82,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.013282,
+   "reg_burn_tao": 2.788426,
+   "immunity_hours": 218.4,
+   "miner_pay_tao_day": 39.1009,
+   "owner_capture_pct": 98.0,
+   "external_pay_tao_day": 0.7789,
+   "paid_uids_ext": 79,
+   "paid_coldkeys_ext": 20,
+   "eff_operators": 3.52,
+   "top1_ck_pct": 40.1,
+   "top5_ck_pct": 88.6,
+   "uids_of_top_ck": 18,
+   "top1_ck": "5DTXToEt8paCqxmcVELGGZpWSj5H6mZ7niC3sbdiW4br7WGB",
+   "newcomer_pay_pct": 4.0,
+   "new_uid_pay_pct": 5.8,
+   "newcomer_coldkeys_paid": 8,
+   "new_uids_30d": 16,
+   "new_uids_paid": 15,
+   "zero_pay_uid_pct": 1.2,
+   "median_paid_uid_tao_day": 0.00819,
+   "new_uid_hit_rate_pct": 93.8,
+   "new_uid_mean_tao_day": 0.00281,
+   "breakeven_days": 990.88,
+   "validators_paid": 2,
+   "top1_validator_ck_pct": 71.7,
+   "top_earners": [
+    [
+     "5DTXToEt8paCqxmcVELGGZpWSj5H6mZ7niC3sbdiW4br7WGB",
+     0.31226
+    ],
+    [
+     "5DV2MzpQ6JS7yC29E7tQAgRB6Z6V9ho8fiY5JuZEHH1wfHcT",
+     0.26197
+    ],
+    [
+     "5DEeF9YzYk94qhNBMdPWuqVE2cFCRwZzGqqXwpm1Nf3exYsU",
+     0.06549
+    ],
+    [
+     "5HKbLidVsYRENa9EkvAg46CUAScsacokbToDWrRRe9gsToFk",
+     0.02865
+    ],
+    [
+     "5Hn1Ew29GXjKAJNGtpikpM21sMEnDZVrMsHTqfb4d8rdmn5P",
+     0.02164
+    ],
+    [
+     "5CGGRhHewZGJ8CXofV848WVz7DtyReasqxGpqJ1XqqV1VTx9",
+     0.02105
+    ],
+    [
+     "5FHMj499gkZnNuBxijHZRSxT16PJMKhD6GfGamCEP8MQs2zx",
+     0.01111
+    ],
+    [
+     "5HNYRmkBEBQQKZr2b4inxUcpLjYA3AwiA6CT5jgJyd49DyKW",
+     0.00819
+    ],
+    [
+     "5Esx1bsWDP9ASvoBg98sgXqr1LZinpYrFefn9UW96im6nS8K",
+     0.00702
+    ],
+    [
+     "5CiDFxkg3uYdVw5j6nuGSoQFswduQAiUwRg1aj4F9REmukai",
+     0.00643
+    ]
+   ],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 83,
+   "name": "CliqueAI",
+   "age_days": 617.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.005834,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 20.0,
+   "miner_pay_tao_day": 17.1743,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 17.1743,
+   "paid_uids_ext": 234,
+   "paid_coldkeys_ext": 8,
+   "eff_operators": 4.81,
+   "top1_ck_pct": 28.2,
+   "top5_ck_pct": 93.6,
+   "uids_of_top_ck": 40,
+   "top1_ck": "5EfHz7fEDgd23HxwVFeDLcJgFZ7De5w44XLBoZLjKLQ89YGN",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 2,
+   "new_uids_30d": 16,
+   "new_uids_paid": 2,
+   "zero_pay_uid_pct": 5.6,
+   "median_paid_uid_tao_day": 0.06079,
+   "new_uid_hit_rate_pct": 12.5,
+   "new_uid_mean_tao_day": 5e-05,
+   "breakeven_days": 2122.57,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 44.1,
+   "top_earners": [
+    [
+     "5EfHz7fEDgd23HxwVFeDLcJgFZ7De5w44XLBoZLjKLQ89YGN",
+     4.84397
+    ],
+    [
+     "5HMevt8hNEAhfpBtwWRe3qym1NSL4QLtwU7GS7vM7Yc7LqrF",
+     4.21236
+    ],
+    [
+     "5Hg2Ps2L4Z7CLjQWXFGx6QHNqUvfDZFSFeHCoQr9F7YZbFQo",
+     3.56711
+    ],
+    [
+     "5Eyh8ePMDyXeTBPNrbQGhhHnVBaCqZ5J3vdAHTAH6581QrkX",
+     2.00998
+    ],
+    [
+     "5HHKTW5bghzQqDztFS7muVMtkSBPSXPLfMXihXEkXx3TRzfr",
+     1.44352
+    ],
+    [
+     "5FcJnoeNv5uq6PXxn8Jmw5RJdTJf4eK326VaVyv5dg4bbbuW",
+     1.09661
+    ],
+    [
+     "5Ck3TKsUZ1MoeuYXwQjZqQNM5tqBMKxSRRVbApkEuJ5UsXog",
+     0.00047
+    ],
+    [
+     "5Dz6i4DLAXaZHvK2RTjH9PbbQnmhpTTbbs3S6NZxpxvU2nnb",
+     0.00028
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 84,
+   "name": "Soren",
+   "age_days": 18.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.012356,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 36.3741,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 36.3741,
+   "paid_uids_ext": 6,
+   "paid_coldkeys_ext": 6,
+   "eff_operators": 1.48,
+   "top1_ck_pct": 80.0,
+   "top5_ck_pct": 99.8,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HMoXctTfpAVDiSYhcScLxJCNKWxez4arYcfn5VArnPYfFNa",
+   "newcomer_pay_pct": 99.6,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 4,
+   "new_uids_30d": 255,
+   "new_uids_paid": 6,
+   "zero_pay_uid_pct": 97.6,
+   "median_paid_uid_tao_day": 0.22845,
+   "new_uid_hit_rate_pct": 2.4,
+   "new_uid_mean_tao_day": 0.14377,
+   "breakeven_days": 6.96,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 66.7,
+   "top_earners": [
+    [
+     "5HMoXctTfpAVDiSYhcScLxJCNKWxez4arYcfn5VArnPYfFNa",
+     29.09886
+    ],
+    [
+     "5Fq9r6GUCALMhdSGktDbEj2jJ6Cvmyeh2NkbArLbap5LdBSZ",
+     6.67273
+    ],
+    [
+     "5ECmKRPpFtbALAwLVX5kb9jGK6bMqiw2sqAz22ahpDre9n1z",
+     0.38408
+    ],
+    [
+     "5EcfbEyR24f65ineb6rAwED8mijTvUnEZeegKA4U4wE9UDtj",
+     0.07282
+    ],
+    [
+     "5DXUoqbMVDyQC24tTDcWeCRcbDZWVSDBgHYE3mSyFbPxik1L",
+     0.07282
+    ],
+    [
+     "5EjxjwrNp31cwZRtbGtiCBeSjRx6WVrwdGhcXhufL5UipGot",
+     0.07282
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL",
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 85,
+   "name": "Vidaio",
+   "age_days": 613.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.00314,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 23.3,
+   "miner_pay_tao_day": 9.2428,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 9.2428,
+   "paid_uids_ext": 6,
+   "paid_coldkeys_ext": 6,
+   "eff_operators": 1.24,
+   "top1_ck_pct": 89.6,
+   "top5_ck_pct": 99.5,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5G4UazitJM1FDm7cR1JkvnLDApquH46rzTVY8ksodff5dmyj",
+   "newcomer_pay_pct": 90.5,
+   "new_uid_pay_pct": 92.5,
+   "newcomer_coldkeys_paid": 2,
+   "new_uids_30d": 47,
+   "new_uids_paid": 3,
+   "zero_pay_uid_pct": 97.6,
+   "median_paid_uid_tao_day": 0.22987,
+   "new_uid_hit_rate_pct": 6.4,
+   "new_uid_mean_tao_day": 0.18593,
+   "breakeven_days": 0.0,
+   "validators_paid": 4,
+   "top1_validator_ck_pct": 92.5,
+   "top_earners": [
+    [
+     "5G4UazitJM1FDm7cR1JkvnLDApquH46rzTVY8ksodff5dmyj",
+     8.27714
+    ],
+    [
+     "5CSHfySNX5aasfpzivcNK6NMfYSsgvj1bQrTZ5w16P66cLbg",
+     0.36779
+    ],
+    [
+     "5Dhasv2adQqFxdkBbhC1dDbztubG7MUeVBFuLVkcf8jRL3ZT",
+     0.27584
+    ],
+    [
+     "5H8s5LAwQggNB6ptoBhpJQtpLteq9NsvWbSLC3db9B1cH23a",
+     0.18389
+    ],
+    [
+     "5HauAevfLAtDadAqfHrTWSptCqr4B1PhsVaprK7teyiEGUoE",
+     0.09195
+    ],
+    [
+     "5FAEf6wzScKhs4H5uhiT73eZwpR2raAhbkpX6ZnsbCQvjfGy",
+     0.04623
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL",
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 86,
+   "name": "OnSale",
+   "age_days": 53.9,
+   "tempo": 360,
+   "uids": 8,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.000628,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 1.848,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 1.848,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5GjAmGPWpib5bQjhHTgPvvNfodgUDCVHrPiTHGtanhhf2yDM",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 2,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 80.0,
+   "median_paid_uid_tao_day": 1.84802,
+   "new_uid_hit_rate_pct": 50.0,
+   "new_uid_mean_tao_day": 1.84802,
+   "breakeven_days": 0.05,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 57.5,
+   "top_earners": [
+    [
+     "5GjAmGPWpib5bQjhHTgPvvNfodgUDCVHrPiTHGtanhhf2yDM",
+     1.84802
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 87,
+   "name": "Provenonce",
+   "age_days": 342.9,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002269,
+   "reg_burn_tao": 0.001,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 6.6796,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 34,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 52.1,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 88,
+   "name": "Investing",
+   "age_days": 608.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002184,
+   "reg_burn_tao": 0.01,
+   "immunity_hours": 72.0,
+   "miner_pay_tao_day": 6.43,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 6.43,
+   "paid_uids_ext": 58,
+   "paid_coldkeys_ext": 57,
+   "eff_operators": 21.74,
+   "top1_ck_pct": 9.8,
+   "top5_ck_pct": 34.8,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5Dr5rJt7J2pwbJ4i7zysEvfuLaSFRbHhgqDRuqP5XQj4NAp4",
+   "newcomer_pay_pct": 55.8,
+   "new_uid_pay_pct": 61.9,
+   "newcomer_coldkeys_paid": 27,
+   "new_uids_30d": 135,
+   "new_uids_paid": 32,
+   "zero_pay_uid_pct": 76.1,
+   "median_paid_uid_tao_day": 0.03706,
+   "new_uid_hit_rate_pct": 23.7,
+   "new_uid_mean_tao_day": 0.02947,
+   "breakeven_days": 0.34,
+   "validators_paid": 13,
+   "top1_validator_ck_pct": 75.4,
+   "top_earners": [
+    [
+     "5Dr5rJt7J2pwbJ4i7zysEvfuLaSFRbHhgqDRuqP5XQj4NAp4",
+     0.63035
+    ],
+    [
+     "5Dxu2emEj81b8YGRe77NsXE8SHpLxu2qHi1sH1E7sZRXMtWL",
+     0.45638
+    ],
+    [
+     "5DXea4i6tPFxAM1tpcysaEcmWHz5KSUy7jBHGEqusyZSjTDC",
+     0.39615
+    ],
+    [
+     "5FedAZWNVatJjFQsdR1jadDBAm8y1tUpUBvGr8Rq9vzQsG9n",
+     0.37967
+    ],
+    [
+     "5EEydoNUyNYD2L2M3T5q3n3K39zNmMCXZZYwURWmKLUeW1iM",
+     0.3769
+    ],
+    [
+     "5Cqun22n46faHvULe9e5XpCgm6ws3rzWdVpLDN4e9huJwy4h",
+     0.37386
+    ],
+    [
+     "5H8a1icrDrRyaxpAu7xGhkUoiWUaQ7UTnwp86er7jdpCpXR2",
+     0.29771
+    ],
+    [
+     "5GmVnSkptvT3zRvAt4JANFYYCDYofMQ5gQTBpuiLdfEmuFtw",
+     0.27561
+    ],
+    [
+     "5D33fVYSLHfv2eVjebaa1oqKtMs3dTSHcd5DK1YZk6WEVqLb",
+     0.2721
+    ],
+    [
+     "5FsNyshjABMBGJDX3ioKD4Z2ehs9umkQGUiGJbWqmWTU9cZU",
+     0.25836
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 89,
+   "name": "InfiniteQuant",
+   "age_days": 606.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002648,
+   "reg_burn_tao": 0.025,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 5.3003,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 5.3003,
+   "paid_uids_ext": 47,
+   "paid_coldkeys_ext": 37,
+   "eff_operators": 2.09,
+   "top1_ck_pct": 68.8,
+   "top5_ck_pct": 79.7,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HCC5ENqaQa38uuVWxeqdpMP9dYbgebjVGtJdSShSKv4mGZH",
+   "newcomer_pay_pct": 15.6,
+   "new_uid_pay_pct": 15.8,
+   "newcomer_coldkeys_paid": 22,
+   "new_uids_30d": 213,
+   "new_uids_paid": 25,
+   "zero_pay_uid_pct": 81.0,
+   "median_paid_uid_tao_day": 0.03487,
+   "new_uid_hit_rate_pct": 11.7,
+   "new_uid_mean_tao_day": 0.00394,
+   "breakeven_days": 6.35,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 73.9,
+   "top_earners": [
+    [
+     "5HCC5ENqaQa38uuVWxeqdpMP9dYbgebjVGtJdSShSKv4mGZH",
+     3.64862
+    ],
+    [
+     "5Djs8dU3TssFvunfbhXdQ8Wc3cXtPypJTWChnBAhhWX7f3KV",
+     0.21614
+    ],
+    [
+     "5Co4i5zWWhyGNLycbvD51kVTsKkDhqHEMjdGek4VP2qhZ7GJ",
+     0.17413
+    ],
+    [
+     "5EjxjwrNp31cwZRtbGtiCBeSjRx6WVrwdGhcXhufL5UipGot",
+     0.10511
+    ],
+    [
+     "5Dva2JrdQAPwouG3j5v3hafJoJAHJ9i5RFTjwVJGLHinJvmw",
+     0.08289
+    ],
+    [
+     "5G3oVFjLJXCz9me5vRCq6QMMuyVL23JrGKkbz3fHGfK6HpDm",
+     0.08162
+    ],
+    [
+     "5FqEgBqx5mVcbpJmE1uujVXtSq5EKjQdwGXBkyxt21CkxYUx",
+     0.07769
+    ],
+    [
+     "5CvdRLYMTrchfcUYAKosXWxyQbWjdr6bP3p1XgUUuDzPWQ4s",
+     0.07425
+    ],
+    [
+     "5G9sgRAzTyjc2LNgbKLArKG25DCNe9Z9ALy2WiwhbJ9J1dTY",
+     0.05959
+    ],
+    [
+     "5GxWgt8ukFjEwZrAPzQddxApppgwF4db5wkr3UCpYsWC1nTd",
+     0.05806
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 90,
+   "name": "KubeTEE",
+   "age_days": 147.1,
+   "tempo": 360,
+   "uids": 165,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.011852,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 34.8891,
+   "owner_capture_pct": 20.0,
+   "external_pay_tao_day": 27.9012,
+   "paid_uids_ext": 2,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 2,
+   "top1_ck": "5FyBy1yBnm1ZLoLGEskzXWLbsCuC9961fkLG1ZTs9DbcnpMB",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 26,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 98.7,
+   "median_paid_uid_tao_day": 13.9506,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 9,
+   "top1_validator_ck_pct": 42.1,
+   "top_earners": [
+    [
+     "5FyBy1yBnm1ZLoLGEskzXWLbsCuC9961fkLG1ZTs9DbcnpMB",
+     27.9012
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 91,
+   "name": "cascade",
+   "age_days": 283.9,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002565,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 7.3654,
+   "owner_capture_pct": 52.5,
+   "external_pay_tao_day": 3.4973,
+   "paid_uids_ext": 3,
+   "paid_coldkeys_ext": 3,
+   "eff_operators": 1.5,
+   "top1_ck_pct": 80.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5CHtzKFCP7J9MUqV6Qtg1snnZCsmxkXz5BJqKb7geY28MHui",
+   "newcomer_pay_pct": 95.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 2,
+   "new_uids_30d": 23,
+   "new_uids_paid": 3,
+   "zero_pay_uid_pct": 98.8,
+   "median_paid_uid_tao_day": 0.52459,
+   "new_uid_hit_rate_pct": 13.0,
+   "new_uid_mean_tao_day": 0.15206,
+   "breakeven_days": 0.66,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 41.2,
+   "top_earners": [
+    [
+     "5CHtzKFCP7J9MUqV6Qtg1snnZCsmxkXz5BJqKb7geY28MHui",
+     2.79787
+    ],
+    [
+     "5GCSdbydeG2edzpP1dWox6SrC5ACCwo8pD6kFriiQGEhdneA",
+     0.52459
+    ],
+    [
+     "5E9g7pjpQBxBsiL8wzhiNaYy1MAyS8s53mRaULuiEE9iv57n",
+     0.17488
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 92,
+   "name": "REAX",
+   "age_days": 59.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.018889,
+   "reg_burn_tao": 0.5,
+   "immunity_hours": 24.0,
+   "miner_pay_tao_day": 50.1736,
+   "owner_capture_pct": 0.1,
+   "external_pay_tao_day": 50.1303,
+   "paid_uids_ext": 233,
+   "paid_coldkeys_ext": 132,
+   "eff_operators": 10.82,
+   "top1_ck_pct": 25.2,
+   "top5_ck_pct": 52.6,
+   "uids_of_top_ck": 2,
+   "top1_ck": "5E4K7XyD2bj3ER6NJAPGRP1J6mERZVb9yLwrUSbiCMSfndjZ",
+   "newcomer_pay_pct": 11.4,
+   "new_uid_pay_pct": 24.1,
+   "newcomer_coldkeys_paid": 28,
+   "new_uids_30d": 97,
+   "new_uids_paid": 79,
+   "zero_pay_uid_pct": 7.2,
+   "median_paid_uid_tao_day": 0.07373,
+   "new_uid_hit_rate_pct": 81.4,
+   "new_uid_mean_tao_day": 0.12589,
+   "breakeven_days": 3.97,
+   "validators_paid": 5,
+   "top1_validator_ck_pct": 83.6,
+   "top_earners": [
+    [
+     "5E4K7XyD2bj3ER6NJAPGRP1J6mERZVb9yLwrUSbiCMSfndjZ",
+     12.61224
+    ],
+    [
+     "5FnKAHKZ7XG6xFLfbMimpLfGAd4aEcPRWMV2Mrk4qbnpohdj",
+     3.82047
+    ],
+    [
+     "5EvteaevAu6ht7PTWFYcrcgqT3YiHwrcnCxBMWgcPiFAVwJ5",
+     3.62113
+    ],
+    [
+     "5DqeYq66cy5bx7CCKP7J187wEH1mNeJfHrdVZ9rMPw1AQd8P",
+     3.27352
+    ],
+    [
+     "5Fn7BCRG59ovhkgDyqkAUYL4hS3V62FzbpbqmGEzZU2WjcZk",
+     3.06298
+    ],
+    [
+     "5Fgvg3cWDJyX7rawqBfMQcsUYijTfjzMRknBzAuzi6wVcEPC",
+     2.75147
+    ],
+    [
+     "5ELxJqUpv9gcdQ8BLcsdNxFWBnGCm2D3UcU6wBzqKNbrqdEf",
+     2.01141
+    ],
+    [
+     "5FHniPKhLW5i2GwoBTgjFb9PXkPDiZC1CoRGGy8zetwVQs73",
+     2.00542
+    ],
+    [
+     "5G6BmwcaQbFx377Y9RPu318JqfJzttcK9LTKosHVWTX6H5W7",
+     1.93797
+    ],
+    [
+     "5EF2JCfjbzWTELvLRwRXBUd6B9vcoDEip1cFHwNwyzE4Jbts",
+     1.68028
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 93,
+   "name": "Bitcast",
+   "age_days": 598.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.013684,
+   "reg_burn_tao": 0.005,
+   "immunity_hours": 168.0,
+   "miner_pay_tao_day": 38.5934,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 38.5934,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5D2pcUKn8mcCh55BZn5JA4mzFLo418sjBq9SDjSPapVBY7Bp",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 3,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 38.59345,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 72.0,
+   "top_earners": [
+    [
+     "5D2pcUKn8mcCh55BZn5JA4mzFLo418sjBq9SDjSPapVBY7Bp",
+     38.59345
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 94,
+   "name": "Cathedral",
+   "age_days": 377.1,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004084,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 12.0223,
+   "owner_capture_pct": 90.0,
+   "external_pay_tao_day": 1.2021,
+   "paid_uids_ext": 2,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 2,
+   "top1_ck": "5G6mgvL59o6AM8rFRYbbUpbzjjGwcVLUidpQ1vsz5UkZyw2o",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 179,
+   "new_uids_paid": 2,
+   "zero_pay_uid_pct": 99.2,
+   "median_paid_uid_tao_day": 0.60106,
+   "new_uid_hit_rate_pct": 1.1,
+   "new_uid_mean_tao_day": 0.00687,
+   "breakeven_days": 0.07,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 54.9,
+   "top_earners": [
+    [
+     "5G6mgvL59o6AM8rFRYbbUpbzjjGwcVLUidpQ1vsz5UkZyw2o",
+     1.20213
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 95,
+   "name": "Actual",
+   "age_days": 593.6,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.018131,
+   "reg_burn_tao": 0.000511,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 53.3738,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 95,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 13,
+   "top1_validator_ck_pct": 64.8,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 96,
+   "name": "Verathos",
+   "age_days": 275.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001926,
+   "reg_burn_tao": 0.1,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 5.671,
+   "owner_capture_pct": 70.0,
+   "external_pay_tao_day": 1.6992,
+   "paid_uids_ext": 13,
+   "paid_coldkeys_ext": 8,
+   "eff_operators": 3.2,
+   "top1_ck_pct": 48.8,
+   "top5_ck_pct": 91.4,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5GWjjo5RoeBCM6DBbdUemFcXCxry1YW89EWmpn4byvUXA7mC",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 0,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 94.8,
+   "median_paid_uid_tao_day": 0.02618,
+   "new_uid_hit_rate_pct": null,
+   "new_uid_mean_tao_day": null,
+   "breakeven_days": null,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 43.6,
+   "top_earners": [
+    [
+     "5GWjjo5RoeBCM6DBbdUemFcXCxry1YW89EWmpn4byvUXA7mC",
+     0.8296
+    ],
+    [
+     "5HjRByPbCYbtPiBge7EduX8mUUDXFhHDS4iTZzZMVp6q5azr",
+     0.41323
+    ],
+    [
+     "5DaVDuD1qLKc5jXiRiNyC6QYioANcpqLwDGJBEww9zHg1zyK",
+     0.12193
+    ],
+    [
+     "5CMGSFvP5A2UAunRzjaZHx5BDBYmYBm8nQNdW25uZNqX5sEi",
+     0.10023
+    ],
+    [
+     "5GR2ZD73RuPHpWjXhW4fCCWEBd7bW7q9j7uhRAs1NWepm9Aj",
+     0.08794
+    ],
+    [
+     "5HBsVzgu7u7Vg8sB4pYYVgY4p5wLK53Du59hbsxdwuYt9Ldz",
+     0.08713
+    ],
+    [
+     "5DZNF8tQc4dPLaLyriNh7f834Ci9C91rsLmPWgyL6cRpbeuP",
+     0.04134
+    ],
+    [
+     "5CPgpoEbe23WNaeFYxTtJrgNG8hmjeHnTrWTW7uHhHtiYFxj",
+     0.01778
+    ]
+   ],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 97,
+   "name": "Ingot",
+   "age_days": 269.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.008926,
+   "reg_burn_tao": 0.093921,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 23.0713,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 23.0713,
+   "paid_uids_ext": 3,
+   "paid_coldkeys_ext": 3,
+   "eff_operators": 3.0,
+   "top1_ck_pct": 33.3,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5Ck3SERvhucpmZNx24mmQUcscKEUesfNiSBcEtc9b9d4V7CQ",
+   "newcomer_pay_pct": 33.3,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 180,
+   "new_uids_paid": 3,
+   "zero_pay_uid_pct": 98.8,
+   "median_paid_uid_tao_day": 7.69044,
+   "new_uid_hit_rate_pct": 1.7,
+   "new_uid_mean_tao_day": 0.12817,
+   "breakeven_days": 0.73,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 84.5,
+   "top_earners": [
+    [
+     "5Ck3SERvhucpmZNx24mmQUcscKEUesfNiSBcEtc9b9d4V7CQ",
+     7.69044
+    ],
+    [
+     "5Gj6npio8oxdxTvfzGQFggReN4ETv3zizJyoYomay56ATtrt",
+     7.69044
+    ],
+    [
+     "5FTmHcuZZHVsUANNQhgp1cxpJmKwSXvWkySnTe8yTpEZNnnt",
+     7.69044
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 98,
+   "name": "NeverPlayAlone",
+   "age_days": 587.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.00145,
+   "reg_burn_tao": 0.05,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 3.4868,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 3.4868,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5FZd8YvqYgX4F5HXeCMLELQ4dRGeNDEferPtWYW4F52jYu2X",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 34,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 3.48685,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 5,
+   "top1_validator_ck_pct": 70.7,
+   "top_earners": [
+    [
+     "5FZd8YvqYgX4F5HXeCMLELQ4dRGeNDEferPtWYW4F52jYu2X",
+     3.48685
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 99,
+   "name": "Axonry",
+   "age_days": 32.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.009707,
+   "reg_burn_tao": 0.5,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 23.3478,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 23.3478,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5FvfxVRoWUMBjUh32YinviqSB9mrmXHpGLEn4jdtqwDMQMY4",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 254,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 23.34777,
+   "new_uid_hit_rate_pct": 0.4,
+   "new_uid_mean_tao_day": 0.09228,
+   "breakeven_days": 5.42,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 51.2,
+   "top_earners": [
+    [
+     "5FvfxVRoWUMBjUh32YinviqSB9mrmXHpGLEn4jdtqwDMQMY4",
+     23.34777
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 100,
+   "name": "Cortex",
+   "age_days": 414.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002205,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 6.49,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 16,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 39.0,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 101,
+   "name": "Tag101",
+   "age_days": 582.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002866,
+   "reg_burn_tao": 0.021641,
+   "immunity_hours": 24.0,
+   "miner_pay_tao_day": 8.4153,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 8.4153,
+   "paid_uids_ext": 243,
+   "paid_coldkeys_ext": 27,
+   "eff_operators": 3.28,
+   "top1_ck_pct": 54.0,
+   "top5_ck_pct": 69.4,
+   "uids_of_top_ck": 116,
+   "top1_ck": "5GRj7u8J2XGgs7pJ7PT1R8rGbpUBN2h2eap5qA4MUGEe3kuK",
+   "newcomer_pay_pct": 41.7,
+   "new_uid_pay_pct": 46.5,
+   "newcomer_coldkeys_paid": 23,
+   "new_uids_30d": 132,
+   "new_uids_paid": 128,
+   "zero_pay_uid_pct": 1.6,
+   "median_paid_uid_tao_day": 0.03353,
+   "new_uid_hit_rate_pct": 97.0,
+   "new_uid_mean_tao_day": 0.02966,
+   "breakeven_days": 0.73,
+   "validators_paid": 9,
+   "top1_validator_ck_pct": 65.3,
+   "top_earners": [
+    [
+     "5GRj7u8J2XGgs7pJ7PT1R8rGbpUBN2h2eap5qA4MUGEe3kuK",
+     4.54051
+    ],
+    [
+     "5CkEDPLAP8wc2MoYMBfjegTVcanZp9DcBw3bu6MPgaWHNTeW",
+     0.67579
+    ],
+    [
+     "5Dy1etNY57SX2hfNjw1JxShvPmRAe7CYc6rMiBHsjaXBVqG9",
+     0.23618
+    ],
+    [
+     "5GrjPKp8AyNhRAbRzs5eELrnMqpxqjTtb1rYVbbFqht7tP7i",
+     0.19482
+    ],
+    [
+     "5C7mS2bjkq75BjEg8fMBBuLtk9eWUbLq9teMqgCx2ekQmuJf",
+     0.19463
+    ],
+    [
+     "5DoEK2XgyUV22KQDZ1qSep8fmtq4Xqwcm7GLzDxSeyAL1SMP",
+     0.19266
+    ],
+    [
+     "5FWCZ9H9caWFTJ2ZUjy1dYtCnAZLhMWKPkZnBWnmFHiZoYdh",
+     0.16357
+    ],
+    [
+     "5CtZH1MqJjfkfRaEDqvEqRqikGVWcaTEm3NXjfSNxkaVRabS",
+     0.16339
+    ],
+    [
+     "5CfNt6cAoHcsoM4p4t3ChQUaFNuzfrieZZ8Su8fCQvq5WTmq",
+     0.16306
+    ],
+    [
+     "5GWCXzzpU3yv1v43uioPbbEkLMzKBs58ynhR2cpuYfYU2hTd",
+     0.16258
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL",
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 102,
+   "name": "ConnitoAI",
+   "age_days": 255.1,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003029,
+   "reg_burn_tao": 0.004068,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 8.9177,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 251,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 5,
+   "top1_validator_ck_pct": 54.3,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 103,
+   "name": "Terza Inference",
+   "age_days": 49.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.00133,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 3.5807,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 3.5807,
+   "paid_uids_ext": 5,
+   "paid_coldkeys_ext": 5,
+   "eff_operators": 3.8,
+   "top1_ck_pct": 37.2,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HRKrfJShhihtdtnsDBwLahMpbAvAeWZGJ6YMjSqAuHPRLop",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 26,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 98.0,
+   "median_paid_uid_tao_day": 0.74944,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 63.7,
+   "top_earners": [
+    [
+     "5HRKrfJShhihtdtnsDBwLahMpbAvAeWZGJ6YMjSqAuHPRLop",
+     1.33236
+    ],
+    [
+     "5GeRaijjCS9pHHgHFid4MuAqMRtW1imS7arBuxeQRvgSgzyC",
+     0.83272
+    ],
+    [
+     "5HTvyEiWSRTBzbSvdUWhD6LTaFvyUs1YZSUPMGvzKbB4Chjs",
+     0.74944
+    ],
+    [
+     "5E9i8RCXXV9ArYST7UQUtxRCFa5KUGfyBPAyUsGsWj1naRaB",
+     0.58292
+    ],
+    [
+     "5D2g1EDP9W4bRczupA9Z2o4zunCaKwwVpKCFCuf3uzkfL68u",
+     0.08327
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 104,
+   "name": "TAOstatus",
+   "age_days": 576.3,
+   "tempo": 360,
+   "uids": 64,
+   "max_uids": 64,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004411,
+   "reg_burn_tao": 0.5,
+   "immunity_hours": 24.0,
+   "miner_pay_tao_day": 11.7517,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 11.7517,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5H12QV5mVkgXyoyP22Fs2BZAJASXiXmQmdeJJTrKVEfaRJSU",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 0,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 98.4,
+   "median_paid_uid_tao_day": 11.75173,
+   "new_uid_hit_rate_pct": null,
+   "new_uid_mean_tao_day": null,
+   "breakeven_days": null,
+   "validators_paid": 1,
+   "top1_validator_ck_pct": 100.0,
+   "top_earners": [
+    [
+     "5H12QV5mVkgXyoyP22Fs2BZAJASXiXmQmdeJJTrKVEfaRJSU",
+     11.75173
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 105,
+   "name": "Beam",
+   "age_days": 393.9,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003491,
+   "reg_burn_tao": 0.00359,
+   "immunity_hours": 25.0,
+   "miner_pay_tao_day": 10.2758,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 10.2758,
+   "paid_uids_ext": 180,
+   "paid_coldkeys_ext": 85,
+   "eff_operators": 5.41,
+   "top1_ck_pct": 36.3,
+   "top5_ck_pct": 70.6,
+   "uids_of_top_ck": 20,
+   "top1_ck": "5E1qEYLdbYAiBeEZt3MZfSd9bceCmmLyb93BoFUk8Vv9cZhu",
+   "newcomer_pay_pct": 72.7,
+   "new_uid_pay_pct": 75.5,
+   "newcomer_coldkeys_paid": 19,
+   "new_uids_30d": 161,
+   "new_uids_paid": 92,
+   "zero_pay_uid_pct": 27.7,
+   "median_paid_uid_tao_day": 0.01024,
+   "new_uid_hit_rate_pct": 57.1,
+   "new_uid_mean_tao_day": 0.0485,
+   "breakeven_days": 0.07,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 89.3,
+   "top_earners": [
+    [
+     "5E1qEYLdbYAiBeEZt3MZfSd9bceCmmLyb93BoFUk8Vv9cZhu",
+     3.72758
+    ],
+    [
+     "5CoEAcpS5AyVBmRbPMotEnbLbhYoAEFqG68mqYmJmDQPFma3",
+     1.65873
+    ],
+    [
+     "5EqMZECzydnmDeCA2GfYBfMXETf91jzfXgyUd6qJXyoi2FKp",
+     1.60692
+    ],
+    [
+     "5CkBzTTMp9N4YU5B8FxZ42UaRDMm4dEv85mGhwoQTH63SARj",
+     0.13581
+    ],
+    [
+     "5ERQBnLdt4cP8r4vrdCW1EYeaDaLgt1Df7caHoeySokDWYyR",
+     0.12857
+    ],
+    [
+     "5GeEGpBcs87cAXu4nm9otEUeVjvn6g44ozuQ3qFsoSLrNyQR",
+     0.12398
+    ],
+    [
+     "5ELP4pDW4vFN5Cai7LPKc7FAcnChym3sSgbkJddaHeSAzS72",
+     0.11905
+    ],
+    [
+     "5FjC9W4LPLqU3s5aUgW2NNKow241ykLKiyB45ndXqLKAxtQQ",
+     0.11346
+    ],
+    [
+     "5FgWzQ6CMvETuVM1Caf3HfvhNwh2H2Yw4Mgj6un8sufX5otD",
+     0.11096
+    ],
+    [
+     "5GNup3KDygC1uETkgiy867ffkqdwyttHpcUcaaHwY4rjbdfF",
+     0.11087
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 106,
+   "name": "Nodexo",
+   "age_days": 572.1,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001675,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 4.0286,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 4.0286,
+   "paid_uids_ext": 8,
+   "paid_coldkeys_ext": 8,
+   "eff_operators": 3.79,
+   "top1_ck_pct": 40.7,
+   "top5_ck_pct": 94.3,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HmBs2bTtNS8maWLTytBWgS6JNmhbek2heNscRhydUP71gUc",
+   "newcomer_pay_pct": 26.7,
+   "new_uid_pay_pct": 26.7,
+   "newcomer_coldkeys_paid": 2,
+   "new_uids_30d": 13,
+   "new_uids_paid": 2,
+   "zero_pay_uid_pct": 96.7,
+   "median_paid_uid_tao_day": 0.25992,
+   "new_uid_hit_rate_pct": 15.4,
+   "new_uid_mean_tao_day": 0.08277,
+   "breakeven_days": 0.01,
+   "validators_paid": 15,
+   "top1_validator_ck_pct": 38.1,
+   "top_earners": [
+    [
+     "5HmBs2bTtNS8maWLTytBWgS6JNmhbek2heNscRhydUP71gUc",
+     1.63914
+    ],
+    [
+     "5CZm9AjJNdtXFWttXPBkqQnaWLQbwzr1p8nRRqXuU4foTVep",
+     1.01305
+    ],
+    [
+     "5G3ft3LccqaGqJQJtm5Dk6J738pXqqzDryvYowoNtgvHwWFQ",
+     0.62515
+    ],
+    [
+     "5Cw8ZPrYaQk7A5neaBST8kSNUv5Z9GWcZvdko3QR4S7WW3e5",
+     0.36126
+    ],
+    [
+     "5DFxW5GueTH8Yxz7LrvRRgYNsQkTgCvggeZqLrHWYd5CRaDw",
+     0.15857
+    ],
+    [
+     "5GsiSHfzDLPdZDaNMr6Wu19qKkgyFdUwTu9B2hDc6QMHDBed",
+     0.13702
+    ],
+    [
+     "5CzB9TTxfQHYR3vvrPYFiZ9t54RpMCH6CUb3JLJXPeL8NbdJ",
+     0.06293
+    ],
+    [
+     "5Gbci5EYKpcR4S7dH4PtdHhpV81g3YdQEcSKKZWW5P4h112p",
+     0.03146
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 107,
+   "name": "Minos",
+   "age_days": 308.4,
+   "tempo": 360,
+   "uids": 100,
+   "max_uids": 100,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.02009,
+   "reg_burn_tao": 0.99,
+   "immunity_hours": 48.0,
+   "miner_pay_tao_day": 48.4956,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 48.4956,
+   "paid_uids_ext": 21,
+   "paid_coldkeys_ext": 21,
+   "eff_operators": 1.59,
+   "top1_ck_pct": 79.0,
+   "top5_ck_pct": 86.9,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5G1A6Gs1iJFVzX4oQ7B68PPHGVpL9z96ecT7oJs27sWrhiEi",
+   "newcomer_pay_pct": 9.1,
+   "new_uid_pay_pct": 88.2,
+   "newcomer_coldkeys_paid": 9,
+   "new_uids_30d": 28,
+   "new_uids_paid": 10,
+   "zero_pay_uid_pct": 76.9,
+   "median_paid_uid_tao_day": 0.4766,
+   "new_uid_hit_rate_pct": 35.7,
+   "new_uid_mean_tao_day": 1.52716,
+   "breakeven_days": 0.65,
+   "validators_paid": 9,
+   "top1_validator_ck_pct": 70.7,
+   "top_earners": [
+    [
+     "5G1A6Gs1iJFVzX4oQ7B68PPHGVpL9z96ecT7oJs27sWrhiEi",
+     38.32411
+    ],
+    [
+     "5HKtp9UYB3o31msKuxza5QqiXdbu7kcFpwfzBrMqPQnEGi9r",
+     1.10759
+    ],
+    [
+     "5CG6SsBRTJSMFq5ejaycLxwkLSGcM5uSv6omkDQxpziR2GwB",
+     0.99706
+    ],
+    [
+     "5G9zuqdBRqhncE6BC19oMiRtH1GJ5c4zekqDbadufg4V6HzJ",
+     0.89707
+    ],
+    [
+     "5D4v7UfvyPxBrRmo7wWRQEoNErPebTropQreyVq9jwpxGSZ6",
+     0.80759
+    ],
+    [
+     "5Gruw1mjK2gzFGEzo3RtRCr4iQa2Mm29VeQ8eWpyDECAkFkm",
+     0.72689
+    ],
+    [
+     "5GHcFenzKRgnAd3o1pVdFKwdpjTNqTH5AztvT4r3m8cYWrXd",
+     0.65438
+    ],
+    [
+     "5EZZSBWqy1PFrLHke32S9evfZ362mKf5ABiUpEWrGAmFn5vb",
+     0.59151
+    ],
+    [
+     "5CK2z9BocmkYb1oXKoYQg8GPuFYLN15tPhra8g1NoX8fdLLn",
+     0.58888
+    ],
+    [
+     "5E9a8CkQQoXSqXn15QDiyLXPtoiUtMQZrP32XARgm2Hg8nJh",
+     0.52982
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 108,
+   "name": "ChipForge",
+   "age_days": 78.7,
+   "tempo": 360,
+   "uids": 220,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002209,
+   "reg_burn_tao": 0.05,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 6.5016,
+   "owner_capture_pct": 80.0,
+   "external_pay_tao_day": 1.3004,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5EWueQqeaymxekyb6A1vU68ENBiYjPS6vePs4eBBMqeYjhnn",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 28,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.5,
+   "median_paid_uid_tao_day": 1.30043,
+   "new_uid_hit_rate_pct": 3.6,
+   "new_uid_mean_tao_day": 0.04816,
+   "breakeven_days": 1.04,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 59.8,
+   "top_earners": [
+    [
+     "5EWueQqeaymxekyb6A1vU68ENBiYjPS6vePs4eBBMqeYjhnn",
+     1.30043
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 109,
+   "name": "SN109",
+   "age_days": 19.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004262,
+   "reg_burn_tao": 0.000768,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 0.0,
+   "owner_capture_pct": null,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 255,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 2,
+   "top1_validator_ck_pct": 87.4,
+   "top_earners": [],
+   "flags": [
+    "NO-MINER-PAY"
+   ]
+  },
+  {
+   "netuid": 110,
+   "name": "Green Compute",
+   "age_days": 565.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.028597,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 84.185,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 84.185,
+   "paid_uids_ext": 5,
+   "paid_coldkeys_ext": 5,
+   "eff_operators": 1.66,
+   "top1_ck_pct": 76.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5EZn4rUcp2q3spmEPmtXwV4bMrSVAEnjtEzuSrYYmJY3w2jY",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 5,
+   "new_uids_30d": 46,
+   "new_uids_paid": 5,
+   "zero_pay_uid_pct": 97.9,
+   "median_paid_uid_tao_day": 3.99909,
+   "new_uid_hit_rate_pct": 10.9,
+   "new_uid_mean_tao_day": 1.87078,
+   "breakeven_days": 0.0,
+   "validators_paid": 13,
+   "top1_validator_ck_pct": 54.2,
+   "top_earners": [
+    [
+     "5EZn4rUcp2q3spmEPmtXwV4bMrSVAEnjtEzuSrYYmJY3w2jY",
+     64.0001
+    ],
+    [
+     "5FyWHegmLgCQD2BX5PKgBMMrPKMfnn92VMWdenwnu4Mv2qWw",
+     12.79902
+    ],
+    [
+     "5DAre6hfmBMc9wtZdSzQuXG8BbxXaivZpmEwPET7gGF3Y6jQ",
+     3.99909
+    ],
+    [
+     "5CyRMqYoMZSzxRVNwZiFQeuZKtwyurmy8tfbKRencvNancZj",
+     2.13282
+    ],
+    [
+     "5Eho483zukzDpVnV5UWVuFNp1NbthnJFeFaGfh7sBXxNwNDp",
+     1.25393
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL",
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 111,
+   "name": "Claims",
+   "age_days": 564.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003278,
+   "reg_burn_tao": 0.05,
+   "immunity_hours": 72.0,
+   "miner_pay_tao_day": 8.7075,
+   "owner_capture_pct": 56.5,
+   "external_pay_tao_day": 3.7865,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5DLLQvHvP9PkU9UTkgxNyghYZRyki5TCiUDhBaZyh3t2qR3n",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 58,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 3.78655,
+   "new_uid_hit_rate_pct": 1.7,
+   "new_uid_mean_tao_day": 0.06529,
+   "breakeven_days": 0.77,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 84.7,
+   "top_earners": [
+    [
+     "5DLLQvHvP9PkU9UTkgxNyghYZRyki5TCiUDhBaZyh3t2qR3n",
+     3.78655
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 112,
+   "name": "THOR",
+   "age_days": 561.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.009415,
+   "reg_burn_tao": 0.99,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 27.7153,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 27.7153,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5C7sX7pdVXVMGPu8ratNMTmC5gEsFrGqWJzvCNPQPya7eUAw",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 0,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 27.71532,
+   "new_uid_hit_rate_pct": null,
+   "new_uid_mean_tao_day": null,
+   "breakeven_days": null,
+   "validators_paid": 6,
+   "top1_validator_ck_pct": 74.0,
+   "top_earners": [
+    [
+     "5C7sX7pdVXVMGPu8ratNMTmC5gEsFrGqWJzvCNPQPya7eUAw",
+     27.71532
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 113,
+   "name": "Elo",
+   "age_days": 21.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.011476,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 33.7837,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 33.7837,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5Cd46TyQVryML9bu97MpbnxYN3UFDhK7bGuavhkkYWP8TLK5",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 255,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 33.78369,
+   "new_uid_hit_rate_pct": 0.4,
+   "new_uid_mean_tao_day": 0.13406,
+   "breakeven_days": 7.46,
+   "validators_paid": 4,
+   "top1_validator_ck_pct": 36.0,
+   "top_earners": [
+    [
+     "5Cd46TyQVryML9bu97MpbnxYN3UFDhK7bGuavhkkYWP8TLK5",
+     33.78369
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 114,
+   "name": "bitts.io",
+   "age_days": 328.5,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.016506,
+   "reg_burn_tao": 0.5,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 37.3324,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 37.3324,
+   "paid_uids_ext": 70,
+   "paid_coldkeys_ext": 33,
+   "eff_operators": 3.78,
+   "top1_ck_pct": 40.0,
+   "top5_ck_pct": 99.9,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5Fk8no6YW17nDdszZURso4kVNCnax3Dga7AnTEKMxeNGHiFh",
+   "newcomer_pay_pct": 50.0,
+   "new_uid_pay_pct": 50.0,
+   "newcomer_coldkeys_paid": 6,
+   "new_uids_30d": 166,
+   "new_uids_paid": 28,
+   "zero_pay_uid_pct": 71.5,
+   "median_paid_uid_tao_day": 0.00068,
+   "new_uid_hit_rate_pct": 16.9,
+   "new_uid_mean_tao_day": 0.1131,
+   "breakeven_days": 4.42,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 49.6,
+   "top_earners": [
+    [
+     "5Fk8no6YW17nDdszZURso4kVNCnax3Dga7AnTEKMxeNGHiFh",
+     14.91518
+    ],
+    [
+     "5FyNuuEEi8MpLXP3fXLwmuZiGj9fbqKsvAMdCTpzwZQ7ERYZ",
+     9.3219
+    ],
+    [
+     "5FzuuxRcCKEzyZLe52ezZBamWFMiZT2HxWnwJ7cJJ92o1Amq",
+     5.59328
+    ],
+    [
+     "5EvzwypTYEYSPRE6y5p2BffQw64KgQMzgK8k42xZkxnbwkVD",
+     3.72885
+    ],
+    [
+     "5FLMLqPpTcDtH5RTHzhKJQaaCmefJW333aaVBqZf1cRc3sU4",
+     3.72885
+    ],
+    [
+     "5EJCkaSVqWKtaojeDniuvF7zS8t2H3vKAZhFgWhvjxUn8Q6Z",
+     0.0041
+    ],
+    [
+     "5CMLA2Sw94BXGVWGHZMGKsGCe7Bg45DRdeVwcZJoydS2SMZW",
+     0.00341
+    ],
+    [
+     "5E4Yg9MUaSNJ8bxd1VfH4cmxqQULmzs51dNEUmnLfKf4uH3C",
+     0.00341
+    ],
+    [
+     "5C554tecM33iHxhi4Xna57MRfey9CHhNXFsjuxusf5y7FdKt",
+     0.00341
+    ],
+    [
+     "5F1rcmEc2BXEzMk93CynRUfsirkS7wr5bqAKkVjrnTjMXhgi",
+     0.00273
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 115,
+   "name": "MoirAI",
+   "age_days": 554.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001783,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 72.8,
+   "miner_pay_tao_day": 4.2881,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 22,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 13,
+   "top1_validator_ck_pct": 61.8,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 116,
+   "name": "Carbon",
+   "age_days": 64.9,
+   "tempo": 360,
+   "uids": 512,
+   "max_uids": 512,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.02129,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 48.0,
+   "miner_pay_tao_day": 62.6738,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 62.6738,
+   "paid_uids_ext": 5,
+   "paid_coldkeys_ext": 4,
+   "eff_operators": 4.0,
+   "top1_ck_pct": 25.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5FsTe6FA1aZYmmeh4YuXDSjJENhAoz4jW79aTkMoeBcSiD3H",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 4,
+   "new_uids_30d": 508,
+   "new_uids_paid": 5,
+   "zero_pay_uid_pct": 99.0,
+   "median_paid_uid_tao_day": 15.66822,
+   "new_uid_hit_rate_pct": 1.0,
+   "new_uid_mean_tao_day": 0.12485,
+   "breakeven_days": 0.0,
+   "validators_paid": 12,
+   "top1_validator_ck_pct": 54.0,
+   "top_earners": [
+    [
+     "5FsTe6FA1aZYmmeh4YuXDSjJENhAoz4jW79aTkMoeBcSiD3H",
+     15.66889
+    ],
+    [
+     "5GL7zk9X9896u8ybV3qUtsVRMhBtTUChKyUtNJYfzsnqeXYz",
+     15.66842
+    ],
+    [
+     "5HdzWybTuHu2GrxLEArE6XzUYNC4fBXoTJVe2NR1JtbP1eYX",
+     15.66832
+    ],
+    [
+     "5Cr2EEmByAymkioCy8n3oJ2Bp1773DM4eo6c1YUSHn4isjtT",
+     15.66822
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 117,
+   "name": "everyframe.studio",
+   "age_days": 551.0,
+   "tempo": 360,
+   "uids": 208,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004802,
+   "reg_burn_tao": 0.05,
+   "immunity_hours": 72.0,
+   "miner_pay_tao_day": 11.5503,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 11.5503,
+   "paid_uids_ext": 22,
+   "paid_coldkeys_ext": 10,
+   "eff_operators": 3.82,
+   "top1_ck_pct": 36.7,
+   "top5_ck_pct": 96.4,
+   "uids_of_top_ck": 3,
+   "top1_ck": "5D5KcyHvjeWFVtYBS3eVKtfPYhp5ZawhQA2HozxQp7xFA8fC",
+   "newcomer_pay_pct": 15.3,
+   "new_uid_pay_pct": 29.2,
+   "newcomer_coldkeys_paid": 2,
+   "new_uids_30d": 23,
+   "new_uids_paid": 6,
+   "zero_pay_uid_pct": 88.9,
+   "median_paid_uid_tao_day": 0.04552,
+   "new_uid_hit_rate_pct": 26.1,
+   "new_uid_mean_tao_day": 0.14655,
+   "breakeven_days": 0.34,
+   "validators_paid": 5,
+   "top1_validator_ck_pct": 56.3,
+   "top_earners": [
+    [
+     "5D5KcyHvjeWFVtYBS3eVKtfPYhp5ZawhQA2HozxQp7xFA8fC",
+     4.2347
+    ],
+    [
+     "5Gq5WRsvB7RDJxYmcLiRJDPbC36GT2AMZD6kgC2TLiKihEzq",
+     3.54376
+    ],
+    [
+     "5GeQeqqPE686xDsJVH7rhqhKoYTG1ccqGzA3hprFySYXdFSH",
+     1.70929
+    ],
+    [
+     "5CagLkYWNQVHc1BSVyE23zjnGbYmM3oC7sxpRCxLWB7f3omR",
+     1.04569
+    ],
+    [
+     "5H1WCC2QEhEjNsRkH2gmygt7gGpnF22Wdt1VgczLEVBYiBdZ",
+     0.60237
+    ],
+    [
+     "5FyVfyq6o7PHLuWS4nSwJS8MQ4hUVRGp7zxne4qqBm6Hsy3M",
+     0.29688
+    ],
+    [
+     "5CzEMJzohjAg9tdyPuAKZpacXyhaavyTJV1V8hbGde8cudVA",
+     0.05596
+    ],
+    [
+     "5G4eQhLQS1TxYBkkry7y4RtMDFkp4AUGGZzg5umd7jC4RWbD",
+     0.05498
+    ],
+    [
+     "5G1L27574dWLFAFuaXhkVSpTp7sP74e7BJw8GnLiv1fKGAmd",
+     0.00424
+    ],
+    [
+     "5CcGQCrAR5ktztYHRcj5izk5jmxSVdxbTdTxAva428iC83Qp",
+     0.00247
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 118,
+   "name": "Ditto",
+   "age_days": 549.0,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002205,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 1.0,
+   "miner_pay_tao_day": 6.4914,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 6.4914,
+   "paid_uids_ext": 10,
+   "paid_coldkeys_ext": 10,
+   "eff_operators": 5.46,
+   "top1_ck_pct": 35.2,
+   "top5_ck_pct": 78.1,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HbpvhbY4ciszrGKaCQaDPFqj8MDE9FTDcQWnN5YwuXCuTyp",
+   "newcomer_pay_pct": 81.1,
+   "new_uid_pay_pct": 81.1,
+   "newcomer_coldkeys_paid": 7,
+   "new_uids_30d": 89,
+   "new_uids_paid": 7,
+   "zero_pay_uid_pct": 95.9,
+   "median_paid_uid_tao_day": 0.45446,
+   "new_uid_hit_rate_pct": 7.9,
+   "new_uid_mean_tao_day": 0.05982,
+   "breakeven_days": 0.01,
+   "validators_paid": 12,
+   "top1_validator_ck_pct": 47.3,
+   "top_earners": [
+    [
+     "5HbpvhbY4ciszrGKaCQaDPFqj8MDE9FTDcQWnN5YwuXCuTyp",
+     2.28696
+    ],
+    [
+     "5CifwdmWzSsGYAGjW97RrwMuSVi2a5nDSXwSMBHDS5gzryAh",
+     0.91478
+    ],
+    [
+     "5C8W1J7MvAF1gWDi9XZzWRRT4XtFP5ntPmS171ut8fPyZmxV",
+     0.7841
+    ],
+    [
+     "5HQvTgdtq7uhAnJ3CBX4GVgEqP6Eb4fC93tyKQGd5CVsXxkJ",
+     0.59184
+    ],
+    [
+     "5GswKKnUQB9SeBuBU94fGK72PRcnkTugt4pP7gwJWqDVMMjg",
+     0.49005
+    ],
+    [
+     "5C5TXAuYdi5sLUcdyRQMHoE1sPjh6gaKBx3xTbmLeZQ3EpF7",
+     0.41888
+    ],
+    [
+     "5GepreQhuwtyvoVZmdpXgmLAx1u68BFoPVKd622i2rJPYE1j",
+     0.31868
+    ],
+    [
+     "5Fgi45WwsPhSnbA8xtJvQzy9QAMCuBr6oDgs8C2matJH3TLy",
+     0.29404
+    ],
+    [
+     "5H4PXS19X5q26nsp3EVyzu8uG2pbjGUs4SffCEGgHUJjmAND",
+     0.23523
+    ],
+    [
+     "5GZDWCJGLAWzfUzCe3NVi9cwEBsJt5GoE8wMvSJMDDuj912R",
+     0.15683
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 119,
+   "name": "CapabilityForge Next",
+   "age_days": 546.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001727,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 12.0,
+   "miner_pay_tao_day": 4.1549,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 57,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 54.4,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 120,
+   "name": "Affine",
+   "age_days": 545.6,
+   "tempo": 360,
+   "uids": 1000,
+   "max_uids": 1000,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.03865,
+   "reg_burn_tao": 0.666771,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 112.8295,
+   "owner_capture_pct": 9.2,
+   "external_pay_tao_day": 102.4033,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5H3F2E52M2YHysNmrEa6swmSNBoLK3QxczdhAivmK8JZNLKu",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 766,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.9,
+   "median_paid_uid_tao_day": 102.40329,
+   "new_uid_hit_rate_pct": 0.1,
+   "new_uid_mean_tao_day": 0.13439,
+   "breakeven_days": 4.96,
+   "validators_paid": 7,
+   "top1_validator_ck_pct": 98.6,
+   "top_earners": [
+    [
+     "5H3F2E52M2YHysNmrEa6swmSNBoLK3QxczdhAivmK8JZNLKu",
+     102.40329
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 121,
+   "name": "sundae_bar",
+   "age_days": 543.2,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.00308,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 9.0642,
+   "owner_capture_pct": 50.0,
+   "external_pay_tao_day": 4.5333,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5FHwhJqp6THZQ7HhybjfcDvqSSBUcpFDzEFNERWNtCDLMoEp",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 248,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 99.6,
+   "median_paid_uid_tao_day": 4.53326,
+   "new_uid_hit_rate_pct": 0.4,
+   "new_uid_mean_tao_day": 0.01828,
+   "breakeven_days": 0.03,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 82.2,
+   "top_earners": [
+    [
+     "5FHwhJqp6THZQ7HhybjfcDvqSSBUcpFDzEFNERWNtCDLMoEp",
+     4.53326
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 122,
+   "name": "CookingTAO",
+   "age_days": 199.9,
+   "tempo": 360,
+   "uids": 102,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002294,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 168.0,
+   "miner_pay_tao_day": 6.7524,
+   "owner_capture_pct": 10.0,
+   "external_pay_tao_day": 6.0773,
+   "paid_uids_ext": 3,
+   "paid_coldkeys_ext": 3,
+   "eff_operators": 3.0,
+   "top1_ck_pct": 33.3,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5HAAzZ13Ui2FynNUoTWC5wMZq3BNf9o4HKGqDH1SoMUwSyR5",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 13,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 96.9,
+   "median_paid_uid_tao_day": 2.02576,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 4,
+   "top1_validator_ck_pct": 44.8,
+   "top_earners": [
+    [
+     "5HAAzZ13Ui2FynNUoTWC5wMZq3BNf9o4HKGqDH1SoMUwSyR5",
+     2.02576
+    ],
+    [
+     "5EXPg8NbnJEwCsTjtXNSjuVNyHCodkicsmWsYTwLGwoXscvM",
+     2.02576
+    ],
+    [
+     "5CCfVsujyLVHwMjnJFZq3A67RfHmpXVaQXKhz82pgtTGUxH8",
+     2.02576
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "netuid": 123,
+   "name": "MANTIS",
+   "age_days": 539.4,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001566,
+   "reg_burn_tao": 0.15,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 4.611,
+   "owner_capture_pct": 53.5,
+   "external_pay_tao_day": 2.1436,
+   "paid_uids_ext": 251,
+   "paid_coldkeys_ext": 84,
+   "eff_operators": 17.38,
+   "top1_ck_pct": 18.9,
+   "top5_ck_pct": 41.0,
+   "uids_of_top_ck": 26,
+   "top1_ck": "5EXBgzHNjwBqbuRKXb38j8eyFUrWHepR8m9mxsgjbrK7qGpL",
+   "newcomer_pay_pct": 2.1,
+   "new_uid_pay_pct": 2.4,
+   "newcomer_coldkeys_paid": 5,
+   "new_uids_30d": 27,
+   "new_uids_paid": 27,
+   "zero_pay_uid_pct": 0.0,
+   "median_paid_uid_tao_day": 0.00474,
+   "new_uid_hit_rate_pct": 100.0,
+   "new_uid_mean_tao_day": 0.00193,
+   "breakeven_days": 77.66,
+   "validators_paid": 5,
+   "top1_validator_ck_pct": 60.7,
+   "top_earners": [
+    [
+     "5EXBgzHNjwBqbuRKXb38j8eyFUrWHepR8m9mxsgjbrK7qGpL",
+     0.4059
+    ],
+    [
+     "5D2njianzptbmiBDYDwUYhyCmi685exvCW4S5GtnMQrN9HBp",
+     0.16428
+    ],
+    [
+     "5HGqUsg1nVTrrAz8tgmdNRJvVKwvuEoCSgTTRZv59AqRfusY",
+     0.10528
+    ],
+    [
+     "5DHjz8QBS5TKhj7dF8f8TQAft1XfXTEEfL6vg92xkPfNgbGP",
+     0.10324
+    ],
+    [
+     "5C7SUnD1WseTwELiQwMyVDxz3WAdGWTDbcFBTPQ3FJDZSccR",
+     0.10023
+    ],
+    [
+     "5HMvq4cgC9jUWXjAmzvTWfh2sPK8uK2oLb2Dt5RyMgHzszie",
+     0.06883
+    ],
+    [
+     "5GEZJ7fKoLzF3nywbQrbXfs5RdxGwK8ifrF2pcauqYo69EK6",
+     0.06435
+    ],
+    [
+     "5CiBkrCPLBydY8s2WGHDfsfCzSVzVMPT9BqeWq7WaR9F9AJn",
+     0.06416
+    ],
+    [
+     "5DesBGitDgNpdn27UDoav5Yr6sX3JStWyx7MAwsVvtLv6YdT",
+     0.04552
+    ],
+    [
+     "5G6ihvAGTYxHXD9hwWWqrB1VrcqLNYxouBHMxVRbABTtGSg8",
+     0.04119
+    ]
+   ],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 124,
+   "name": "Swarm",
+   "age_days": 536.7,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.006607,
+   "reg_burn_tao": 0.5,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 19.4494,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 19.4494,
+   "paid_uids_ext": 13,
+   "paid_coldkeys_ext": 8,
+   "eff_operators": 1.9,
+   "top1_ck_pct": 71.2,
+   "top5_ck_pct": 94.7,
+   "uids_of_top_ck": 4,
+   "top1_ck": "5E9SXfVJFMeuZ8zQszBRAJWky3z2xtpEmyLe9v2TV3QumvQh",
+   "newcomer_pay_pct": 5.6,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 2,
+   "new_uids_30d": 118,
+   "new_uids_paid": 13,
+   "zero_pay_uid_pct": 94.7,
+   "median_paid_uid_tao_day": 0.85038,
+   "new_uid_hit_rate_pct": 11.0,
+   "new_uid_mean_tao_day": 0.16623,
+   "breakeven_days": 3.01,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 61.0,
+   "top_earners": [
+    [
+     "5E9SXfVJFMeuZ8zQszBRAJWky3z2xtpEmyLe9v2TV3QumvQh",
+     13.85501
+    ],
+    [
+     "5Fuhn56zJf24R15DSpFvVXS3JugBABoZ8uK88BjRxXos6yqT",
+     2.04093
+    ],
+    [
+     "5DLhwdfAexx1qYQKtKG9wzmijJSH31UMoAHKMonALCrKe8bg",
+     1.32303
+    ],
+    [
+     "5CPMtTYY8QJedqT8PVhLkZebh4P5WfW6imJuYm3e5xr3ZKVN",
+     0.6219
+    ],
+    [
+     "5Do6xKtYbbpg4dTVsEJ12dEbK5NJJWfhQXnmXa74CjVMKe9P",
+     0.57439
+    ],
+    [
+     "5F72hk2Y8fyVZB12uVfYJUrCPgTnX64KuR5XGW9DAHYcJMLo",
+     0.51182
+    ],
+    [
+     "5DX1bHcCUwnohnaVaN6hsYLLpCC1THRSEyr12iKH1i1rDQjq",
+     0.29598
+    ],
+    [
+     "5FW684DhCyHiMmgAbfu2xdQRk99iSm5RfFhsPWgaee16xiDF",
+     0.22633
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 125,
+   "name": "Refinery",
+   "age_days": 533.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.001714,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 5.0471,
+   "owner_capture_pct": 93.7,
+   "external_pay_tao_day": 0.3193,
+   "paid_uids_ext": 3,
+   "paid_coldkeys_ext": 3,
+   "eff_operators": 1.9,
+   "top1_ck_pct": 68.9,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5C5qSmgRntpCpCFwqDzqZyxXuneo6n3VBEK5JyonoKxr3pkD",
+   "newcomer_pay_pct": 0.0,
+   "new_uid_pay_pct": 0.0,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 11,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 98.8,
+   "median_paid_uid_tao_day": 0.06377,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 62.0,
+   "top_earners": [
+    [
+     "5C5qSmgRntpCpCFwqDzqZyxXuneo6n3VBEK5JyonoKxr3pkD",
+     0.21989
+    ],
+    [
+     "5CMLA2Sw94BXGVWGHZMGKsGCe7Bg45DRdeVwcZJoydS2SMZW",
+     0.06377
+    ],
+    [
+     "5DAaKAqA7a3rLGnkPJLfacPEEkDn9v7Z3xnc7zCa6ShVDe1V",
+     0.03564
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 126,
+   "name": "Attelier",
+   "age_days": 298.9,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003192,
+   "reg_burn_tao": 0.2,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 9.3979,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 2,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 8,
+   "top1_validator_ck_pct": 47.8,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 127,
+   "name": "Zils",
+   "age_days": 531.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002182,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 6.423,
+   "owner_capture_pct": 83.8,
+   "external_pay_tao_day": 1.0406,
+   "paid_uids_ext": 6,
+   "paid_coldkeys_ext": 3,
+   "eff_operators": 1.86,
+   "top1_ck_pct": 70.4,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 4,
+   "top1_ck": "5FRBWsFTcmsAkdboVX6fqsJek6Zp3BaY3WiertXnX6nFBydV",
+   "newcomer_pay_pct": 70.4,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 246,
+   "new_uids_paid": 6,
+   "zero_pay_uid_pct": 97.6,
+   "median_paid_uid_tao_day": 0.15417,
+   "new_uid_hit_rate_pct": 2.4,
+   "new_uid_mean_tao_day": 0.00423,
+   "breakeven_days": 0.12,
+   "validators_paid": 10,
+   "top1_validator_ck_pct": 57.1,
+   "top_earners": [
+    [
+     "5FRBWsFTcmsAkdboVX6fqsJek6Zp3BaY3WiertXnX6nFBydV",
+     0.73226
+    ],
+    [
+     "5EnmQwawT7fRVCB2zCWNUDM2eLDCPwQXKFVr4Z6d3baPFeer",
+     0.15417
+    ],
+    [
+     "5FHVAtYkdGg5j9vZ3JHFqKaHXHYUTL4rTpBLgPdn31zwqHwW",
+     0.15417
+    ]
+   ],
+   "flags": [
+    "CAPTURED",
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 128,
+   "name": "ByteLeap",
+   "age_days": 530.8,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.002717,
+   "reg_burn_tao": 0.0005,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 7.9997,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 7.9997,
+   "paid_uids_ext": 8,
+   "paid_coldkeys_ext": 8,
+   "eff_operators": 7.36,
+   "top1_ck_pct": 18.1,
+   "top5_ck_pct": 74.7,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5F1x5CnwUgtmCoHSW9eKQzsAgBSg9z2jpuXX7TNMuP1ApXUJ",
+   "newcomer_pay_pct": 32.5,
+   "new_uid_pay_pct": 32.5,
+   "newcomer_coldkeys_paid": 2,
+   "new_uids_30d": 17,
+   "new_uids_paid": 2,
+   "zero_pay_uid_pct": 96.7,
+   "median_paid_uid_tao_day": 1.06475,
+   "new_uid_hit_rate_pct": 11.8,
+   "new_uid_mean_tao_day": 0.17345,
+   "breakeven_days": 0.0,
+   "validators_paid": 11,
+   "top1_validator_ck_pct": 45.2,
+   "top_earners": [
+    [
+     "5F1x5CnwUgtmCoHSW9eKQzsAgBSg9z2jpuXX7TNMuP1ApXUJ",
+     1.44538
+    ],
+    [
+     "5CqhDHAG2HgSCZ9Hm5RXEFHUUSinpmtwRBqaEgZaioPncf3u",
+     1.24303
+    ],
+    [
+     "5Hidbyjh8pBFoSXzGdm7oC4ntXDokocmvu7toTXxFzAwmxLP",
+     1.15631
+    ],
+    [
+     "5F4ud7MhAuGAky2CwCWtgjKzZbbJFeaW8HL2Z7cD7a69QeV3",
+     1.0927
+    ],
+    [
+     "5CZpCiYxxd6hYxF8db9A2jbEqgYKDsa28PVpnLhh3Puvgcwy",
+     1.03681
+    ],
+    [
+     "5GxnkMybW7M7CnMUGVxFiZbYF5LRpPuwuUkBZeX1AjXbRAqT",
+     0.91734
+    ],
+    [
+     "5E4W6yoPBxpr7Y5qccnGS4Ns3HsveEzq91a4xEBnxwQUCgMv",
+     0.59743
+    ],
+    [
+     "5GvMJBidsoUS9ew8qd7pvrXFNHTGgwATrw2nGzwFk9UmCvVZ",
+     0.51071
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 129,
+   "name": "Microtensor",
+   "age_days": 12.4,
+   "tempo": 360,
+   "uids": 220,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.003833,
+   "reg_burn_tao": 0.01,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 11.2847,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 11.2847,
+   "paid_uids_ext": 8,
+   "paid_coldkeys_ext": 8,
+   "eff_operators": 5.48,
+   "top1_ck_pct": 30.0,
+   "top5_ck_pct": 86.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5Ggu1UzKUzYmmYc9s7EMLwzAE7Zd2PM17LwH8baFuDQUMW45",
+   "newcomer_pay_pct": 96.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 7,
+   "new_uids_30d": 219,
+   "new_uids_paid": 8,
+   "zero_pay_uid_pct": 96.3,
+   "median_paid_uid_tao_day": 1.18488,
+   "new_uid_hit_rate_pct": 3.7,
+   "new_uid_mean_tao_day": 0.052,
+   "breakeven_days": 0.19,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 74.3,
+   "top_earners": [
+    [
+     "5Ggu1UzKUzYmmYc9s7EMLwzAE7Zd2PM17LwH8baFuDQUMW45",
+     3.38549
+    ],
+    [
+     "5G4dGVFi4LdJarvbbGTKK9EYqkhkgwiNPuAyhSzEnUw3HFR5",
+     2.25694
+    ],
+    [
+     "5CaF9oHDN3XVpV7LkGaT4F18YqsEkveXb96rDECsNszt5rUj",
+     1.69267
+    ],
+    [
+     "5HTY7J8HgHuxmgcqaWeLQAEWzRvHAjowqYi1QAR6CvvqT4ci",
+     1.35414
+    ],
+    [
+     "5DyLpmeY5j8eMpaa2xhy5Z8NsXg3Lg77SHCQeKYYJg4ZXcuQ",
+     1.01562
+    ],
+    [
+     "5CdCmtpw2kdBcd7TSwDC5Pnx2SzHpsrS9SYGtXCoGRJ7rhBQ",
+     0.79002
+    ],
+    [
+     "5ETxggD4PQjUB91Ak99CKgeej8yXUjPaRPKs1isRWzQN9UV9",
+     0.45129
+    ],
+    [
+     "5Gy2VAp5maVJcFSMQwjCUH7UCeLRoAqiTRuyD2nzPcThAWuX",
+     0.33852
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 130,
+   "name": "SN130",
+   "age_days": 10.4,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.006561,
+   "reg_burn_tao": 0.001049,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 19.3139,
+   "owner_capture_pct": 100.0,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 255,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 4,
+   "top1_validator_ck_pct": 72.9,
+   "top_earners": [],
+   "flags": [
+    "CAPTURED"
+   ]
+  },
+  {
+   "netuid": 131,
+   "name": "Unidroid",
+   "age_days": 8.1,
+   "tempo": 360,
+   "uids": 7,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.005869,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 15.3815,
+   "owner_capture_pct": 19.0,
+   "external_pay_tao_day": 12.4591,
+   "paid_uids_ext": 2,
+   "paid_coldkeys_ext": 2,
+   "eff_operators": 1.02,
+   "top1_ck_pct": 98.8,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5CCfsa4tkRTed4iyfyosEPQ4YzpuB8Eysgj3NE7bqAcqn6cn",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 2,
+   "new_uids_30d": 6,
+   "new_uids_paid": 2,
+   "zero_pay_uid_pct": 60.0,
+   "median_paid_uid_tao_day": 6.22956,
+   "new_uid_hit_rate_pct": 33.3,
+   "new_uid_mean_tao_day": 2.49182,
+   "breakeven_days": 0.4,
+   "validators_paid": 2,
+   "top1_validator_ck_pct": 80.6,
+   "top_earners": [
+    [
+     "5CCfsa4tkRTed4iyfyosEPQ4YzpuB8Eysgj3NE7bqAcqn6cn",
+     12.30534
+    ],
+    [
+     "5E4CsmPiLAYpK3D2ZxBusAoEUqFehVnwkEbrYTVX8GCy2oXk",
+     0.15378
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 132,
+   "name": "kitani",
+   "age_days": 6.1,
+   "tempo": 360,
+   "uids": 256,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.005838,
+   "reg_burn_tao": 0.006772,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 17.1874,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 17.1874,
+   "paid_uids_ext": 54,
+   "paid_coldkeys_ext": 21,
+   "eff_operators": 11.45,
+   "top1_ck_pct": 18.7,
+   "top5_ck_pct": 53.5,
+   "uids_of_top_ck": 20,
+   "top1_ck": "5Cafx6Xcsg1UWeoWxrDPZ7zPeqPCCW733s5oQv7x4nR4uodV",
+   "newcomer_pay_pct": 40.1,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 10,
+   "new_uids_30d": 255,
+   "new_uids_paid": 54,
+   "zero_pay_uid_pct": 78.7,
+   "median_paid_uid_tao_day": 0.2313,
+   "new_uid_hit_rate_pct": 21.2,
+   "new_uid_mean_tao_day": 0.06767,
+   "breakeven_days": 0.1,
+   "validators_paid": 2,
+   "top1_validator_ck_pct": 75.9,
+   "top_earners": [
+    [
+     "5Cafx6Xcsg1UWeoWxrDPZ7zPeqPCCW733s5oQv7x4nR4uodV",
+     3.21389
+    ],
+    [
+     "5G9tuTzgnHQ59kfEZKV8QD7BmhynR3rddoXTQfrRLYQhrL95",
+     1.89654
+    ],
+    [
+     "5FPNwCj2dnRD6nS2wiycb4SNkJpv7xcacdsSgyasWdrqpDU3",
+     1.52695
+    ],
+    [
+     "5GNpUKAcQoFcUmMpZdQCxxiiSGZ9aVNPLQGcctTpBmJMwcsp",
+     1.38823
+    ],
+    [
+     "5Gpf67aPjJujExdDEe2m9TDjxXq2RcY6rjM2DqVAbFKx1KBj",
+     1.16926
+    ],
+    [
+     "5DPWj6XvXoAMAscSGhitc2zSmMod2MvXYBJzgkr9qiuaNwJx",
+     1.05306
+    ],
+    [
+     "5EuwaWYRV2HaqNuqLb84juVb8uAoMoxFbTMCPr3GV6WpusR5",
+     1.05143
+    ],
+    [
+     "5HVtNYhMk8QJUtn87iLTsNaU2nyvwqwY9Ya7LCnjpALWTQs4",
+     0.85179
+    ],
+    [
+     "5HpC3UAHueB8eLsRLwTrYhjfu9Ejv1F2xHmUmx57tw5CR4A4",
+     0.84195
+    ],
+    [
+     "5HmBs2bTtNS8maWLTytBWgS6JNmhbek2heNscRhydUP71gUc",
+     0.66857
+    ]
+   ],
+   "flags": [
+    "OPEN-DOOR"
+   ]
+  },
+  {
+   "netuid": 133,
+   "name": "signet",
+   "age_days": 4.1,
+   "tempo": 360,
+   "uids": 20,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.004874,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 14.1044,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 14.1044,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5FTtyT1mtaUCwWSTcegTDoVipe56VvqDQ3HR5j7wb7seX1ew",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 19,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 94.4,
+   "median_paid_uid_tao_day": 14.10437,
+   "new_uid_hit_rate_pct": 5.3,
+   "new_uid_mean_tao_day": 0.78358,
+   "breakeven_days": 1.28,
+   "validators_paid": 2,
+   "top1_validator_ck_pct": 76.1,
+   "top_earners": [
+    [
+     "5FTtyT1mtaUCwWSTcegTDoVipe56VvqDQ3HR5j7wb7seX1ew",
+     14.10437
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  },
+  {
+   "netuid": 134,
+   "name": "SN134",
+   "age_days": 2.5,
+   "tempo": 360,
+   "uids": 124,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.00428,
+   "reg_burn_tao": 0.003544,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 0.0,
+   "owner_capture_pct": null,
+   "external_pay_tao_day": 0.0,
+   "paid_uids_ext": 0,
+   "paid_coldkeys_ext": 0,
+   "eff_operators": 0.0,
+   "top1_ck_pct": null,
+   "top5_ck_pct": null,
+   "uids_of_top_ck": 0,
+   "top1_ck": null,
+   "newcomer_pay_pct": null,
+   "new_uid_pay_pct": null,
+   "newcomer_coldkeys_paid": 0,
+   "new_uids_30d": 123,
+   "new_uids_paid": 0,
+   "zero_pay_uid_pct": 100.0,
+   "median_paid_uid_tao_day": 0.0,
+   "new_uid_hit_rate_pct": 0.0,
+   "new_uid_mean_tao_day": 0.0,
+   "breakeven_days": null,
+   "validators_paid": 2,
+   "top1_validator_ck_pct": 95.7,
+   "top_earners": [],
+   "flags": [
+    "NO-MINER-PAY"
+   ]
+  },
+  {
+   "netuid": 135,
+   "name": "Layer 1",
+   "age_days": 0.6,
+   "tempo": 360,
+   "uids": 6,
+   "max_uids": 256,
+   "mechanisms": 1,
+   "alpha_price_tao": 0.020566,
+   "reg_burn_tao": 1.0,
+   "immunity_hours": 16.7,
+   "miner_pay_tao_day": 60.543,
+   "owner_capture_pct": 0.0,
+   "external_pay_tao_day": 60.543,
+   "paid_uids_ext": 1,
+   "paid_coldkeys_ext": 1,
+   "eff_operators": 1.0,
+   "top1_ck_pct": 100.0,
+   "top5_ck_pct": 100.0,
+   "uids_of_top_ck": 1,
+   "top1_ck": "5Cwe3sVicsJ7opGVZQF2FheHt85erekMoE16nSa8KPFsdbTb",
+   "newcomer_pay_pct": 100.0,
+   "new_uid_pay_pct": 100.0,
+   "newcomer_coldkeys_paid": 1,
+   "new_uids_30d": 5,
+   "new_uids_paid": 1,
+   "zero_pay_uid_pct": 75.0,
+   "median_paid_uid_tao_day": 60.54301,
+   "new_uid_hit_rate_pct": 20.0,
+   "new_uid_mean_tao_day": 15.13575,
+   "breakeven_days": 0.07,
+   "validators_paid": 3,
+   "top1_validator_ck_pct": 81.3,
+   "top_earners": [
+    [
+     "5Cwe3sVicsJ7opGVZQF2FheHt85erekMoE16nSa8KPFsdbTb",
+     60.54301
+    ]
+   ],
+   "flags": [
+    "WINNER-TAKES-ALL"
+   ]
+  }
+ ]
+}

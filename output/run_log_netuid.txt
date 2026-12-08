@@ -1,0 +1,21 @@
+block 9677741 (2026-12-08 13:38 UTC), hash 0x420905383711d6d8...
+2 subnets (TotalNetworks = 136, incl. root)
+subnet state read (8 calls, 12s); reading UID keys and registration blocks...
+1256 UIDs, 1255 distinct hotkeys; reading coldkeys...
+snapshot done: 2 subnets, 17 RPC calls, 29s
+saved output/snapshot_9677741_64_120.json
+{
+ "subnets": 2,
+ "miner_pay_tao_day": 283.79,
+ "owner_keys_tao_day": 10.38,
+ "owner_capture_pct": 3.7,
+ "captured": 0,
+ "winner_takes_all": 1,
+ "open_door": 0,
+ "no_miner_pay": 0,
+ "median_eff_operators": 5.575
+}
+checks: {'subnets': 2, 'total_networks': 136, 'bad_len': [], 'max_norm_dev_pct': 0.05, 'count_ok': False, 'tao_in_emission_per_block_sum': 0.014053} bad_norm: 0
+wrote output/report_64_120.html, output/subnets_64_120.csv, output/subnets_64_120.json
+SN64  Chutes              170.96 τ/d  owner 0.0%  coldkeys 15   eff 10.15  top1 15.9%  new 0.6%  
+SN120 Affine              112.83 τ/d  owner 9.2%  coldkeys 1    eff 1.0    top1 100.0%  new 100.0%  WINNER-TAKES-ALL

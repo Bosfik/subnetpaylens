@@ -1,0 +1,34 @@
+block 9677704 (2026-12-08 13:31 UTC), hash 0x4a4f637e79f0c0b8...
+135 subnets (TotalNetworks = 136, incl. root)
+subnet state read (12 calls, 20s); reading UID keys and registration blocks...
+33434 UIDs, 24945 distinct hotkeys; reading coldkeys...
+snapshot done: 135 subnets, 196 RPC calls, 387s
+saved output/snapshot_9677704.json
+{
+ "subnets": 135,
+ "miner_pay_tao_day": 3351.39,
+ "owner_keys_tao_day": 432.95,
+ "owner_capture_pct": 12.9,
+ "captured": 40,
+ "winner_takes_all": 61,
+ "open_door": 44,
+ "no_miner_pay": 2,
+ "median_eff_operators": 2.045
+}
+checks: {'subnets': 135, 'total_networks': 136, 'bad_len': [], 'count_ok': True, 'tao_in_emission_per_block_sum': 0.200357} bad_norm: 4
+wrote output/report.html, output/subnets.csv, output/subnets.json
+SN51  lium.io             346.22 τ/d  owner 0.0%  coldkeys 67   eff 1.43   top1 83.6%  new 2.0%  WINNER-TAKES-ALL
+SN64  Chutes              170.96 τ/d  owner 0.0%  coldkeys 15   eff 10.15  top1 15.9%  new 0.6%  
+SN4   Targon              150.50 τ/d  owner 0.0%  coldkeys 2    eff 1.61   top1 74.7%  new 25.3%  WINNER-TAKES-ALL
+SN8   Vanta               133.17 τ/d  owner 0.0%  coldkeys 17   eff 1.81   top1 71.8%  new 14.6%  WINNER-TAKES-ALL
+SN120 Affine              112.83 τ/d  owner 9.2%  coldkeys 1    eff 1.0    top1 100.0%  new 100.0%  WINNER-TAKES-ALL
+SN53  engy                 94.66 τ/d  owner 0.0%  coldkeys 7    eff 4.03   top1 39.1%  new 0.0%  
+SN35  TTedu                90.07 τ/d  owner 0.0%  coldkeys 5    eff 3.27   top1 36.2%  new 100.0%  OPEN-DOOR
+SN110 Green Compute        84.19 τ/d  owner 0.0%  coldkeys 5    eff 1.66   top1 76.0%  new 100.0%  WINNER-TAKES-ALL OPEN-DOOR
+SN44  Score                82.89 τ/d  owner 0.0%  coldkeys 10   eff 3.93   top1 45.3%  new 100.0%  OPEN-DOOR
+SN9   iota                 70.46 τ/d  owner 0.0%  coldkeys 2    eff 2.0    top1 50.0%  new 0.0%  WINNER-TAKES-ALL
+SN28  SayGM                65.15 τ/d  owner 0.1%  coldkeys 104  eff 13.13  top1 24.1%  new 69.7%  OPEN-DOOR
+SN116 Carbon               62.67 τ/d  owner 0.0%  coldkeys 4    eff 4.0    top1 25.0%  new 100.0%  
+SN135 Layer 1              60.54 τ/d  owner 0.0%  coldkeys 1    eff 1.0    top1 100.0%  new 100.0%  WINNER-TAKES-ALL
+SN95  Actual               53.37 τ/d  owner 100.0%  coldkeys 0    eff 0.0    top1 None%  new None%  CAPTURED
+SN92  REAX                 50.17 τ/d  owner 0.1%  coldkeys 132  eff 10.82  top1 25.2%  new 24.1%  OPEN-DOOR
