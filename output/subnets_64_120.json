@@ -22,6 +22,230 @@
   "count_ok": false,
   "tao_in_emission_per_block_sum": 0.014053
  },
+ "operators_summary": {
+  "paid_coldkeys": 16,
+  "external_pay_tao_day": 273.36,
+  "eff_operators": 5.6,
+  "top1_share_pct": 37.5,
+  "top10_share_pct": 92.6,
+  "multi_subnet_operators": 0,
+  "multi_subnet_pay_pct": 0.0,
+  "top1_on_2plus_subnets": 0
+ },
+ "operators_top100": [
+  {
+   "coldkey": "5H3F2E52M2YHysNmrEa6swmSNBoLK3QxczdhAivmK8JZNLKu",
+   "pay_tao_day": 102.4048,
+   "share_pct": 37.46,
+   "subnets_paid": 1,
+   "subnets_top1": 1,
+   "paid_uids": 1,
+   "new_operator": true,
+   "netuids": [
+    120
+   ],
+   "top1_netuids": [
+    120
+   ]
+  },
+  {
+   "coldkey": "5DRWsfiAvpyNrxDmZDU5ZiUCcZky3VA4WqqYN7qyAjpPJhma",
+   "pay_tao_day": 27.2065,
+   "share_pct": 9.95,
+   "subnets_paid": 1,
+   "subnets_top1": 1,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": [
+    64
+   ]
+  },
+  {
+   "coldkey": "5FyBy1yBnm1ZLoLGEskzXWLbsCuC9961fkLG1ZTs9DbcnpMB",
+   "pay_tao_day": 21.5965,
+   "share_pct": 7.9,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5FEjCm9dy1k9DKSq2Ui3jW12cQEYihYYDr4M2y8NT3f13p9S",
+   "pay_tao_day": 19.1019,
+   "share_pct": 6.99,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5DqEWf4WN71Z5Aad8aKL8v8ZUmTikLWvMMvjhobyBHe3A9zm",
+   "pay_tao_day": 17.8221,
+   "share_pct": 6.52,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5FgnL18mnLceSELhjDhRbRRJGJBBhGFT7DKoexopNGqBwdhg",
+   "pay_tao_day": 17.5523,
+   "share_pct": 6.42,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5DUM51MHQs6fAHRfTKBpzrHiReJq9RwNZxrk3HVkS8ebJTHK",
+   "pay_tao_day": 14.9852,
+   "share_pct": 5.48,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5C8WW14SqWCoc468Pdu8tffzSm2bE9encRxT9uSHbVg4adej",
+   "pay_tao_day": 12.9648,
+   "share_pct": 4.74,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5GVui6ZpofmN8QAfT7oEijHLQoz28ZKWmPDtdEVNEu2k6qNe",
+   "pay_tao_day": 12.7486,
+   "share_pct": 4.66,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5CK1u3qe6ZCHgpcCvGYf2H4acrZBAPam7extoxE6ntk7mymi",
+   "pay_tao_day": 6.8084,
+   "share_pct": 2.49,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5CFYQLfrhm4PQzfdmXGU2YysMVt4p5EARv5bmbuqMsh7L9Mk",
+   "pay_tao_day": 5.2914,
+   "share_pct": 1.94,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5F6ULKWSWEmarSNZad2F9Hj7uAV9VJ5GeMgPXWjmMDGZiQWn",
+   "pay_tao_day": 4.7007,
+   "share_pct": 1.72,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5G9TxMVWn7RjtYjciQKcnG4kRXebTzGvzNksVHh7Bm7GQfMF",
+   "pay_tao_day": 4.4421,
+   "share_pct": 1.62,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5FTbugXvFaUX2zXb9h351a5EvttkMtP5G3UhALnCd9G1NsWy",
+   "pay_tao_day": 2.7611,
+   "share_pct": 1.01,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5DZNF8tQc4dPLaLyriNh7f834Ci9C91rsLmPWgyL6cRpbeuP",
+   "pay_tao_day": 1.8765,
+   "share_pct": 0.69,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": false,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  },
+  {
+   "coldkey": "5Coiog4GttCzH1MN2KWZGbKyFkMkXSfLGCuKtpTBUcXNvxNu",
+   "pay_tao_day": 1.1003,
+   "share_pct": 0.4,
+   "subnets_paid": 1,
+   "subnets_top1": 0,
+   "paid_uids": 1,
+   "new_operator": true,
+   "netuids": [
+    64
+   ],
+   "top1_netuids": []
+  }
+ ],
  "subnets": [
   {
    "netuid": 64,

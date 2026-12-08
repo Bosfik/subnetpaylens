@@ -47,5 +47,35 @@ class Pay(unittest.TestCase):
         self.assertEqual(m["validators_paid"], 1)
 
 
+class Operators(unittest.TestCase):
+    def network(self):
+        # two subnets built from the same factory; coldkey C1 mines on both, C2 only on subnet 10
+        a = Pay.snap(None)
+        b = dict(Pay.snap(None), netuid=10, coldkeys=["CO", "C1", "C2", "CV"], inc0=[0, 16384, 49151, 0],
+                 emission=[0, 1 * 10**9, 3 * 10**9, 4 * 10**9])
+        return {"block": 10**7 + 100, "subnets": {"9": a, "10": b}}
+
+    def test_cross_subnet_operators(self):
+        snap = self.network()
+        ops, s = metrics.network_operators(snap, metrics.coldkey_first_seen(snap))
+        by = {o["coldkey"]: o for o in ops}
+        self.assertEqual(set(by), {"C1", "C2"})                 # owner coldkey CO and validator CV are not miners' external pay
+        self.assertEqual(by["C1"]["subnets_paid"], 2)
+        self.assertEqual(by["C1"]["subnets_top1"], 1)           # top on subnet 9; C2 tops subnet 10
+        self.assertEqual(by["C2"]["top1_netuids"], [10])
+        self.assertAlmostEqual(by["C1"]["pay_tao_day"], (2 + 1) * 20 * 0.1, places=6)
+        self.assertAlmostEqual(by["C2"]["pay_tao_day"], 3 * 20 * 0.1, places=6)
+        self.assertEqual(s["multi_subnet_operators"], 1)
+        self.assertAlmostEqual(sum(o["share_pct"] for o in ops), 100.0, places=1)
+
+    def test_badge(self):
+        from paylens import report
+        m = metrics.subnet_metrics(Pay.snap(None), block=10**7 + 100)
+        svg = report.badge_svg(m, 10**7 + 100)
+        self.assertTrue(svg.startswith("<svg") and svg.endswith("</svg>"))
+        self.assertIn("owner 50%", svg)
+        self.assertIn(report.BADGE_COLOR["CAPTURED"], svg)      # CAPTURED outranks WINNER-TAKES-ALL
+
+
 if __name__ == "__main__":
     unittest.main()

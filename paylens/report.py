@@ -32,19 +32,78 @@ def write_csv(rows, path):
         for r in rows: w.writerow([" ".join(r[c]) if c == "flags" else r.get(c) for c in CSV_COLS])
 
 
-def bars_svg(top, width=360):
+def bars_svg(top, width=420, multi=None):
+    """Top coldkeys of one subnet; coldkeys also paid on other subnets are marked 'on N SN' (from the operators view)."""
     if not top: return ""
-    tot = sum(v for _, v in top) or 1; h = 16; out = [f'<svg width="{width}" height="{h*len(top)+4}" role="img">']
+    multi = multi or {}
+    h = 16; out = [f'<svg width="{width}" height="{h*len(top)+4}" role="img">']
     mx = top[0][1] or 1
     for i, (c, v) in enumerate(top):
-        w = max(1, int((width - 150) * v / mx))
-        out.append(f'<rect x="110" y="{i*h+2}" width="{w}" height="{h-4}" fill="#3b6fb6"></rect>'
+        w = max(1, int((width - 210) * v / mx))
+        n = multi.get(c, 1)
+        tag = f" · on {n} SN" if n >= 2 else ""
+        out.append(f'<rect x="110" y="{i*h+2}" width="{w}" height="{h-4}" fill="{"#7a4fb3" if n >= 2 else "#3b6fb6"}"></rect>'
                    f'<text x="0" y="{i*h+13}" font-size="11" font-family="monospace">{html.escape(short(c))}</text>'
-                   f'<text x="{114+w}" y="{i*h+13}" font-size="11">{v:,.3g} τ/d</text>')
+                   f'<text x="{114+w}" y="{i*h+13}" font-size="11">{v:,.3g} τ/d{tag}</text>')
     out.append("</svg>"); return "".join(out)
 
 
-def card(r, tao_usd=None):
+def write_operators_csv(ops, path):
+    cols = ["coldkey", "pay_tao_day", "share_pct", "subnets_paid", "subnets_top1", "paid_uids", "new_operator", "netuids", "top1_netuids"]
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f); w.writerow(cols)
+        for r in ops: w.writerow([" ".join(map(str, r[c])) if isinstance(r[c], list) else r[c] for c in cols])
+
+
+def operators_html(ops, summ, limit=25):
+    if not ops: return ""
+    k = [("Coldkeys paid network-wide", summ["paid_coldkeys"]), ("Network effective operators (1/HHI)", summ["eff_operators"]),
+         ("Top-10 coldkeys' share", f"{summ['top10_share_pct']}%"), ("Paid on 2+ subnets", summ["multi_subnet_operators"]),
+         ("…their share of pay", f"{summ['multi_subnet_pay_pct']}%"), ("Top earner on 2+ subnets", summ["top1_on_2plus_subnets"])]
+    kp = "".join(f'<div class="kpi"><b>{v}</b>{html.escape(str(l))}</div>' for l, v in k)
+    sn = lambda ns: " ".join(f'<a href="#sn{n}">{n}</a>' for n in ns[:12]) + (" …" if len(ns) > 12 else "")
+    trs = "".join(
+        f'<tr><td title="{html.escape(r["coldkey"])}"><code>{html.escape(short(r["coldkey"]))}</code></td><td>{r["pay_tao_day"]:,.2f}</td>'
+        f'<td>{fmt(r["share_pct"])}</td><td>{r["subnets_paid"]}</td><td>{r["subnets_top1"]}</td><td>{r["paid_uids"]}</td>'
+        f'<td>{"yes" if r["new_operator"] else ""}</td><td>{sn(r["top1_netuids"])}</td></tr>' for r in ops[:limit])
+    return (f'<h2 id="operators">Operators across subnets</h2><p class="muted">Miner pay that leaves the owners\' keys, summed per coldkey over every subnet read. '
+            f'Per-subnet views count each subnet separately; this view shows when the same operator is the main earner on several subnets.</p>'
+            f'<div class="kpis">{kp}</div><table class="ops"><thead><tr><th>Coldkey</th><th>Pay τ/day</th><th>Share of all external pay %</th>'
+            f'<th>Subnets paid</th><th>Subnets where top earner</th><th>Paid UIDs</th><th>New operator</th><th>Top earner on SN</th></tr></thead><tbody>{trs}</tbody></table>'
+            f'<p class="muted">Top {min(limit, len(ops))} of {len(ops)} paid coldkeys; all of them are in <code>operators.csv</code>.</p>')
+
+
+BADGE_COLOR = {"NO-MINER-PAY": "#777", "CAPTURED": "#b23b3b", "WINNER-TAKES-ALL": "#c07a12", "OPEN-DOOR": "#2a8a4a"}
+
+
+def badge_svg(r, block):
+    """Shields-style SVG for one subnet: effective operators and owner-key capture, coloured by the strongest flag."""
+    left = "SubnetPayLens"
+    if "NO-MINER-PAY" in r["flags"]:
+        right = "no miner pay"
+    else:
+        right = f"{r['eff_operators']:g} eff. operators · owner {fmt(r['owner_capture_pct'])}%"
+    color = next((BADGE_COLOR[f] for f in ("NO-MINER-PAY", "CAPTURED", "WINNER-TAKES-ALL", "OPEN-DOOR") if f in r["flags"]), "#3b6fb6")
+    cw = 6.6
+    lw, rw = int(len(left) * cw + 12), int(len(right) * cw + 12)
+    label = f"SN{r['netuid']} {r['name']}: {right}; flags: {' '.join(r['flags']) or 'none'}; finney block {block}"
+    t = html.escape(label, quote=True)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{lw+rw}" height="20" role="img" aria-label="{t}"><title>{t}</title>'
+            f'<rect width="{lw}" height="20" fill="#555"/><rect x="{lw}" width="{rw}" height="20" fill="{color}"/>'
+            f'<g fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11">'
+            f'<text x="{lw/2:.0f}" y="14" text-anchor="middle">{html.escape(left)}</text>'
+            f'<text x="{lw + rw/2:.0f}" y="14" text-anchor="middle">{html.escape(right)}</text></g></svg>')
+
+
+def write_badges(rows, outdir, block):
+    import os
+    os.makedirs(outdir, exist_ok=True)
+    for r in rows:
+        open(os.path.join(outdir, f"sn{r['netuid']}.svg"), "w", encoding="utf-8").write(badge_svg(r, block))
+    return len(rows)
+
+
+def card(r, tao_usd=None, multi=None):
     usd = f" (≈${r['miner_pay_tao_day']*tao_usd:,.0f}/day)" if tao_usd else ""
     fl = "".join(f'<span class="flag {f}" title="{html.escape(FLAG_HELP[f])}">{f}</span>' for f in r["flags"])
     lines = [
@@ -55,7 +114,8 @@ def card(r, tao_usd=None):
         f"Validators paid: {r['validators_paid']}; top validator coldkey {fmt(r['top1_validator_ck_pct'])}% of dividends. α price {r['alpha_price_tao']} τ; age {r['age_days']} days; tempo {r['tempo']}; UIDs {r['uids']}/{r['max_uids']}.",
     ]
     return (f'<div class="card" id="sn{r["netuid"]}"><h3>SN{r["netuid"]} {html.escape(r["name"])} {fl}</h3>'
-            + "".join(f"<p>{l}</p>" for l in lines) + bars_svg(r["top_earners"]) + "</div>")
+            + "".join(f"<p>{l}</p>" for l in lines) + bars_svg(r["top_earners"], multi=multi)
+            + f'<p class="muted">Badge for your README: <code>output/badges/sn{r["netuid"]}.svg</code></p></div>')
 
 
 CSS = """body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:24px;color:#1d2430;max-width:1500px}
@@ -65,14 +125,15 @@ td:nth-child(2),th:nth-child(2),td:last-child{text-align:left}.flag{font-size:10
 .CAPTURED{background:#b23b3b}.WINNER-TAKES-ALL{background:#c07a12}.OPEN-DOOR{background:#2a8a4a}.NO-MINER-PAY{background:#777}
 .kpis{display:flex;gap:16px;flex-wrap:wrap;margin:14px 0}.kpi{background:#f4f6fa;border-radius:8px;padding:10px 14px;min-width:150px}
 .kpi b{font-size:22px;display:block}.card{border:1px solid #e3e7ee;border-radius:8px;padding:10px 14px;margin:10px 0}
-.card p{margin:3px 0;font-size:13px}input{padding:5px;width:260px;margin:6px 0}"""
+.card p{margin:3px 0;font-size:13px}input{padding:5px;width:260px;margin:6px 0}
+.ops td:first-child{text-align:left}.ops td:nth-child(2){text-align:right}.ops th{cursor:default}"""
 JS = """function srt(i){const t=document.getElementById('t'),b=t.tBodies[0],r=[...b.rows];const d=t.dataset.c==i&&t.dataset.d!='a'?'a':'d';
 t.dataset.c=i;t.dataset.d=d;r.sort((x,y)=>{let a=x.cells[i].dataset.v,c=y.cells[i].dataset.v;let na=parseFloat(a),nc=parseFloat(c);
 if(!isNaN(na)&&!isNaN(nc))return d=='a'?na-nc:nc-na;return d=='a'?String(a).localeCompare(c):String(c).localeCompare(a)});r.forEach(x=>b.appendChild(x))}
 function flt(q){q=q.toLowerCase();for(const r of document.getElementById('t').tBodies[0].rows)r.style.display=r.textContent.toLowerCase().includes(q)?'':'none'}"""
 
 
-def write_html(snap, rows, summ, chk, path, tao_usd=None, title="SubnetPayLens"):
+def write_html(snap, rows, summ, chk, path, tao_usd=None, title="SubnetPayLens", ops=None, ops_summ=None):
     when = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime(snap["timestamp"]))
     rows = sorted(rows, key=lambda r: -r["miner_pay_tao_day"])
     th = "".join(f'<th onclick="srt({i})">{html.escape(h)}</th>' for i, (_, h) in enumerate(COLS))
@@ -98,7 +159,9 @@ def write_html(snap, rows, summ, chk, path, tao_usd=None, title="SubnetPayLens")
               f"{'OK' if chk['count_ok'] else 'MISMATCH'}; vectors with unequal length: {len(chk['bad_len'])}; "
               f"Incentive/Dividends vectors off u16 normalisation by >2%: {len(chk['bad_norm'])} (largest deviation {chk.get('max_norm_dev_pct', 0)}%, rounding).")
     legend = "".join(f'<li><span class="flag {f}">{f}</span> {html.escape(h)}</li>' for f, h in FLAG_HELP.items())
-    cards = "".join(card(r, tao_usd) for r in rows)
+    multi = {o["coldkey"]: o["subnets_paid"] for o in (ops or [])}
+    cards = "".join(card(r, tao_usd, multi) for r in rows)
+    ops_block = operators_html(ops, ops_summ) if ops else ""
     doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(title)}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"><style>{CSS}</style></head><body>
 <h1>SubnetPayLens: who actually gets paid on each Bittensor subnet</h1>
@@ -114,7 +177,8 @@ def write_html(snap, rows, summ, chk, path, tao_usd=None, title="SubnetPayLens")
 <ul>{legend}</ul>
 <input placeholder="filter (name, SN, flag)…" oninput="flt(this.value)">
 <table id="t"><thead><tr>{th}</tr></thead><tbody>{''.join(trs)}</tbody></table>
-<h2>Subnet cards</h2>{cards}
+{ops_block}
+<h2>Subnet cards</h2><p class="muted">Purple bars: coldkeys that are also paid on other subnets (see <a href="#operators">Operators across subnets</a>).</p>{cards}
 <p class="muted">Generated by SubnetPayLens (read-only; no keys, no wallet). Numbers are chain state, not advice.</p>
 <script>{JS}</script></body></html>"""
     open(path, "w", encoding="utf-8").write(doc)

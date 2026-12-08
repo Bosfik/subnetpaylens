@@ -23,10 +23,16 @@ def build(snap, tao_usd, tag):
     rows = [metrics.subnet_metrics(d, snap["block"], ckf) for _, d in sorted(snap["subnets"].items())]
     summ = metrics.network_summary(rows)
     chk = metrics.checks(snap)
+    ops, ops_summ = metrics.network_operators(snap, ckf)
     report.write_csv(rows, os.path.join(OUT, f"subnets{tag}.csv"))
+    report.write_operators_csv(ops, os.path.join(OUT, f"operators{tag}.csv"))
     json.dump({"block": snap["block"], "block_hash": snap["block_hash"], "timestamp": snap["timestamp"], "summary": summ,
-               "checks": chk, "subnets": rows}, open(os.path.join(OUT, f"subnets{tag}.json"), "w", encoding="utf-8"), indent=1)
-    report.write_html(snap, rows, summ, chk, os.path.join(OUT, f"report{tag}.html"), tao_usd)
+               "checks": chk, "operators_summary": ops_summ, "operators_top100": ops[:100], "subnets": rows},
+              open(os.path.join(OUT, f"subnets{tag}.json"), "w", encoding="utf-8"), indent=1)
+    report.write_html(snap, rows, summ, chk, os.path.join(OUT, f"report{tag}.html"), tao_usd, ops=ops, ops_summ=ops_summ)
+    if not tag:
+        report.write_badges(rows, os.path.join(OUT, "badges"), snap["block"])
+    summ = dict(summ, operators=ops_summ)
     return rows, summ, chk
 
 
@@ -52,9 +58,12 @@ def main():
         part = "" if not a.netuid else "_" + "_".join(map(str, a.netuid))
         sp = os.path.join(OUT, f"snapshot_{snap['block']}{part}.json"); snapshot.save(snap, sp); print("saved", "output/" + os.path.basename(sp))
     tag = "" if not a.netuid else "_" + "_".join(map(str, a.netuid))
+    if not a.netuid and len(snap["subnets"]) + 1 < snap.get("total_networks", 0):
+        tag = "_" + "_".join(map(str, sorted(snap["subnets"], key=int)))  # partial snapshot: never overwrite the full-network report
     rows, summ, chk = build(snap, a.tao_usd, tag)
     print(json.dumps(summ, indent=1)); print("checks:", {k: v for k, v in chk.items() if k not in ("bad_norm",)}, "bad_norm:", len(chk["bad_norm"]))
-    print(f"wrote output/report{tag}.html, output/subnets{tag}.csv, output/subnets{tag}.json")
+    print(f"wrote output/report{tag}.html, output/subnets{tag}.csv, output/subnets{tag}.json, output/operators{tag}.csv"
+          + ("" if tag else ", output/badges/sn<N>.svg"))
     for r in sorted(rows, key=lambda r: -r["miner_pay_tao_day"])[:15]:
         print(f"SN{r['netuid']:<4}{r['name'][:16]:<17}{r['miner_pay_tao_day']:>9.2f} τ/d  owner {r['owner_capture_pct']}%  "
               f"coldkeys {r['paid_coldkeys_ext']:<4} eff {r['eff_operators']:<6} top1 {r['top1_ck_pct']}%  new {r['newcomer_pay_pct']}%  {' '.join(r['flags'])}")

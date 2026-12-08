@@ -1,7 +1,9 @@
-# Optional: refresh the report daily and publish output/ with GitHub Pages. Read-only chain access; no secrets needed.
+# Optional: refresh the report and badges, then publish output/ (for example with GitHub Pages).
+# Read-only chain access; no secrets needed. Runs only when started by hand (Actions tab -> daily-report -> Run workflow).
+# To refresh every day, uncomment the schedule line below.
 name: daily-report
 on:
-  schedule: [{cron: "17 3 * * *"}]
+  # schedule: [{cron: "17 3 * * *"}]
   workflow_dispatch: {}
 permissions: {contents: write}
 jobs:
@@ -11,11 +13,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install numpy
-      - run: python run.py
+      - run: pip install -r requirements.txt
       - run: python -m unittest discover tests
+      - run: python run.py
       - run: |
           git config user.name "paylens-bot"; git config user.email "paylens-bot@users.noreply.github.com"
-          git add output/report.html output/subnets.csv output/subnets.json
-          git commit -m "daily report" || echo "no change"
+          git add output/report.html output/subnets.csv output/subnets.json output/operators.csv output/badges
+          git commit -m "report refresh" || echo "no change"
           git push

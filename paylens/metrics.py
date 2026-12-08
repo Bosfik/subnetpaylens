@@ -46,21 +46,30 @@ def coldkey_first_seen(snap):
     return first
 
 
-def subnet_metrics(d, block, ck_first=None):
-    n = d["netuid"]
+def pay_arrays(d):
+    """Per-UID miner pay in TAO/day for one subnet, plus the owner-key mask and the pay that leaves the owner's keys."""
     tempo = d["Tempo"] or 360
     epd = BPD / (tempo + 1)
     price = d["SubnetTAO"] / d["SubnetAlphaIn"] if d["SubnetAlphaIn"] else 0.0
     pay_a, isminer, div = miner_split(d)
     N = len(pay_a)
     hk, ck = d["hotkeys"], d["coldkeys"]
-    regb = [r or 0 for r in d["reg_block"]]
     owner = np.array([(hk[u] is not None and hk[u] == d["owner_hotkey"]) or (ck[u] is not None and ck[u] == d["owner_coldkey"])
                       for u in range(N)], dtype=bool)
     pay_tao_day = pay_a * epd * price
+    ext = pay_tao_day.copy(); ext[owner] = 0.0
+    return {"tempo": tempo, "price": price, "isminer": isminer, "div": div, "owner": owner, "pay": pay_tao_day, "ext": ext}
+
+
+def subnet_metrics(d, block, ck_first=None):
+    n = d["netuid"]
+    p = pay_arrays(d)
+    tempo, price, isminer, div, owner, pay_tao_day, ext = (p[k] for k in ("tempo", "price", "isminer", "div", "owner", "pay", "ext"))
+    N = len(pay_tao_day)
+    ck = d["coldkeys"]
+    regb = [r or 0 for r in d["reg_block"]]
     tot = pay_tao_day.sum()
     own = pay_tao_day[owner].sum()
-    ext = pay_tao_day.copy(); ext[owner] = 0.0
     ext_tot = ext.sum()
     cks = shares_by([ck[u] for u in range(N)], ext)
     s = np.array([v for _, v in cks]) / ext_tot if ext_tot else np.array([])
@@ -148,3 +157,40 @@ def network_summary(rows):
         "no_miner_pay": sum("NO-MINER-PAY" in r["flags"] for r in rows),
         "median_eff_operators": float(np.median([r["eff_operators"] for r in rows if r["external_pay_tao_day"] > 0] or [0])),
     }
+
+
+def network_operators(snap, ck_first=None):
+    """Operators across subnets: miner pay that leaves the owners' keys, summed per coldkey over every subnet read.
+    Returns (rows sorted by pay, summary). A coldkey is 'top-1' on a subnet when it takes the largest external share there."""
+    cut = snap["block"] - NEW_DAYS * BPD
+    ckf = ck_first or {}
+    pay, subs, tops, uids = defaultdict(float), defaultdict(set), defaultdict(set), defaultdict(int)
+    for d in snap["subnets"].values():
+        ext, ck, n = pay_arrays(d)["ext"], d["coldkeys"], int(d["netuid"])
+        per = defaultdict(float)
+        for u, v in enumerate(ext):
+            if v > 0:
+                c = ck[u] or "?"
+                per[c] += float(v); uids[c] += 1
+        for c, v in per.items():
+            pay[c] += v; subs[c].add(n)
+        if per:
+            tops[max(per.items(), key=lambda x: x[1])[0]].add(n)
+    ops = sorted(pay.items(), key=lambda x: -x[1])
+    tot = sum(v for _, v in ops)
+    s = np.array([v for _, v in ops]) / tot if tot else np.array([])
+    rows = [{"coldkey": c, "pay_tao_day": round(v, 4), "share_pct": round(100 * v / tot, 2) if tot else None,
+             "subnets_paid": len(subs[c]), "subnets_top1": len(tops[c]), "paid_uids": uids[c],
+             "new_operator": bool(c != "?" and ckf.get(c, 0) > cut),
+             "netuids": sorted(subs[c]), "top1_netuids": sorted(tops[c])} for c, v in ops]
+    multi = [r for r in rows if r["subnets_paid"] >= 2]
+    summary = {
+        "paid_coldkeys": len(rows), "external_pay_tao_day": round(tot, 2),
+        "eff_operators": round(float(1 / (s ** 2).sum()), 1) if len(s) else 0.0,
+        "top1_share_pct": round(100 * float(s[0]), 1) if len(s) else None,
+        "top10_share_pct": round(100 * float(s[:10].sum()), 1) if len(s) else None,
+        "multi_subnet_operators": len(multi),
+        "multi_subnet_pay_pct": round(100 * sum(r["pay_tao_day"] for r in multi) / tot, 1) if tot else None,
+        "top1_on_2plus_subnets": sum(1 for r in rows if r["subnets_top1"] >= 2),
+    }
+    return rows, summary
