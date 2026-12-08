@@ -1,4 +1,4 @@
-"""Writers: CSV, JSON and a single-file static HTML report (sortable table, flags, per-subnet cards). No external assets."""
+"""csv / json / html / badge output. The html report is a single file with no external assets."""
 import csv, html, json, time
 
 COLS = [("netuid", "SN"), ("name", "Name"), ("age_days", "Age d"), ("miner_pay_tao_day", "Miner pay τ/day"),
@@ -33,7 +33,7 @@ def write_csv(rows, path):
 
 
 def bars_svg(top, width=420, multi=None):
-    """Top coldkeys of one subnet; coldkeys also paid on other subnets are marked 'on N SN' (from the operators view)."""
+    """Top coldkeys of one subnet as horizontal bars. Coldkeys paid on other subnets too get a purple bar + "on N SN"."""
     if not top: return ""
     multi = multi or {}
     h = 16; out = [f'<svg width="{width}" height="{h*len(top)+4}" role="img">']
@@ -66,18 +66,18 @@ def operators_html(ops, summ, limit=25):
         f'<tr><td title="{html.escape(r["coldkey"])}"><code>{html.escape(short(r["coldkey"]))}</code></td><td>{r["pay_tao_day"]:,.2f}</td>'
         f'<td>{fmt(r["share_pct"])}</td><td>{r["subnets_paid"]}</td><td>{r["subnets_top1"]}</td><td>{r["paid_uids"]}</td>'
         f'<td>{"yes" if r["new_operator"] else ""}</td><td>{sn(r["top1_netuids"])}</td></tr>' for r in ops[:limit])
-    return (f'<h2 id="operators">Operators across subnets</h2><p class="muted">Miner pay that leaves the owners\' keys, summed per coldkey over every subnet read. '
-            f'Per-subnet views count each subnet separately; this view shows when the same operator is the main earner on several subnets.</p>'
+    return (f'<h2 id="operators">Operators across subnets</h2><p class="muted">Non-owner miner pay added up per coldkey over all subnets in this read, '
+            f'to see when the same operator earns on several subnets.</p>'
             f'<div class="kpis">{kp}</div><table class="ops"><thead><tr><th>Coldkey</th><th>Pay τ/day</th><th>Share of all external pay %</th>'
             f'<th>Subnets paid</th><th>Subnets where top earner</th><th>Paid UIDs</th><th>New operator</th><th>Top earner on SN</th></tr></thead><tbody>{trs}</tbody></table>'
-            f'<p class="muted">Top {min(limit, len(ops))} of {len(ops)} paid coldkeys; all of them are in <code>operators.csv</code>.</p>')
+            f'<p class="muted">Top {min(limit, len(ops))} of {len(ops)} paid coldkeys. Full list in <code>operators.csv</code>.</p>')
 
 
 BADGE_COLOR = {"NO-MINER-PAY": "#777", "CAPTURED": "#b23b3b", "WINNER-TAKES-ALL": "#c07a12", "OPEN-DOOR": "#2a8a4a"}
 
 
 def badge_svg(r, block):
-    """Shields-style SVG for one subnet: effective operators and owner-key capture, coloured by the strongest flag."""
+    """shields.io-style badge: effective operators + owner share, colour from the most severe flag."""
     left = "SubnetPayLens"
     if "NO-MINER-PAY" in r["flags"]:
         right = "no miner pay"
@@ -115,7 +115,7 @@ def card(r, tao_usd=None, multi=None):
     ]
     return (f'<div class="card" id="sn{r["netuid"]}"><h3>SN{r["netuid"]} {html.escape(r["name"])} {fl}</h3>'
             + "".join(f"<p>{l}</p>" for l in lines) + bars_svg(r["top_earners"], multi=multi)
-            + f'<p class="muted">Badge for your README: <code>output/badges/sn{r["netuid"]}.svg</code></p></div>')
+            + f'<p class="muted">Badge: <code>output/badges/sn{r["netuid"]}.svg</code></p></div>')
 
 
 CSS = """body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:24px;color:#1d2430;max-width:1500px}
@@ -164,22 +164,22 @@ def write_html(snap, rows, summ, chk, path, tao_usd=None, title="SubnetPayLens",
     ops_block = operators_html(ops, ops_summ) if ops else ""
     doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(title)}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"><style>{CSS}</style></head><body>
-<h1>SubnetPayLens: who actually gets paid on each Bittensor subnet</h1>
+<h1>SubnetPayLens: miner pay by subnet</h1>
 <div class="muted">Finney block <b>{snap['block']}</b> ({when}), hash <code>{snap['block_hash']}</code>. Read via {html.escape(snap['rpc'])} in {snap['rpc_calls']} RPC calls. {usd}.</div>
 <div class="kpis">{kp}</div>
 <p class="muted">{checks}</p>
 <details><summary>Method and limits</summary><ul>
 <li>Miner pay per UID = last-epoch Emission of UIDs with Incentive &gt; 0 (mechanism 0 or 1), with the validator share removed pro rata to Dividends; per day = × 7200/(tempo+1); τ value = α × pool price (SubnetTAO/SubnetAlphaIn) at this block.</li>
-<li>One epoch is extrapolated to a day: a snapshot, not a 30-day average. Run daily and use <code>--diff</code> to see trends.</li>
+<li>One epoch scaled up to a day. To see trends, run it daily and compare with <code>--diff</code>.</li>
 <li>Operators are counted by coldkey (Owner map), so one operator with many hotkeys counts once; different coldkeys of one person cannot be linked from chain data.</li>
-<li>"Owner keys" = the subnet owner hotkey or owner coldkey. Emission to the owner hotkey is usually burned/recycled under current rules, so a high value often means the owner is deliberately not paying miners.</li>
+<li>"Owner keys" = the subnet owner hotkey or owner coldkey. Emission to the owner hotkey is usually burned/recycled under current rules, so a high value usually means the owner is choosing not to pay miners right now.</li>
 <li>New UID = registered in the last 30 days (BlockAtRegistration). New operator = a coldkey with no UID older than 30 days on any subnet; an operator who moves to a fresh coldkey still looks new.</li></ul></details>
 <ul>{legend}</ul>
 <input placeholder="filter (name, SN, flag)…" oninput="flt(this.value)">
 <table id="t"><thead><tr>{th}</tr></thead><tbody>{''.join(trs)}</tbody></table>
 {ops_block}
-<h2>Subnet cards</h2><p class="muted">Purple bars: coldkeys that are also paid on other subnets (see <a href="#operators">Operators across subnets</a>).</p>{cards}
-<p class="muted">Generated by SubnetPayLens (read-only; no keys, no wallet). Numbers are chain state, not advice.</p>
+<h2>Subnet cards</h2><p class="muted">Purple bar = that coldkey is also paid on other subnets (<a href="#operators">operators table</a>).</p>{cards}
+<p class="muted">Made with SubnetPayLens from public chain data. Not investment advice.</p>
 <script>{JS}</script></body></html>"""
     open(path, "w", encoding="utf-8").write(doc)
 

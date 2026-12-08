@@ -1,12 +1,12 @@
-"""SubnetPayLens: one command, live finney data -> output/ (CSV, JSON, static HTML).
+"""SubnetPayLens: read finney and write a report to output/ (csv, json, html).
 Usage:
-  python run.py                       full network snapshot + report (about 4-6 minutes at 1 request/second)
+  python run.py                       all subnets + report (6-7 min at 1 request/s)
   python run.py --netuid 64 120       only these subnets
   python run.py --from-snapshot output/snapshot_<block>.json   rebuild the report offline from a saved snapshot
   python run.py --diff A.json B.json  compare two saved snapshots (markdown table)
-  python run.py --tao-usd 300         also show USD (you supply the price; the tool calls no price API)
+  python run.py --tao-usd 300         also show USD at the price you pass (no price API is called)
   python run.py --rpc URL             use another public finney HTTP endpoint
-Standard library + numpy only. Read-only: no keys, no wallet, no transactions."""
+Only reads chain state. Needs numpy."""
 import argparse, json, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paylens import snapshot, metrics, report
@@ -59,7 +59,7 @@ def main():
         sp = os.path.join(OUT, f"snapshot_{snap['block']}{part}.json"); snapshot.save(snap, sp); print("saved", "output/" + os.path.basename(sp))
     tag = "" if not a.netuid else "_" + "_".join(map(str, a.netuid))
     if not a.netuid and len(snap["subnets"]) + 1 < snap.get("total_networks", 0):
-        tag = "_" + "_".join(map(str, sorted(snap["subnets"], key=int)))  # partial snapshot: never overwrite the full-network report
+        tag = "_" + "_".join(map(str, sorted(snap["subnets"], key=int)))  # partial snapshot, don't overwrite the full report
     rows, summ, chk = build(snap, a.tao_usd, tag)
     print(json.dumps(summ, indent=1)); print("checks:", {k: v for k, v in chk.items() if k not in ("bad_norm",)}, "bad_norm:", len(chk["bad_norm"]))
     print(f"wrote output/report{tag}.html, output/subnets{tag}.csv, output/subnets{tag}.json, output/operators{tag}.csv"

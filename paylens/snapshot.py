@@ -1,4 +1,4 @@
-"""Full-network snapshot pinned to one finalized block. Read-only, ~1 request/second."""
+"""Read all subnets at one finalized block hash."""
 import json, time
 from .chain import (Client, key, u16, b2c, h2b, dec_uint, dec_vec, dec_bool_vec, dec_identity, acct,
                     MECH_STRIDE, TIMESTAMP_KEY)

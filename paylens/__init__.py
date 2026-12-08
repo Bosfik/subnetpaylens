@@ -1,2 +1,2 @@
-"""SubnetPayLens: who actually gets paid on every Bittensor subnet, read straight from the chain."""
+"""SubnetPayLens: per-subnet miner pay breakdown from finney chain state."""
 __version__ = "0.1.0"

@@ -1,9 +1,10 @@
-"""Per-subnet pay metrics from one snapshot (numpy only).
+"""Per-subnet pay metrics from one snapshot.
 Pay model: a UID is a miner if its Incentive (mechanism 0 or 1) > 0.
 Emission[u] is the UID's alpha for the last epoch; for UIDs that also earn dividends, the validator part is removed
 pro rata to dividends (pool estimated from pure validators). Pay/day = epoch pay x 7200/(tempo+1).
 Break-even = registration burn / mean pay per day of UIDs registered in the last 30 days (paid or not, owner and validators excluded).
-TAO value = alpha x pool price (SubnetTAO/SubnetAlphaIn) at the same block. ESTIMATE: one epoch is extrapolated to a day."""
+TAO value = alpha x pool price (SubnetTAO/SubnetAlphaIn) at the same block.
+Note: this is one epoch scaled up to a day, not an average."""
 from collections import defaultdict
 import numpy as np
 
@@ -162,8 +163,8 @@ def network_summary(rows):
 
 
 def network_operators(snap, ck_first=None):
-    """Operators across subnets: miner pay that leaves the owners' keys, summed per coldkey over every subnet read.
-    Returns (rows sorted by pay, summary). A coldkey is 'top-1' on a subnet when it takes the largest external share there."""
+    """Non-owner miner pay summed per coldkey over all subnets in the snapshot.
+    Returns (rows sorted by pay, summary). top1 = coldkey with the largest non-owner share on that subnet."""
     cut = snap["block"] - NEW_DAYS * BPD
     ckf = ck_first or {}
     pay, subs, tops, uids = defaultdict(float), defaultdict(set), defaultdict(set), defaultdict(int)

@@ -1,4 +1,4 @@
-"""Offline tests (standard library unittest): known Substrate vectors and the pay split. Run: python -m unittest discover tests"""
+"""Offline tests. Run: python -m unittest discover tests"""
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from paylens.chain import twox128, ss58, compact, dec_vec, dec_identity, xxh64

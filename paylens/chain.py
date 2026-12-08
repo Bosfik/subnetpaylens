@@ -1,6 +1,6 @@
-"""Minimal read-only Substrate client for Bittensor (finney), standard library only.
-Implements xxhash64/twox128 storage keys, SCALE decoders and ss58 encoding from the Substrate specification.
-Polite by default: at most one RPC call per second (PAYLENS_MIN_INTERVAL), batched storage reads."""
+"""Small read-only Substrate client for finney (stdlib only).
+xxhash64/twox128 storage keys, SCALE decoding, ss58.
+Rate limited to 1 call/s by default (env PAYLENS_MIN_INTERVAL); storage reads are batched."""
 import hashlib, json, os, struct, time, urllib.request, urllib.error
 
 DEFAULT_RPCS = [

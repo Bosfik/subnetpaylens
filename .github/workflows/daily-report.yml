@@ -1,6 +1,5 @@
-# Optional: refresh the report and badges, then publish output/ (for example with GitHub Pages).
-# Read-only chain access; no secrets needed. Runs only when started by hand (Actions tab -> daily-report -> Run workflow).
-# To refresh every day, uncomment the schedule line below.
+# Reruns the report + badges and commits them (GitHub Pages serves output/).
+# Manual only for now: Actions > daily-report > Run workflow. Uncomment schedule to run daily.
 name: daily-report
 on:
   # schedule: [{cron: "17 3 * * *"}]
