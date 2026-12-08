@@ -8,6 +8,8 @@ Built for the 2026 Bittensor hackathon, Developer Tools & Infrastructure track. 
 
 Report from the last full run: https://bosfik.github.io/subnetpaylens/output/report.html
 
+Demo video (1.5 min): https://youtu.be/rsBkNVn7W70
+
 ## Quick start
 
 ```
