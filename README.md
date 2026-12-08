@@ -30,6 +30,8 @@ Emission-share dashboards answer "how much does subnet N earn?". They do not ans
 2. **How many independent operators are paid?** Counted by coldkey, not by UID. One operator with 40 hotkeys is one operator.
 3. **Can a newcomer still get in?** Do new coldkeys get paid, and how fast does a new UID recover its registration burn?
 
+**Related tools.** taostats.io shows, per subnet, how many miner UIDs each coldkey holds and the fixed owner/validator/miner emission split. SubnetPayLens weights by pay instead of UID count, separates the owner's keys inside the miner share, turns concentration into one comparable number (effective operators), adds newcomer access and burn break-even, and puts every subnet, and every coldkey across subnets, in one reproducible table. Monitors entered in this hackathon rank emissions, score subnet health or detect weight-copying among validators.
+
 ## What it found at finney block 9,677,981 (2026-12-08 14:26 UTC)
 From the run saved in `output/` (`run_log.txt`):
 - **135 subnets** read in **196 RPC calls** (389 s); 33,439 UIDs; 24,956 hotkeys mapped to coldkeys.
