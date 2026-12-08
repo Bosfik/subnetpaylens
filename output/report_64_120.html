@@ -11,7 +11,7 @@ td:nth-child(2),th:nth-child(2),td:last-child{text-align:left}.flag{font-size:10
 <h1>SubnetPayLens: who actually gets paid on each Bittensor subnet</h1>
 <div class="muted">Finney block <b>9677741</b> (2026-12-08 13:38 UTC), hash <code>0x420905383711d6d84cfd4d8bc3f9b206d1a66ff79aa48f9a05d53a1553187311</code>. Read via https://bittensor-finney.api.onfinality.io/public in 17 RPC calls. TAO/USD not applied (pass --tao-usd).</div>
 <div class="kpis"><div class="kpi"><b>2</b>Subnets read</div><div class="kpi"><b>284</b>Miner emission τ/day</div><div class="kpi"><b>3.7%</b>…to subnet owners&#x27; keys</div><div class="kpi"><b>0</b>CAPTURED subnets</div><div class="kpi"><b>1</b>WINNER-TAKES-ALL</div><div class="kpi"><b>0</b>OPEN-DOOR</div><div class="kpi"><b>5.575</b>Median effective operators</div></div>
-<p class="muted">Self-checks: 2 subnets read, TotalNetworks=136 (incl. root): MISMATCH; vectors with unequal length: 0; Incentive/Dividends vectors off u16 normalisation by >2%: 0 (largest deviation 0.05%, rounding).</p>
+<p class="muted">Self-checks: 2 subnets read, TotalNetworks=136 (incl. root): n/a (partial read); vectors with unequal length: 0; Incentive/Dividends vectors off u16 normalisation by >2%: 0 (largest deviation 0.05%, rounding).</p>
 <details><summary>Method and limits</summary><ul>
 <li>Miner pay per UID = last-epoch Emission of UIDs with Incentive &gt; 0 (mechanism 0 or 1), with the validator share removed pro rata to Dividends; per day = × 7200/(tempo+1); τ value = α × pool price (SubnetTAO/SubnetAlphaIn) at this block.</li>
 <li>One epoch is extrapolated to a day: a snapshot, not a 30-day average. Run daily and use <code>--diff</code> to see trends.</li>

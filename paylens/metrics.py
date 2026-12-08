@@ -140,7 +140,9 @@ def checks(snap):
                 out["max_norm_dev_pct"] = max(out.get("max_norm_dev_pct", 0), round(100 * dev, 2))
                 if dev > 0.02:
                     out["bad_norm"].append((n, s))
-    out["count_ok"] = out["subnets"] + 1 == out["total_networks"]
+    # the count check applies only to a full-network read; --netuid reads are partial by design
+    partial = snap.get("partial", out["subnets"] + 1 < out["total_networks"] and out["subnets"] < 20)
+    out["count_ok"] = "n/a (partial read)" if partial else out["subnets"] + 1 == out["total_networks"]
     out["tao_in_emission_per_block_sum"] = round(sum(d["SubnetTaoInEmission"] for d in snap["subnets"].values()) / 1e9, 6)
     return out
 

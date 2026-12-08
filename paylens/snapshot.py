@@ -69,7 +69,7 @@ def take(client=None, log=print, netuids=None):
     for d in subs.values():
         d["coldkeys"] = [owner.get(hk) if hk else None for hk in d["hotkeys"]]
     snap = {"block": block, "block_hash": bh, "timestamp": ts, "total_networks": total, "rpc": c.url,
-            "rpc_calls": c.calls, "seconds": round(time.time() - t0), "subnets": subs}
+            "rpc_calls": c.calls, "seconds": round(time.time() - t0), "subnets": subs, "partial": bool(netuids)}
     log(f"snapshot done: {len(subs)} subnets, {c.calls} RPC calls, {time.time()-t0:.0f}s")
     return snap
 

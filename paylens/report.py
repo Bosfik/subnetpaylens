@@ -156,7 +156,7 @@ def write_html(snap, rows, summ, chk, path, tao_usd=None, title="SubnetPayLens",
          ("Median effective operators", summ["median_eff_operators"])]
     kp = "".join(f'<div class="kpi"><b>{v}</b>{html.escape(str(l))}</div>' for l, v in k)
     checks = (f"Self-checks: {chk['subnets']} subnets read, TotalNetworks={chk['total_networks']} (incl. root): "
-              f"{'OK' if chk['count_ok'] else 'MISMATCH'}; vectors with unequal length: {len(chk['bad_len'])}; "
+              f"{chk['count_ok'] if isinstance(chk['count_ok'], str) else ('OK' if chk['count_ok'] else 'MISMATCH')}; vectors with unequal length: {len(chk['bad_len'])}; "
               f"Incentive/Dividends vectors off u16 normalisation by >2%: {len(chk['bad_norm'])} (largest deviation {chk.get('max_norm_dev_pct', 0)}%, rounding).")
     legend = "".join(f'<li><span class="flag {f}">{f}</span> {html.escape(h)}</li>' for f, h in FLAG_HELP.items())
     multi = {o["coldkey"]: o["subnets_paid"] for o in (ops or [])}

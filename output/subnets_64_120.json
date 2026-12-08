@@ -19,7 +19,7 @@
   "bad_len": [],
   "bad_norm": [],
   "max_norm_dev_pct": 0.05,
-  "count_ok": false,
+  "count_ok": "n/a (partial read)",
   "tao_in_emission_per_block_sum": 0.014053
  },
  "operators_summary": {

@@ -29,7 +29,7 @@ class Pay(unittest.TestCase):
     def snap(self):
         # 4 UIDs: 0 = owner (miner), 1 = miner A, 2 = miner B (same coldkey as 1), 3 = pure validator
         return {"netuid": 9, "name": "t", "Tempo": 359, "SubnetTAO": 100 * 10**9, "SubnetAlphaIn": 1000 * 10**9,
-                "Burn": 10**8, "ImmunityPeriod": 5000, "MaxAllowedUids": 4, "NetworkRegisteredAt": 0, "mechanisms": 1,
+                "Burn": 10**8, "ImmunityPeriod": 5000, "SubnetTaoInEmission": 0, "MaxAllowedUids": 4, "NetworkRegisteredAt": 0, "mechanisms": 1,
                 "inc0": [32767, 16384, 16384, 0], "inc1": [], "dividends": [0, 0, 0, 65535],
                 "emission": [2 * 10**9, 1 * 10**9, 1 * 10**9, 4 * 10**9],
                 "hotkeys": ["HO", "H1", "H2", "HV"], "coldkeys": ["CO", "C1", "C1", "CV"],
@@ -67,6 +67,16 @@ class Operators(unittest.TestCase):
         self.assertAlmostEqual(by["C2"]["pay_tao_day"], 3 * 20 * 0.1, places=6)
         self.assertEqual(s["multi_subnet_operators"], 1)
         self.assertAlmostEqual(sum(o["share_pct"] for o in ops), 100.0, places=1)
+
+    def test_count_check_only_for_full_reads(self):
+        snap = self.network()
+        snap["total_networks"] = 3          # root + 2 subnets: a full read
+        self.assertIs(metrics.checks(snap)["count_ok"], True)
+        snap["total_networks"] = 136        # 2 of 135 subnets read with --netuid
+        snap["partial"] = True
+        self.assertEqual(metrics.checks(snap)["count_ok"], "n/a (partial read)")
+        snap["partial"] = False             # a full read that came back short is a real mismatch
+        self.assertIs(metrics.checks(snap)["count_ok"], False)
 
     def test_badge(self):
         from paylens import report
